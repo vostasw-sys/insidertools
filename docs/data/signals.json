@@ -1,5 +1,64 @@
 [
  {
+  "id": "61df57288f36",
+  "title": "Rights Issue, Emiten KOTA Terbitkan 100 Miliar Saham",
+  "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNeFNxVzJGMkh1MzdDZm9ONENSUTBJNEF2NnNaajdxRkRBSEdYZmtuOEFOWVhZUlRBbHJUUXJMSTFpNEV0bVNfUnJlc1ZDRlFIeFBuSFYzUjhpWml6dGNINTVHZFAwZXVuNlpBQ2oxNkIzVEltcm5vODNIaU9VY2VnM3JFQ1c1UEJUMTQ1d1FVWl9Ia0NPdlJqRVI1cFhZaUpYZlVBZlIwXzMxYmVjTHZ6Qlo2ZkFEX0MzWDlmVS1BX2xnRTZpcGU3OHFDWWNSY3BxS1Z3blRCb0czX0p1V21CWGUtWm5TLVNVS2ROVnV0RzdBc0xNcFFHRtIB-AFBVV95cUxNeFNxVzJGMkh1MzdDZm9ONENSUTBJNEF2NnNaajdxRkRBSEdYZmtuOEFOWVhZUlRBbHJUUXJMSTFpNEV0bVNfUnJlc1ZDRlFIeFBuSFYzUjhpWml6dGNINTVHZFAwZXVuNlpBQ2oxNkIzVEltcm5vODNIaU9VY2VnM3JFQ1c1UEJUMTQ1d1FVWl9Ia0NPdlJqRVI1cFhZaUpYZlVBZlIwXzMxYmVjTHZ6Qlo2ZkFEX0MzWDlmVS1BX2xnRTZpcGU3OHFDWWNSY3BxS1Z3blRCb0czX0p1V21CWGUtWm5TLVNVS2ROVnV0RzdBc0xNcFFHRg?oc=5",
+  "media": "Liputan6.com",
+  "published": "2026-11-29T11:00:49+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [
+   "Penerbitan saham"
+  ],
+  "asal": [],
+  "first_seen": "2026-11-29T11:18:47.638949+00:00",
+  "anon": [],
+  "corp": [
+   "rights issue",
+   "private placement"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Rights Issue, Emiten KOTA Terbitkan 100 Miliar Saham.  Rights Issue, Emiten KOTA Terbitkan 100 Miliar Saham &nbsp;&nbsp; Liputan6.com",
+  "corroboration": 0,
+  "response": null,
+  "score": 6,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "3f4d54ef5121",
+  "title": "Merdeka Gold (EMAS) Dapat Restu Private Placement",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWnlfdTZOQXZCN2I1SXZEeFliNkFOU2oxUFZZMm1LdnhJVXpFNkQ0RmJZQXBGMW5xVFNqWmdNc2llVTVTc3hkUWRBMGh3RHE1ZE0yQU5DR2x1d3pwZ1ZDQWNhRjBRNGNPb0xYQXBlSWdFcDYwSG1kS2tPNFk3NWtYWjJOYzlZbno2?oc=5",
+  "media": "investor.id",
+  "published": "2026-11-29T10:30:00+00:00",
+  "tickers": [
+   "EMAS"
+  ],
+  "uma": false,
+  "jenis": [
+   "Penerbitan saham"
+  ],
+  "asal": [],
+  "first_seen": "2026-11-29T11:18:47.638949+00:00",
+  "anon": [],
+  "corp": [
+   "private placement"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Merdeka Gold (EMAS) Dapat Restu Private Placement.  Merdeka Gold (EMAS) Dapat Restu Private Placement &nbsp;&nbsp; investor.id",
+  "corroboration": 2,
+  "response": null,
+  "score": 11,
+  "outcome": null,
+  "anomali": null
+ },
+ {
   "id": "10c7a90ff088",
   "title": "ADHI-PTPP Segera Merger, WSKT-WIKA Ditunda",
   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LNE1Ib0tPMy1OalBsVDVPUDRCc05Ta0NPU2Jva3l5cE1SVlB3Vl9hQkp6T3h1YXJWdFUxbEJDXzM4ZVB4YzFSMi01ejFrWjZjLUJHWkhrcG9TdWl6MGNVdzEzOWlUXzluT0M1MllwQUtyYXpKUGxkV2k3SnNjZw?oc=5",
@@ -267,9 +326,9 @@
   "schedule": false,
   "party": false,
   "snippet": "Merdeka Gold (EMAS) Kantongi Restu Private Placement 1,47 Miliar Saham.  Merdeka Gold (EMAS) Kantongi Restu Private Placement 1,47 Miliar Saham &nbsp;&nbsp; kontan.co.id",
-  "corroboration": 1,
+  "corroboration": 2,
   "response": null,
-  "score": 15,
+  "score": 20,
   "outcome": null,
   "anomali": null
  },
@@ -1649,7 +1708,7 @@
  {
   "id": "d769eb64dfbd",
   "title": "Kontangi Restu Rights Issu, KOTA Incar Land Bank Baru Lewat Akuisisi Senilai Rp4,4 Triliun",
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR2V6QVRtN1BhLUNPeUZONUlEZEdSMkV5YUtOX3RCQkNUcXBGNGtNOHE4cUFZc0lVYWRpWmh0eF9WZGttX1cxdURLX1Z5QXJnSHd2dU8td0lZWGFOTTVhTjZaTGJsRXRBTDJIOWZuOTk3bDJUSjlMWWFYS3FRbTJ4azAxc2VlcHc2STdNcWlDMHlndURfODU4NURaNXhqLV9Sa3d0eXBMdTVGY2JTUVZhTXFjWGoybS0tOGFkVW41dDZ2WURJelHSAcsBQVVfeXFMUENTaGpjMGt3N2ZNU0tNN3FENXBpajl6am9icDNzQ3ZISFFtQm9Xc2hPY1BIREYwTEkzS2I2WEZ1TmxhM0N6UmdLTUhyenF3Q2JaU2x6SUFXY2R2RHlZYURFay1heDBnNGZmVXlIbURLaXh0TEVGWTB6QWJCUmhtVERJdkxpV1ZsOWdnLTJPd1M5UE1aeHRiZmsyUlNKdlNCbHF6Szhra21nNEdxNENQdTJ0eEJLbE1XUE5RS05pOHgxamptdkFaRHNnTGs?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQ1NoamMwa3c3Zk1TS003cUQ1cGlqOXpqb2JwM3NDdkhIUW1Cb1dzaE9jUEhERjBMSTNLYjZYRnVObGEzQ3pSZ0tNSHJ6cXdDYlpTbHpJQVdjZHZEeVlhREVrLWF4MGc0ZmZVeUhtREtpeHRMRUZZMHpBYkJSaG1UREl2TGlXVmw5Z2ctMk93UzlQTVp4dGJmazJSU0p2U0JscXpLOGtrbWc0R3E0Q1B1MnR4QktsTVdQTlFLTmk4eDFqam12QVpEc2dMa9IBywFBVV95cUxQQ1NoamMwa3c3Zk1TS003cUQ1cGlqOXpqb2JwM3NDdkhIUW1Cb1dzaE9jUEhERjBMSTNLYjZYRnVObGEzQ3pSZ0tNSHJ6cXdDYlpTbHpJQVdjZHZEeVlhREVrLWF4MGc0ZmZVeUhtREtpeHRMRUZZMHpBYkJSaG1UREl2TGlXVmw5Z2ctMk93UzlQTVp4dGJmazJSU0p2U0JscXpLOGtrbWc0R3E0Q1B1MnR4QktsTVdQTlFLTmk4eDFqam12QVpEc2dMaw?oc=5",
   "media": "IDX Channel",
   "published": "2026-11-27T09:47:00+00:00",
   "tickers": [],
@@ -8497,7 +8556,7 @@
   "asal": [],
   "first_seen": "2026-11-24T00:52:14.190065+00:00",
   "anon": [
-   "sumber yang mengetahui"
+   "menurut sumber"
   ],
   "corp": [],
   "stance": null,
