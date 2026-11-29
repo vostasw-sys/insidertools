@@ -1894,7 +1894,7 @@
  {
   "id": "d769eb64dfbd",
   "title": "Kontangi Restu Rights Issu, KOTA Incar Land Bank Baru Lewat Akuisisi Senilai Rp4,4 Triliun",
-  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQ1NoamMwa3c3Zk1TS003cUQ1cGlqOXpqb2JwM3NDdkhIUW1Cb1dzaE9jUEhERjBMSTNLYjZYRnVObGEzQ3pSZ0tNSHJ6cXdDYlpTbHpJQVdjZHZEeVlhREVrLWF4MGc0ZmZVeUhtREtpeHRMRUZZMHpBYkJSaG1UREl2TGlXVmw5Z2ctMk93UzlQTVp4dGJmazJSU0p2U0JscXpLOGtrbWc0R3E0Q1B1MnR4QktsTVdQTlFLTmk4eDFqam12QVpEc2dMa9IBywFBVV95cUxQQ1NoamMwa3c3Zk1TS003cUQ1cGlqOXpqb2JwM3NDdkhIUW1Cb1dzaE9jUEhERjBMSTNLYjZYRnVObGEzQ3pSZ0tNSHJ6cXdDYlpTbHpJQVdjZHZEeVlhREVrLWF4MGc0ZmZVeUhtREtpeHRMRUZZMHpBYkJSaG1UREl2TGlXVmw5Z2ctMk93UzlQTVp4dGJmazJSU0p2U0JscXpLOGtrbWc0R3E0Q1B1MnR4QktsTVdQTlFLTmk4eDFqam12QVpEc2dMaw?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbGU4eC1LSmk2MTVVLU96OHNyUFQzRmI4WVM2Vmx2eXYyQV9oUF9IRDJ2WFA3X2dyX2Vodi1YM2s1ZXlockpNSC1oWWIwUW9OV2VIM05Ua1lsTzc0a1pmeFlyNXFGZll0YnRpdXVyQ2dKUVdodEhJYmNkNVJGX3NuSjlMR2U3WXZjRFV6SXRWaEFueVg1Q09HQkdia3RwbEdkdi1DZzdFNWpUQXRvMHNaYVhaTE9OLXhmYzhQUHJiTkM2NXl0MHRBQ9IBywFBVV95cUxQQ1NoamMwa3c3Zk1TS003cUQ1cGlqOXpqb2JwM3NDdkhIUW1Cb1dzaE9jUEhERjBMSTNLYjZYRnVObGEzQ3pSZ0tNSHJ6cXdDYlpTbHpJQVdjZHZEeVlhREVrLWF4MGc0ZmZVeUhtREtpeHRMRUZZMHpBYkJSaG1UREl2TGlXVmw5Z2ctMk93UzlQTVp4dGJmazJSU0p2U0JscXpLOGtrbWc0R3E0Q1B1MnR4QktsTVdQTlFLTmk4eDFqam12QVpEc2dMaw?oc=5",
   "media": "IDX Channel",
   "published": "2026-11-27T09:47:00+00:00",
   "tickers": [],
@@ -1946,6 +1946,38 @@
   "score": 15,
   "outcome": null,
   "anomali": null
+ },
+ {
+  "id": "2f50098c4c98",
+  "title": "IHSG Hari Ini Melonjak ke 5.338, Saham INCO Melambung 2,9%",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV3FpYUVsdmI3VHV0bG9TVW4yQXJKRzVoZ0c5QnNQZmdjUU9IRjBwZTJzekMzS09BOTN0TFBFdUYtRXZkcHpqb0ExRUNlRzNSdEVESnBQWml2R2F2Z1dXUzRWWWEySzVlYVFJYVQyY0Fjc1dvOEJrdmdEajhmNWVXNzRtYnRfZGF5Nm45LUx6TzVINkdnT0FGcS1sTzBrTXl00gGWAUFVX3lxTE1jV3ZWNkhMZHBYbVRHSVFWd0RQWWR5aUVlb0dtU2c4MFBYTFBwQ1dXcjljU3BzLW9od0g4bC1xZ2Etck1oRF9mLWgwM0MybURxcmxwOUZSUGh1VUJXTWh3NlJXNFJ4ZlFuVWRDenBlTTNxRURONllHS2FvMU5ydE9PRGR1cVJWWlZYa0dUSEJhMkdwVzltdw?oc=5",
+  "media": "Liputan6.com",
+  "published": "2026-11-27T09:43:56+00:00",
+  "tickers": [
+   "INCO"
+  ],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-11-29T18:40:41.904940+00:00",
+  "anon": [],
+  "corp": [
+   "rights issue"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "IHSG Hari Ini Melonjak ke 5.338, Saham INCO Melambung 2,9%.  IHSG Hari Ini Melonjak ke 5.338, Saham INCO Melambung 2,9% &nbsp;&nbsp; Liputan6.com",
+  "corroboration": 1,
+  "response": null,
+  "score": 6,
+  "outcome": null,
+  "anomali": {
+   "vol_z": -0.52,
+   "abn5": 3.96,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "6503a6746eb4",
@@ -9651,6 +9683,32 @@
   "anomali": null
  },
  {
+  "id": "f476a2f768a9",
+  "title": "IHSG Hari Ini Melonjak 1,35% ke 5.215, Saham VKTR Melonjak 7%",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU1dTVGY5MGlBNlBnRV9sODJJQklEcnFmalpVZWZNNl9JQjgzdktDc3JUUjJld1cwYURnTEswd20wY3c1azhEZ3RvbHFJZUlQRmw1bG5iTzMxNGRLbmJZNms4b19PSzlTdHJDQUtmUjdSR0RrbTNDUkN6MHdscmJzS1VGYWZudm8xU3hQWG42NXRmRFVHUHY2NmlGQWk1VG1VdUg00gGYAUFVX3lxTE51U01BTmFlNXIxekR0dzExQVlfTmc3OE9WbDJrd1V0UDQxb2p4OF9NZWVLbXZ1aURQNlZRMDhWSUhLUk9DclpFY2lEcUhLQVhfVkF0bTlrN0FXOE02a2dNYWxuRE5EMXVOcHY3SnhPM2thbWRQVmNBVER1cnVsa3BWY0t3eDEtRHg5Mk1FcGxpdjN5QmJfYkQ3?oc=5",
+  "media": "Liputan6.com",
+  "published": "2026-11-23T09:42:13+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-11-29T18:40:41.904940+00:00",
+  "anon": [],
+  "corp": [
+   "rights issue"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "IHSG Hari Ini Melonjak 1,35% ke 5.215, Saham VKTR Melonjak 7%.  IHSG Hari Ini Melonjak 1,35% ke 5.215, Saham VKTR Melonjak 7% &nbsp;&nbsp; Liputan6.com",
+  "corroboration": 0,
+  "response": null,
+  "score": 6,
+  "outcome": null,
+  "anomali": null
+ },
+ {
   "id": "1e9896cc2b84",
   "title": "DBS Indonesia Pimpin SLL Pertama untuk Pembiayaan Akuisisi di Industri Konsumer",
   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWnNqYjVyME1Vb3dySFRQU1RQMmFUM2dieGlJYVdLa3VzSVpPcWt2OXBHTXZSZmREMWIzM1pJVlpzc3ppQk8yU2NHSTRQTGFvOGVLMFd2RzlMdXA5el9jU1k2Q0xxNFA1SmFWdURhTG5acVExZnpxZHkyM1ItZFVDajh2cE14dmNLMUQ0NW1MUmdxQ2o5RmlEOU9YNS1FYU1PU3NmaDY2VlFHT3hhb0xlTnJRLWbSAa4BQVVfeXFMTWJnd1VmQzRNc2tmYm1kdHQ5bWQxSXVlVWV3MjNnc3pZTGJnRDdoZ1MyVVhsMFRaaU9OdjVOSG01N0JwSmVndERXOVltTm9QYWpTZmw3cm5RZG9LNXdmb2xSWC1CS2dUbjZDYW1LcE1TX25KcFV1c01xZkJiRlBRM1lGN2tXaTlQYk04ci01QjhxSXd0VHM4a3h0WVNLNkh0OG5wOTJhNTlIZEVPcl9B?oc=5",
@@ -9988,7 +10046,7 @@
   ],
   "first_seen": "2026-11-23T06:36:51.180923+00:00",
   "anon": [
-   "menurut sumber"
+   "sumber yang mengetahui"
   ],
   "corp": [],
   "stance": null,
@@ -10196,7 +10254,7 @@
   "asal": [],
   "first_seen": "2026-11-23T17:53:06.974028+00:00",
   "anon": [
-   "menurut sumber"
+   "sumber yang mengetahui"
   ],
   "corp": [],
   "stance": null,
