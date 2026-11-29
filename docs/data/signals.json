@@ -28,6 +28,34 @@
   "anomali": null
  },
  {
+  "id": "32b6a779b7ff",
+  "title": "Harga Saham Turun 73,79 Persen, CBDK Buyback Rp150 Miliar",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNb01Pdmo5WTM2el9PVG1qV2Z0XzRZUjN6bjJidE92aVZGYUxXeGlpY0NjRUJGcXBnXy10TEZlazJIc19RYTJ1QzRSRE5sempNOThMNFNHNHU5dXZCTjgwNG5LSkFtcE5MT1FaSjVlRFJuRWgzcUgyeGEzMjJvT2Rha3MzRWhDZ1Jkd180YTEweHdoWXJsdklTRGFR0gGfAUFVX3lxTE1nVVdIY3czZlRXcE5IUFhKNzdlS0RBWFRjejFFNFlINWxMcm5aRG1kOVphTmxWRl9kVVBJcGRGY3VKWlFZMTZiY2NfN2FTR0pQZW5PZlNlWF8xSmhSRkxhTlM0ODJyaUZMRW5LRndMT3ZHdXM2SzBUUURPai1WbElobDl2UWRxem9OTkxoQVU4OHprME5yamstRjdUdzEtTQ?oc=5",
+  "media": "IDX Channel",
+  "published": "2026-11-29T03:45:00+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [
+   "Pembelian/penjualan besar"
+  ],
+  "asal": [],
+  "first_seen": "2026-11-29T05:51:22.893268+00:00",
+  "anon": [],
+  "corp": [
+   "buyback"
+  ],
+  "stance": null,
+  "value_bn": 150.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Harga Saham Turun 73,79 Persen, CBDK Buyback Rp150 Miliar.  Harga Saham Turun 73,79 Persen, CBDK Buyback Rp150 Miliar &nbsp;&nbsp; IDX Channel",
+  "corroboration": 0,
+  "response": null,
+  "score": 15,
+  "outcome": null,
+  "anomali": null
+ },
+ {
   "id": "c9252759f93f",
   "title": "CDIA disorot BEI soal aksi korporasi hingga rencana pengendali",
   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbTh5QXZDNWpQU01rUUlLWUdQa2pwVGpHdnRnMzBJZ3RJcElPX1RyM1pjcjlmdV9CeFhYeU9sSWZVSm5hOG5YSi1jb1VXR3dzTlZqQk1VWFpVbVZYRHlDTjZyTkJuZi03LWUwYXdtYjdNTGc4WVQ2cGNmcWF3NDdjSko5Y0owV19Hb0ROVkstNEdZay1aR1lCNlEwY0M3Q3Z3WU9NeUVNcXlydw?oc=5",
@@ -470,7 +498,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "888cf602d956",
@@ -1313,7 +1345,7 @@
  {
   "id": "d769eb64dfbd",
   "title": "Kontangi Restu Rights Issu, KOTA Incar Land Bank Baru Lewat Akuisisi Senilai Rp4,4 Triliun",
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbGU4eC1LSmk2MTVVLU96OHNyUFQzRmI4WVM2Vmx2eXYyQV9oUF9IRDJ2WFA3X2dyX2Vodi1YM2s1ZXlockpNSC1oWWIwUW9OV2VIM05Ua1lsTzc0a1pmeFlyNXFGZll0YnRpdXVyQ2dKUVdodEhJYmNkNVJGX3NuSjlMR2U3WXZjRFV6SXRWaEFueVg1Q09HQkdia3RwbEdkdi1DZzdFNWpUQXRvMHNaYVhaTE9OLXhmYzhQUHJiTkM2NXl0MHRBQ9IBywFBVV95cUxQQ1NoamMwa3c3Zk1TS003cUQ1cGlqOXpqb2JwM3NDdkhIUW1Cb1dzaE9jUEhERjBMSTNLYjZYRnVObGEzQ3pSZ0tNSHJ6cXdDYlpTbHpJQVdjZHZEeVlhREVrLWF4MGc0ZmZVeUhtREtpeHRMRUZZMHpBYkJSaG1UREl2TGlXVmw5Z2ctMk93UzlQTVp4dGJmazJSU0p2U0JscXpLOGtrbWc0R3E0Q1B1MnR4QktsTVdQTlFLTmk4eDFqam12QVpEc2dMaw?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQ1NoamMwa3c3Zk1TS003cUQ1cGlqOXpqb2JwM3NDdkhIUW1Cb1dzaE9jUEhERjBMSTNLYjZYRnVObGEzQ3pSZ0tNSHJ6cXdDYlpTbHpJQVdjZHZEeVlhREVrLWF4MGc0ZmZVeUhtREtpeHRMRUZZMHpBYkJSaG1UREl2TGlXVmw5Z2ctMk93UzlQTVp4dGJmazJSU0p2U0JscXpLOGtrbWc0R3E0Q1B1MnR4QktsTVdQTlFLTmk4eDFqam12QVpEc2dMa9IBywFBVV95cUxQQ1NoamMwa3c3Zk1TS003cUQ1cGlqOXpqb2JwM3NDdkhIUW1Cb1dzaE9jUEhERjBMSTNLYjZYRnVObGEzQ3pSZ0tNSHJ6cXdDYlpTbHpJQVdjZHZEeVlhREVrLWF4MGc0ZmZVeUhtREtpeHRMRUZZMHpBYkJSaG1UREl2TGlXVmw5Z2ctMk93UzlQTVp4dGJmazJSU0p2U0JscXpLOGtrbWc0R3E0Q1B1MnR4QktsTVdQTlFLTmk4eDFqam12QVpEc2dMaw?oc=5",
   "media": "IDX Channel",
   "published": "2026-11-27T09:47:00+00:00",
   "tickers": [],
@@ -2251,7 +2283,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "ad6e80963f5b",
@@ -2782,16 +2818,16 @@
   "first_seen": "2026-11-26T21:45:59.715088+00:00",
   "anon": [],
   "corp": [
-   "rights issue"
+   "akuisisi"
   ],
   "stance": null,
   "value_bn": 0.0,
   "schedule": false,
   "party": false,
   "snippet": "Peran Baru Low Tuck Kwong di Bayan Resources (BYAN).  Peran Baru Low Tuck Kwong di Bayan Resources (BYAN) &nbsp;&nbsp; TOPIK.ID",
-  "corroboration": 1,
+  "corroboration": 2,
   "response": null,
-  "score": 6,
+  "score": 11,
   "outcome": null,
   "anomali": null
  },
@@ -2812,16 +2848,16 @@
   "first_seen": "2026-11-26T21:45:59.715088+00:00",
   "anon": [],
   "corp": [
-   "rights issue"
+   "akuisisi"
   ],
   "stance": null,
   "value_bn": 0.0,
   "schedule": false,
   "party": false,
   "snippet": "Anak Haji Isam Resmi Jadi Direktur Bayan Resources (BYAN).  Anak Haji Isam Resmi Jadi Direktur Bayan Resources (BYAN) &nbsp;&nbsp; TOPIK.ID",
-  "corroboration": 1,
+  "corroboration": 2,
   "response": null,
-  "score": 6,
+  "score": 11,
   "outcome": null,
   "anomali": null
  },
@@ -2840,16 +2876,16 @@
   "first_seen": "2026-11-26T21:45:59.715088+00:00",
   "anon": [],
   "corp": [
-   "rights issue"
+   "akuisisi"
   ],
   "stance": null,
   "value_bn": 0.0,
   "schedule": false,
   "party": false,
   "snippet": "Babak Baru Bayan Resources (BYAN) Usai Masuknya Haji Isam.  Babak Baru Bayan Resources (BYAN) Usai Masuknya Haji Isam &nbsp;&nbsp; TOPIK.ID",
-  "corroboration": 1,
+  "corroboration": 2,
   "response": null,
-  "score": 6,
+  "score": 11,
   "outcome": null,
   "anomali": null
  },
@@ -4103,7 +4139,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "c748fe9fb0db",
@@ -5552,7 +5592,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "302ad4c73a78",
@@ -5610,7 +5654,11 @@
   "response": null,
   "score": 19,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "382b7d7b49fb",
@@ -5970,7 +6018,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "65c80626687b",
@@ -6767,7 +6819,7 @@
  {
   "id": "248475f19220",
   "title": "Raksasa Keamanan Siber CrowdStrike Akuisisi Zscaler Senilai Rp800 Triliun",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcUptWURGZ0xZTmphZkVQd2ZCb0UwVlpuY0E0aVJtU1VNX2JXZ1JOLUpwZDFEYUc3djltTlRYMUNiUnpZM0VyeDNuV3BmQ3lwamhLSGdQcWdJMk9kdjh3TjBaUFZqa1F5czVHamhMNncyc250b2dFZHp5YmlNeXlWYmxLTHJ6UTRvQktHZFIyZkV5bVZqaHp3a2hRMDR2empVSlBRNHkyd2IxdHJ5TUt4SXkxNNIBtgFBVV95cUxQVVNUY3h2by1NWm9OU2ZDaF9RQy1jQXdnQ05hanV5QkQtQjVfYVc0QWctNmNsTGt6dFVGRXpsUl9JQUwyTzNrZHFORmhjLUQ5SUFIVkY0OVRvVU1lMVNkVFd4WVRPbVk0eUlDY3ZQRFQ0aGc3RHQ1VDU2TzgtaDlKZEw2Ry1iU2JUSGRvdlAzYVpTOG1wcUlWLVpid3RSN0xHbDhqcjEtcVJOQ2VZZ19LTUpCc19VZw?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMkNqbWRxWDg1eVlGSmRYQVQ4SFhpMi1wTmRlOTRaeGxFTzlCbnUtZ2xOOXIwa1cxN0RxQ2NOMWxoQmJxQjNCdk01RVF6clZLbFF6a1ZYU3lNYmZNRGdLY3pNaVZpdVBDQ3F0UkZIaDUzWWI0VjdIM2xjeC04ZWFUQUpRQ1BERHl4WFJUYWI3d2E4WFc1Q0Z4NU5fUFBGS3ZXb1BZLUpWMzVrM2tFMkQ2dGQyMNIBtgFBVV95cUxQVVNUY3h2by1NWm9OU2ZDaF9RQy1jQXdnQ05hanV5QkQtQjVfYVc0QWctNmNsTGt6dFVGRXpsUl9JQUwyTzNrZHFORmhjLUQ5SUFIVkY0OVRvVU1lMVNkVFd4WVRPbVk0eUlDY3ZQRFQ0aGc3RHQ1VDU2TzgtaDlKZEw2Ry1iU2JUSGRvdlAzYVpTOG1wcUlWLVpid3RSN0xHbDhqcjEtcVJOQ2VZZ19LTUpCc19VZw?oc=5",
   "media": "IDX Channel",
   "published": "2026-11-24T10:37:00+00:00",
   "tickers": [],
@@ -7650,7 +7702,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "70f223309779",
@@ -7866,7 +7922,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "601da5e093db",
@@ -9390,7 +9450,7 @@
   "asal": [],
   "first_seen": "2026-11-23T17:53:06.974028+00:00",
   "anon": [
-   "sumber yang mengetahui"
+   "menurut sumber"
   ],
   "corp": [],
   "stance": null,
@@ -10202,6 +10262,34 @@
   "anomali": null
  },
  {
+  "id": "26e5a02c30ff",
+  "title": "CDIA Alokasikan Dana Rp1 Triliun untuk Buyback Saham",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORzlZZFZsNXNvTGZrX3JuZVNMZ3pLd3J1X3BfSUVPQnpCY0VkNU9hM1RVdUwxZHhoNUVDMVpLYm1NblBSNEc3X2R3NGJMWnlEMUVleUZFSGhLeVJPNXN6a1RfazNjZkk4UF9IUUY1V2lVN2lwUVp0ajVCWWxjUkJvUlRMVEJWSExyelR6amRnbWhlTEJ2Z1HSAZsBQVVfeXFMUEhfN3VJZnhmbGR1QTQ5dGhwMFE0VXVJMjRmOUF5NHVKTGc3YUM5WDBYNC1hYlh6UDNISk1aN1FVdEFJbW52VVVuR2NmWHlBaEdsbjcwTnhGaW9meWl5RlhCOHRyZk83TmtaN0E1Yzh1c0w3UTQ3QWdUWWNNLVZscWRIV2h5cUhjVzU0cnh3Z3pBejNXX0xFWjk2aWc?oc=5",
+  "media": "IDX Channel",
+  "published": "2026-11-23T02:26:00+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [
+   "Pembelian/penjualan besar"
+  ],
+  "asal": [],
+  "first_seen": "2026-11-29T05:51:22.893268+00:00",
+  "anon": [],
+  "corp": [
+   "buyback"
+  ],
+  "stance": null,
+  "value_bn": 1000.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "CDIA Alokasikan Dana Rp1 Triliun untuk Buyback Saham.  CDIA Alokasikan Dana Rp1 Triliun untuk Buyback Saham &nbsp;&nbsp; IDX Channel",
+  "corroboration": 0,
+  "response": null,
+  "score": 19,
+  "outcome": null,
+  "anomali": null
+ },
+ {
   "id": "a720633e27ea",
   "title": "Bayan (BYAN) Gelar RUPSLB Usai Akuisisi Saham Oleh Haji Isam, Apa yang Perlu Dicermati? - Sinar Harapan",
   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYXI5ZTdfdjJyakZkTUtEb3RyQngtb2txSGtkbWU4REtDcmc5cXFjZHZ6N2ZqbFlBWXZJU0Q1SzZGNlVzYzhqUmxKTGRFQVBkUkRGREdPLWRWeEZySE9WNVVpV3NWZlRlWnlSWjE3SjdBTldUaXJDTEF0U1N3TF82VWx4TFVZdjlfdnFCVnlGVDE4aE05OFJjenMwZnNlUXlUdGhCUGtqenBNOGNwczFvNVZhbFRHMHRpWGJGN2FaSGF2OHZfaVFLQ2VKQ29EMEhI0gHQAUFVX3lxTE5hcjllN192MnJqRmRNS0RvdHJCeC1va3FIa2RtZThES0NyZzlxcWNkdno3ZmpsWUFZdklTRDVLNkY2VXNjOGpSbEpMZEVBUGRSREZER08tZFZ4RnJIT1Y1VWlXc1ZmVGVaeVJaMTdKN0FOV1RpckNMQXRTU3dMXzZVbHhMVVl2OV92cUJWeUZUMThoTTk4UmN6czBmc2VReVR0aEJQa2p6cE04Y3BzMW81VmFsVEcwdGlYYkY3YVpIYXY4dl9pUUtDZUpDb0QwSEg?oc=5",
@@ -10225,9 +10313,9 @@
   "schedule": false,
   "party": false,
   "snippet": "Bayan (BYAN) Gelar RUPSLB Usai Akuisisi Saham Oleh Haji Isam, Apa yang Perlu Dicermati? - Sinar Harapan.  Bayan (BYAN) Gelar RUPSLB Usai Akuisisi Saham Oleh Haji Isam, Apa yang Perlu Dicermati? - Sinar Harapan &nbsp;&nbsp; Sinar Harapan",
-  "corroboration": 1,
+  "corroboration": 2,
   "response": null,
-  "score": 6,
+  "score": 11,
   "outcome": null,
   "anomali": null
  },
@@ -10465,7 +10553,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "a627b4022b4d",
@@ -11523,7 +11615,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "1995d86583c9",
@@ -14061,7 +14157,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "a37d881b9b1c",
@@ -14173,7 +14273,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "d80d0ed236f4",
@@ -14261,7 +14365,11 @@
   "response": null,
   "score": 19,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "99f343d2e830",
@@ -14749,7 +14857,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "8f6a8a6b49dc",
@@ -16878,7 +16990,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "bdcb66076402",
@@ -18951,7 +19067,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "3d110404d793",
@@ -19201,7 +19321,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "ec9611bbda81",
@@ -22358,7 +22482,11 @@
   "response": null,
   "score": 26,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "c98b23e9e339",
@@ -22386,7 +22514,11 @@
   "response": null,
   "score": 21,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "c1fef08862b1",
@@ -22416,7 +22548,11 @@
   "response": null,
   "score": 11,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "f1936bfef4ed",
@@ -23181,7 +23317,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "9d5ee601b580",
@@ -23379,7 +23519,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "d25b777b438f",
@@ -23665,7 +23809,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "08ae46d4ae97",
@@ -23693,7 +23841,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "17aa6f8164ef",
@@ -24917,7 +25069,11 @@
   "response": null,
   "score": 22,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "825a49d14507",
@@ -25061,7 +25217,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "d93f631d1209",
@@ -25253,7 +25413,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "81eba6f2a8e8",
@@ -26358,7 +26522,11 @@
   "response": null,
   "score": 19,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "df4d0830f0be",
@@ -26626,7 +26794,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "c6eee19866ad",
@@ -29183,7 +29355,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "205e78573d0b",
@@ -34207,7 +34383,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "60f9cf7b714d",
@@ -38615,7 +38795,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "f6bc1342e1d8",
@@ -46478,7 +46662,11 @@
   "response": null,
   "score": 14,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "eb70f7253b47",
