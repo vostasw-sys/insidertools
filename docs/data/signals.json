@@ -2,7 +2,7 @@
  {
   "id": "61df57288f36",
   "title": "Rights Issue, Emiten KOTA Terbitkan 100 Miliar Saham",
-  "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNeFNxVzJGMkh1MzdDZm9ONENSUTBJNEF2NnNaajdxRkRBSEdYZmtuOEFOWVhZUlRBbHJUUXJMSTFpNEV0bVNfUnJlc1ZDRlFIeFBuSFYzUjhpWml6dGNINTVHZFAwZXVuNlpBQ2oxNkIzVEltcm5vODNIaU9VY2VnM3JFQ1c1UEJUMTQ1d1FVWl9Ia0NPdlJqRVI1cFhZaUpYZlVBZlIwXzMxYmVjTHZ6Qlo2ZkFEX0MzWDlmVS1BX2xnRTZpcGU3OHFDWWNSY3BxS1Z3blRCb0czX0p1V21CWGUtWm5TLVNVS2ROVnV0RzdBc0xNcFFHRtIB-AFBVV95cUxNeFNxVzJGMkh1MzdDZm9ONENSUTBJNEF2NnNaajdxRkRBSEdYZmtuOEFOWVhZUlRBbHJUUXJMSTFpNEV0bVNfUnJlc1ZDRlFIeFBuSFYzUjhpWml6dGNINTVHZFAwZXVuNlpBQ2oxNkIzVEltcm5vODNIaU9VY2VnM3JFQ1c1UEJUMTQ1d1FVWl9Ia0NPdlJqRVI1cFhZaUpYZlVBZlIwXzMxYmVjTHZ6Qlo2ZkFEX0MzWDlmVS1BX2xnRTZpcGU3OHFDWWNSY3BxS1Z3blRCb0czX0p1V21CWGUtWm5TLVNVS2ROVnV0RzdBc0xNcFFHRg?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcEExS1pZNjU4M1U5UmwyU0JNSWdfQnhZb0JiUUQ0d3g0TEhiWTFlQ2Ntek1nR1c3RUFaMlA5WkRpZ09lY2MzTEQya0FPN2pPQXV1bTJOVkJ1VnozOVU3bVY1M2ZQOHVDZDFJSjZJb3I4SEd4UVJzSGVDNDBCQVV1RTEyc2dpTFNaZ1FPLWdoZmRVNzZCSjd2SV9qM04?oc=5",
   "media": "Liputan6.com",
   "published": "2026-11-29T11:00:49+00:00",
   "tickers": [],
@@ -173,7 +173,7 @@
  {
   "id": "fdf75b21b8a2",
   "title": "Emiten EMAS Kantongi Restu Pemegang Saham untuk Private Placement",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRjVmR2dBNTJDTDNBa3dWZGdBakt5WG5pdnNZTHpCYmVZZGtlaEdHUi1LM1I4cjYzN2JmWE5OREJEQUFCRWhXWXJsRU94UHZ3VVZ2RjBicG5oODdqQXkwbllmc1NneWlGTjVlS3BHVGNJQ2ZoTFc5VndjRDlfdHF4Z2lDTG9CWU5UYzdrdzRvTHZVRFlRZENXMVBTTkF2VzhOQUdab3QtMkFybWM4TGM4?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRjVmR2dBNTJDTDNBa3dWZGdBakt5WG5pdnNZTHpCYmVZZGtlaEdHUi1LM1I4cjYzN2JmWE5OREJEQUFCRWhXWXJsRU94UHZ3VVZ2RjBicG5oODdqQXkwbllmc1NneWlGTjVlS3BHVGNJQ2ZoTFc5VndjRDlfdHF4Z2lDTG9CWU5UYzdrdzRvTHZVRFlRZENXMVBTTkF2VzhOQUdab3QtMkFybWM4TGM40gGkAUFVX3lxTE51Tk9jckJXWUJhSDd5M05UTVZpVjk5Si1tSXR4QVRPOVM4LVJuTHZNbEdvSDEyWDh1YUlWRFFhV0xPaWM2alh3THlSa3RiZFgwMkdmdVI4NmpMU1ZsYnF4WG5rN1Y1ZS1rU1drUzZ3UlRRTHNKQ1kzcFF2ZDhiYkdNWDBDb1VVZHpwNlJhOWYxYlh4UWZaaE91cV9BVGpkNmFxTVZ4?oc=5",
   "media": "Liputan6.com",
   "published": "2026-11-29T08:01:05+00:00",
   "tickers": [],
@@ -855,7 +855,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "888cf602d956",
@@ -1730,7 +1734,7 @@
  {
   "id": "d769eb64dfbd",
   "title": "Kontangi Restu Rights Issu, KOTA Incar Land Bank Baru Lewat Akuisisi Senilai Rp4,4 Triliun",
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbGU4eC1LSmk2MTVVLU96OHNyUFQzRmI4WVM2Vmx2eXYyQV9oUF9IRDJ2WFA3X2dyX2Vodi1YM2s1ZXlockpNSC1oWWIwUW9OV2VIM05Ua1lsTzc0a1pmeFlyNXFGZll0YnRpdXVyQ2dKUVdodEhJYmNkNVJGX3NuSjlMR2U3WXZjRFV6SXRWaEFueVg1Q09HQkdia3RwbEdkdi1DZzdFNWpUQXRvMHNaYVhaTE9OLXhmYzhQUHJiTkM2NXl0MHRBQ9IBywFBVV95cUxQQ1NoamMwa3c3Zk1TS003cUQ1cGlqOXpqb2JwM3NDdkhIUW1Cb1dzaE9jUEhERjBMSTNLYjZYRnVObGEzQ3pSZ0tNSHJ6cXdDYlpTbHpJQVdjZHZEeVlhREVrLWF4MGc0ZmZVeUhtREtpeHRMRUZZMHpBYkJSaG1UREl2TGlXVmw5Z2ctMk93UzlQTVp4dGJmazJSU0p2U0JscXpLOGtrbWc0R3E0Q1B1MnR4QktsTVdQTlFLTmk4eDFqam12QVpEc2dMaw?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQ1NoamMwa3c3Zk1TS003cUQ1cGlqOXpqb2JwM3NDdkhIUW1Cb1dzaE9jUEhERjBMSTNLYjZYRnVObGEzQ3pSZ0tNSHJ6cXdDYlpTbHpJQVdjZHZEeVlhREVrLWF4MGc0ZmZVeUhtREtpeHRMRUZZMHpBYkJSaG1UREl2TGlXVmw5Z2ctMk93UzlQTVp4dGJmazJSU0p2U0JscXpLOGtrbWc0R3E0Q1B1MnR4QktsTVdQTlFLTmk4eDFqam12QVpEc2dMa9IBywFBVV95cUxQQ1NoamMwa3c3Zk1TS003cUQ1cGlqOXpqb2JwM3NDdkhIUW1Cb1dzaE9jUEhERjBMSTNLYjZYRnVObGEzQ3pSZ0tNSHJ6cXdDYlpTbHpJQVdjZHZEeVlhREVrLWF4MGc0ZmZVeUhtREtpeHRMRUZZMHpBYkJSaG1UREl2TGlXVmw5Z2ctMk93UzlQTVp4dGJmazJSU0p2U0JscXpLOGtrbWc0R3E0Q1B1MnR4QktsTVdQTlFLTmk4eDFqam12QVpEc2dMaw?oc=5",
   "media": "IDX Channel",
   "published": "2026-11-27T09:47:00+00:00",
   "tickers": [],
@@ -2720,7 +2724,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "ad6e80963f5b",
@@ -3281,16 +3289,16 @@
   "first_seen": "2026-11-26T21:45:59.715088+00:00",
   "anon": [],
   "corp": [
-   "rights issue"
+   "akuisisi"
   ],
   "stance": null,
   "value_bn": 0.0,
   "schedule": false,
   "party": false,
   "snippet": "Anak Haji Isam Resmi Jadi Direktur Bayan Resources (BYAN).  Anak Haji Isam Resmi Jadi Direktur Bayan Resources (BYAN) &nbsp;&nbsp; TOPIK.ID",
-  "corroboration": 1,
+  "corroboration": 2,
   "response": null,
-  "score": 6,
+  "score": 11,
   "outcome": null,
   "anomali": null
  },
@@ -3309,16 +3317,16 @@
   "first_seen": "2026-11-26T21:45:59.715088+00:00",
   "anon": [],
   "corp": [
-   "rights issue"
+   "akuisisi"
   ],
   "stance": null,
   "value_bn": 0.0,
   "schedule": false,
   "party": false,
   "snippet": "Babak Baru Bayan Resources (BYAN) Usai Masuknya Haji Isam.  Babak Baru Bayan Resources (BYAN) Usai Masuknya Haji Isam &nbsp;&nbsp; TOPIK.ID",
-  "corroboration": 1,
+  "corroboration": 2,
   "response": null,
-  "score": 6,
+  "score": 11,
   "outcome": null,
   "anomali": null
  },
@@ -4572,7 +4580,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "c748fe9fb0db",
@@ -4710,7 +4722,11 @@
   "response": null,
   "score": 6,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "8cddf823ca8a",
@@ -5285,6 +5301,36 @@
   "schedule": false,
   "party": false,
   "snippet": "Surabaya Atur Pencatatan Menstruasi Siswi SD dan SMP.  Surabaya Atur Pencatatan Menstruasi Siswi SD dan SMP &nbsp;&nbsp; MediaKompeten",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "a2f4501211d6",
+  "title": "75 Saham Kejar Free Float 12,5% BEI, Siapa Pilih Delisting?",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbmtmM2I4WmItc0Jmel9SUG40Q3Z6NE1MSlJaa243emZqRlBpdmtuY2RqOTd4SHhYNzh6ZFdMdmFPUm1CZkIzQ095UVpxcGJIcmExUW81cjlWcXNJTnZZV0g0VmV1OXJfZmNORzlvbm5mOWN1akVsa1BCTHZGLU9ORmxnUklxSlhvbjNzajFTbURDQmVTTE9qNGVoRVg3LVAwVkdGODNhOWlfdkRiLW9fTjBDeDhCbDZoR1pBOU1UZ2ZJNmtrbmc?oc=5",
+  "media": "Mikirduit",
+  "published": "2026-11-25T08:09:05+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [
+   "Regulator (OJK/BEI)"
+  ],
+  "first_seen": "2026-11-29T13:35:17.657046+00:00",
+  "anon": [
+   "sedang menjajaki"
+  ],
+  "corp": [
+   "delisting"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "75 Saham Kejar Free Float 12,5% BEI, Siapa Pilih Delisting?.  75 Saham Kejar Free Float 12,5% BEI, Siapa Pilih Delisting? &nbsp;&nbsp; Mikirduit",
   "corroboration": 0,
   "response": null,
   "score": 16,
@@ -6077,7 +6123,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "302ad4c73a78",
@@ -6135,7 +6185,11 @@
   "response": null,
   "score": 19,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "382b7d7b49fb",
@@ -6495,7 +6549,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "65c80626687b",
@@ -7292,7 +7350,7 @@
  {
   "id": "248475f19220",
   "title": "Raksasa Keamanan Siber CrowdStrike Akuisisi Zscaler Senilai Rp800 Triliun",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMkNqbWRxWDg1eVlGSmRYQVQ4SFhpMi1wTmRlOTRaeGxFTzlCbnUtZ2xOOXIwa1cxN0RxQ2NOMWxoQmJxQjNCdk01RVF6clZLbFF6a1ZYU3lNYmZNRGdLY3pNaVZpdVBDQ3F0UkZIaDUzWWI0VjdIM2xjeC04ZWFUQUpRQ1BERHl4WFJUYWI3d2E4WFc1Q0Z4NU5fUFBGS3ZXb1BZLUpWMzVrM2tFMkQ2dGQyMNIBtgFBVV95cUxQVVNUY3h2by1NWm9OU2ZDaF9RQy1jQXdnQ05hanV5QkQtQjVfYVc0QWctNmNsTGt6dFVGRXpsUl9JQUwyTzNrZHFORmhjLUQ5SUFIVkY0OVRvVU1lMVNkVFd4WVRPbVk0eUlDY3ZQRFQ0aGc3RHQ1VDU2TzgtaDlKZEw2Ry1iU2JUSGRvdlAzYVpTOG1wcUlWLVpid3RSN0xHbDhqcjEtcVJOQ2VZZ19LTUpCc19VZw?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcUptWURGZ0xZTmphZkVQd2ZCb0UwVlpuY0E0aVJtU1VNX2JXZ1JOLUpwZDFEYUc3djltTlRYMUNiUnpZM0VyeDNuV3BmQ3lwamhLSGdQcWdJMk9kdjh3TjBaUFZqa1F5czVHamhMNncyc250b2dFZHp5YmlNeXlWYmxLTHJ6UTRvQktHZFIyZkV5bVZqaHp3a2hRMDR2empVSlBRNHkyd2IxdHJ5TUt4SXkxNNIBtgFBVV95cUxQVVNUY3h2by1NWm9OU2ZDaF9RQy1jQXdnQ05hanV5QkQtQjVfYVc0QWctNmNsTGt6dFVGRXpsUl9JQUwyTzNrZHFORmhjLUQ5SUFIVkY0OVRvVU1lMVNkVFd4WVRPbVk0eUlDY3ZQRFQ0aGc3RHQ1VDU2TzgtaDlKZEw2Ry1iU2JUSGRvdlAzYVpTOG1wcUlWLVpid3RSN0xHbDhqcjEtcVJOQ2VZZ19LTUpCc19VZw?oc=5",
   "media": "IDX Channel",
   "published": "2026-11-24T10:37:00+00:00",
   "tickers": [],
@@ -8175,7 +8233,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "70f223309779",
@@ -8391,7 +8453,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "601da5e093db",
@@ -11018,7 +11084,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "a627b4022b4d",
@@ -12076,7 +12146,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "1995d86583c9",
@@ -14614,7 +14688,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "a37d881b9b1c",
@@ -14726,7 +14804,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "d80d0ed236f4",
@@ -14814,7 +14896,11 @@
   "response": null,
   "score": 19,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "99f343d2e830",
@@ -15302,7 +15388,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "8f6a8a6b49dc",
@@ -17431,7 +17521,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "bdcb66076402",
@@ -19504,7 +19598,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "3d110404d793",
@@ -19754,7 +19852,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "ec9611bbda81",
@@ -22911,7 +23013,11 @@
   "response": null,
   "score": 26,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "c98b23e9e339",
@@ -22939,7 +23045,11 @@
   "response": null,
   "score": 21,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "c1fef08862b1",
@@ -22969,7 +23079,11 @@
   "response": null,
   "score": 11,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "f1936bfef4ed",
@@ -23734,7 +23848,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "9d5ee601b580",
@@ -23932,7 +24050,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "d25b777b438f",
@@ -24218,7 +24340,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "08ae46d4ae97",
@@ -24246,7 +24372,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "17aa6f8164ef",
@@ -25470,7 +25600,11 @@
   "response": null,
   "score": 22,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "825a49d14507",
@@ -25614,7 +25748,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "d93f631d1209",
@@ -25806,7 +25944,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "81eba6f2a8e8",
@@ -26911,7 +27053,11 @@
   "response": null,
   "score": 19,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "df4d0830f0be",
@@ -27179,7 +27325,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "c6eee19866ad",
@@ -29736,7 +29886,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "205e78573d0b",
@@ -34760,7 +34914,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "60f9cf7b714d",
@@ -39168,7 +39326,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "f6bc1342e1d8",
@@ -47031,7 +47193,11 @@
   "response": null,
   "score": 14,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "eb70f7253b47",
