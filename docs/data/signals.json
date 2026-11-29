@@ -1,5 +1,33 @@
 [
  {
+  "id": "1700da421b10",
+  "title": "OJK dan BEI Luncurkan Portal Transparansi Data Kepemilikan Saham Emiten",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTmRuZmhuamRjNzBoQ2tCMno0aWxoOU5INVhVRjFQeTBsMFExQ3JWTG94bWJhd2JHVmlLb2MxQUp6azhUTTBELUh1dWNpbXVDbEVMdlRXVFBKQUFZNnUzNWVSQ0ZSMnFCWmVBUTc5THpoMjZ2ckZiYkQzcWRRbDNCTXRtcTVrT2tMS0dGUWV1bGljVG1XRE01MWNTN3hNMXc4?oc=5",
+  "media": "gadget.qoo10.co.id",
+  "published": "2026-11-29T08:36:41+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [
+   "Regulator (OJK/BEI)"
+  ],
+  "first_seen": "2026-11-29T09:19:51.207411+00:00",
+  "anon": [],
+  "corp": [
+   "private placement"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "OJK dan BEI Luncurkan Portal Transparansi Data Kepemilikan Saham Emiten.  OJK dan BEI Luncurkan Portal Transparansi Data Kepemilikan Saham Emiten &nbsp;&nbsp; gadget.qoo10.co.id",
+  "corroboration": 0,
+  "response": null,
+  "score": 6,
+  "outcome": null,
+  "anomali": null
+ },
+ {
   "id": "a77606df8315",
   "title": "Gunakan Dana Rights Issue, BUVA Lunasi Utang Rp420 Miliar ke BMRI",
   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcHIzYnVMRjBpUTMwYUI3VjRHRjEwX3JpeWd4RGhNRkhkSTczcFgzS3hmbFNlbV84WGlhYXppejRCNVBBYUNJdGtHWm04RnI4el83eDJ6SnAtUGl0Q2hGQ2N2RHM3RnViM0thMThvTWt4Sl9FSHJMZHA1VTVWRFBsVnp2eklER2ZQdWZHbUtPNWc0cUlJZmcxMVExb0VuTW5DMUlXWXZn0gGrAUFVX3lxTE9yMXBaTVdEWFpsWXBkUDhTbDVLOVA5Vzk4MjNrcDJrS2pWNXozZGJYdlhEQ3lQM0ZBYWVPbG05RTlRSWV6WWxrYjhLM3RKQ2J5RGd6eHhWZ1lIU1RnRDN4cDdCcjhCdEcydW5xWlRlWUVxTTRDVVdtMlZreGxPelEwSUJqUGNHQk5DUUs2SHZ3SVVTZnQwdkw5YkZ4NmFZZklDV0hLXzlYYTItZw?oc=5",
@@ -2988,16 +3016,16 @@
   "first_seen": "2026-11-26T21:45:59.715088+00:00",
   "anon": [],
   "corp": [
-   "akuisisi"
+   "rights issue"
   ],
   "stance": null,
   "value_bn": 0.0,
   "schedule": false,
   "party": false,
   "snippet": "Peran Baru Low Tuck Kwong di Bayan Resources (BYAN).  Peran Baru Low Tuck Kwong di Bayan Resources (BYAN) &nbsp;&nbsp; TOPIK.ID",
-  "corroboration": 2,
+  "corroboration": 1,
   "response": null,
-  "score": 11,
+  "score": 6,
   "outcome": null,
   "anomali": null
  },
@@ -3018,16 +3046,16 @@
   "first_seen": "2026-11-26T21:45:59.715088+00:00",
   "anon": [],
   "corp": [
-   "akuisisi"
+   "rights issue"
   ],
   "stance": null,
   "value_bn": 0.0,
   "schedule": false,
   "party": false,
   "snippet": "Anak Haji Isam Resmi Jadi Direktur Bayan Resources (BYAN).  Anak Haji Isam Resmi Jadi Direktur Bayan Resources (BYAN) &nbsp;&nbsp; TOPIK.ID",
-  "corroboration": 2,
+  "corroboration": 1,
   "response": null,
-  "score": 11,
+  "score": 6,
   "outcome": null,
   "anomali": null
  },
@@ -3046,16 +3074,16 @@
   "first_seen": "2026-11-26T21:45:59.715088+00:00",
   "anon": [],
   "corp": [
-   "akuisisi"
+   "rights issue"
   ],
   "stance": null,
   "value_bn": 0.0,
   "schedule": false,
   "party": false,
   "snippet": "Babak Baru Bayan Resources (BYAN) Usai Masuknya Haji Isam.  Babak Baru Bayan Resources (BYAN) Usai Masuknya Haji Isam &nbsp;&nbsp; TOPIK.ID",
-  "corroboration": 2,
+  "corroboration": 1,
   "response": null,
-  "score": 11,
+  "score": 6,
   "outcome": null,
   "anomali": null
  },
@@ -8305,7 +8333,7 @@
   "asal": [],
   "first_seen": "2026-11-24T00:52:14.190065+00:00",
   "anon": [
-   "sumber yang mengetahui"
+   "menurut sumber"
   ],
   "corp": [],
   "stance": null,
@@ -9440,7 +9468,7 @@
   ],
   "first_seen": "2026-11-23T06:36:51.180923+00:00",
   "anon": [
-   "sumber yang mengetahui"
+   "menurut sumber"
   ],
   "corp": [],
   "stance": null,
@@ -9648,7 +9676,7 @@
   "asal": [],
   "first_seen": "2026-11-23T17:53:06.974028+00:00",
   "anon": [
-   "sumber yang mengetahui"
+   "menurut sumber"
   ],
   "corp": [],
   "stance": null,
@@ -10511,9 +10539,9 @@
   "schedule": false,
   "party": false,
   "snippet": "Bayan (BYAN) Gelar RUPSLB Usai Akuisisi Saham Oleh Haji Isam, Apa yang Perlu Dicermati? - Sinar Harapan.  Bayan (BYAN) Gelar RUPSLB Usai Akuisisi Saham Oleh Haji Isam, Apa yang Perlu Dicermati? - Sinar Harapan &nbsp;&nbsp; Sinar Harapan",
-  "corroboration": 2,
+  "corroboration": 1,
   "response": null,
-  "score": 11,
+  "score": 6,
   "outcome": null,
   "anomali": null
  },
