@@ -1,5 +1,61 @@
 [
  {
+  "id": "a77606df8315",
+  "title": "Gunakan Dana Rights Issue, BUVA Lunasi Utang Rp420 Miliar ke BMRI",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcHIzYnVMRjBpUTMwYUI3VjRHRjEwX3JpeWd4RGhNRkhkSTczcFgzS3hmbFNlbV84WGlhYXppejRCNVBBYUNJdGtHWm04RnI4el83eDJ6SnAtUGl0Q2hGQ2N2RHM3RnViM0thMThvTWt4Sl9FSHJMZHA1VTVWRFBsVnp2eklER2ZQdWZHbUtPNWc0cUlJZmcxMVExb0VuTW5DMUlXWXZn0gGrAUFVX3lxTE9yMXBaTVdEWFpsWXBkUDhTbDVLOVA5Vzk4MjNrcDJrS2pWNXozZGJYdlhEQ3lQM0ZBYWVPbG05RTlRSWV6WWxrYjhLM3RKQ2J5RGd6eHhWZ1lIU1RnRDN4cDdCcjhCdEcydW5xWlRlWUVxTTRDVVdtMlZreGxPelEwSUJqUGNHQk5DUUs2SHZ3SVVTZnQwdkw5YkZ4NmFZZklDV0hLXzlYYTItZw?oc=5",
+  "media": "IDX Channel",
+  "published": "2026-11-29T08:03:00+00:00",
+  "tickers": [
+   "BMRI"
+  ],
+  "uma": false,
+  "jenis": [
+   "Penerbitan saham"
+  ],
+  "asal": [],
+  "first_seen": "2026-11-29T08:11:25.511675+00:00",
+  "anon": [],
+  "corp": [
+   "rights issue"
+  ],
+  "stance": null,
+  "value_bn": 420.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Gunakan Dana Rights Issue, BUVA Lunasi Utang Rp420 Miliar ke BMRI.  Gunakan Dana Rights Issue, BUVA Lunasi Utang Rp420 Miliar ke BMRI &nbsp;&nbsp; IDX Channel",
+  "corroboration": 3,
+  "response": null,
+  "score": 25,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "cca67c93d960",
+  "title": "Pasar Bergejolak, Saatnya Menata Ulang Portofolio Investasi",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qeTZaTnZEWUN2a1RneExMNnVtcVlKdHdSMVIyWTVhQWlsVDFjdE5TUF9kbEJmME5xYzlvdDFBaEtyZU9pV3V6ZDBzNTRONTZYVkk2NDNiMFdlVU1jb1N6TDhKNEpRZw?oc=5",
+  "media": "TradingView",
+  "published": "2026-11-29T07:29:00+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-11-29T08:11:25.511675+00:00",
+  "anon": [
+   "mengincar"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Pasar Bergejolak, Saatnya Menata Ulang Portofolio Investasi.  Pasar Bergejolak, Saatnya Menata Ulang Portofolio Investasi &nbsp;&nbsp; TradingView",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
   "id": "92f289ed6b01",
   "title": "Emiten Ritel Berpeluang Dongkrak Penjualan pada Kuartal IV 2026",
   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yd0txeWIxQmo5eXU3dGI1REIwMEE5dF9GV1hoNWVsa1NHank0X2plR09mNW8xVWVHcTdWNXZNUlFIUkFhUUFPY2tmSWxrTXpyVFFoamNRTTV5Vi1lYnRZdHp2dGZBRUc5OUNkTFJB?oc=5",
@@ -580,7 +636,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "888cf602d956",
@@ -1455,7 +1515,7 @@
  {
   "id": "d769eb64dfbd",
   "title": "Kontangi Restu Rights Issu, KOTA Incar Land Bank Baru Lewat Akuisisi Senilai Rp4,4 Triliun",
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbGU4eC1LSmk2MTVVLU96OHNyUFQzRmI4WVM2Vmx2eXYyQV9oUF9IRDJ2WFA3X2dyX2Vodi1YM2s1ZXlockpNSC1oWWIwUW9OV2VIM05Ua1lsTzc0a1pmeFlyNXFGZll0YnRpdXVyQ2dKUVdodEhJYmNkNVJGX3NuSjlMR2U3WXZjRFV6SXRWaEFueVg1Q09HQkdia3RwbEdkdi1DZzdFNWpUQXRvMHNaYVhaTE9OLXhmYzhQUHJiTkM2NXl0MHRBQ9IBywFBVV95cUxQQ1NoamMwa3c3Zk1TS003cUQ1cGlqOXpqb2JwM3NDdkhIUW1Cb1dzaE9jUEhERjBMSTNLYjZYRnVObGEzQ3pSZ0tNSHJ6cXdDYlpTbHpJQVdjZHZEeVlhREVrLWF4MGc0ZmZVeUhtREtpeHRMRUZZMHpBYkJSaG1UREl2TGlXVmw5Z2ctMk93UzlQTVp4dGJmazJSU0p2U0JscXpLOGtrbWc0R3E0Q1B1MnR4QktsTVdQTlFLTmk4eDFqam12QVpEc2dMaw?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR2V6QVRtN1BhLUNPeUZONUlEZEdSMkV5YUtOX3RCQkNUcXBGNGtNOHE4cUFZc0lVYWRpWmh0eF9WZGttX1cxdURLX1Z5QXJnSHd2dU8td0lZWGFOTTVhTjZaTGJsRXRBTDJIOWZuOTk3bDJUSjlMWWFYS3FRbTJ4azAxc2VlcHc2STdNcWlDMHlndURfODU4NURaNXhqLV9Sa3d0eXBMdTVGY2JTUVZhTXFjWGoybS0tOGFkVW41dDZ2WURJelHSAcsBQVVfeXFMUENTaGpjMGt3N2ZNU0tNN3FENXBpajl6am9icDNzQ3ZISFFtQm9Xc2hPY1BIREYwTEkzS2I2WEZ1TmxhM0N6UmdLTUhyenF3Q2JaU2x6SUFXY2R2RHlZYURFay1heDBnNGZmVXlIbURLaXh0TEVGWTB6QWJCUmhtVERJdkxpV1ZsOWdnLTJPd1M5UE1aeHRiZmsyUlNKdlNCbHF6Szhra21nNEdxNENQdTJ0eEJLbE1XUE5RS05pOHgxamptdkFaRHNnTGs?oc=5",
   "media": "IDX Channel",
   "published": "2026-11-27T09:47:00+00:00",
   "tickers": [],
@@ -2393,7 +2453,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "ad6e80963f5b",
@@ -4245,7 +4309,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "c748fe9fb0db",
@@ -4410,6 +4478,34 @@
   "corroboration": 0,
   "response": null,
   "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "c95a5a5b7fba",
+  "title": "Prospek Saham BRPT Ditopang BREN dan CDIA Emiten Prajogo Pangestu - Bisnis.com",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNnFCaVladXBQUllhTDJleFBBclZhMGFodUVXejZ3aG5WendvUTNDV2tTb3NaMFhNVGIwd1Z0TmhhZ1ZoRUpLOWpORVNtTFRSQUpSMjFYZmx6WlpnSVpudmxsaldINjhuZGw2RmxPR05kZWZkZXYxTm5fMVJ6dXlBQm1ld2lfNGhUQTEzcEJRT0lqOENfc3ZkVl9JOXdPbjU2ZUZHV0x4RkVyd1JnMHd4NHJfdHJzUFgt?oc=5",
+  "media": "Bisnis.com - Market",
+  "published": "2026-11-26T01:30:15+00:00",
+  "tickers": [
+   "BREN"
+  ],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-11-29T08:11:25.511675+00:00",
+  "anon": [],
+  "corp": [
+   "private placement"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Prospek Saham BRPT Ditopang BREN dan CDIA Emiten Prajogo Pangestu - Bisnis.com.  Prospek Saham BRPT Ditopang BREN dan CDIA Emiten Prajogo Pangestu &nbsp;&nbsp; Bisnis.com - Market",
+  "corroboration": 2,
+  "response": null,
+  "score": 20,
   "outcome": null,
   "anomali": null
  },
@@ -5070,9 +5166,9 @@
   "schedule": false,
   "party": false,
   "snippet": "BUVA Lunasi Utang Bank Mandiri Rp420,39 Miliar Pakai Dana Rights Issue.  BUVA Lunasi Utang Bank Mandiri Rp420,39 Miliar Pakai Dana Rights Issue &nbsp;&nbsp; Emitennews.com",
-  "corroboration": 2,
+  "corroboration": 3,
   "response": null,
-  "score": 20,
+  "score": 25,
   "outcome": null,
   "anomali": null
  },
@@ -5265,9 +5361,9 @@
   "schedule": false,
   "party": false,
   "snippet": "BUVA Lunasi Utang Rp 420,39 Miliar ke Bank Mandiri.  BUVA Lunasi Utang Rp 420,39 Miliar ke Bank Mandiri &nbsp;&nbsp; Demokratis.co.id",
-  "corroboration": 2,
+  "corroboration": 3,
   "response": null,
-  "score": 17,
+  "score": 22,
   "outcome": null,
   "anomali": null
  },
@@ -5694,7 +5790,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "302ad4c73a78",
@@ -5752,7 +5852,11 @@
   "response": null,
   "score": 19,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "382b7d7b49fb",
@@ -6112,7 +6216,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "65c80626687b",
@@ -7792,7 +7900,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "70f223309779",
@@ -8008,7 +8120,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "601da5e093db",
@@ -8189,7 +8305,7 @@
   "asal": [],
   "first_seen": "2026-11-24T00:52:14.190065+00:00",
   "anon": [
-   "menurut sumber"
+   "sumber yang mengetahui"
   ],
   "corp": [],
   "stance": null,
@@ -9324,7 +9440,7 @@
   ],
   "first_seen": "2026-11-23T06:36:51.180923+00:00",
   "anon": [
-   "menurut sumber"
+   "sumber yang mengetahui"
   ],
   "corp": [],
   "stance": null,
@@ -9532,7 +9648,7 @@
   "asal": [],
   "first_seen": "2026-11-23T17:53:06.974028+00:00",
   "anon": [
-   "menurut sumber"
+   "sumber yang mengetahui"
   ],
   "corp": [],
   "stance": null,
@@ -10635,7 +10751,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "a627b4022b4d",
@@ -10905,9 +11025,9 @@
   "schedule": false,
   "party": false,
   "snippet": "HSC Naik 0,16%, Tanpa BREN Justru Turun 0,47%.  HSC Naik 0,16%, Tanpa BREN Justru Turun 0,47% &nbsp;&nbsp; https://feedberry.com/",
-  "corroboration": 1,
+  "corroboration": 2,
   "response": null,
-  "score": 6,
+  "score": 11,
   "outcome": null,
   "anomali": null
  },
@@ -11693,7 +11813,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "1995d86583c9",
@@ -14231,7 +14355,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "a37d881b9b1c",
@@ -14343,7 +14471,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "d80d0ed236f4",
@@ -14431,7 +14563,11 @@
   "response": null,
   "score": 19,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "99f343d2e830",
@@ -14919,7 +15055,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "8f6a8a6b49dc",
@@ -17048,7 +17188,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "bdcb66076402",
@@ -19121,7 +19265,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "3d110404d793",
@@ -19371,7 +19519,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "ec9611bbda81",
@@ -22528,7 +22680,11 @@
   "response": null,
   "score": 26,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "c98b23e9e339",
@@ -22556,7 +22712,11 @@
   "response": null,
   "score": 21,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "c1fef08862b1",
@@ -22586,7 +22746,11 @@
   "response": null,
   "score": 11,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "f1936bfef4ed",
@@ -23351,7 +23515,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "9d5ee601b580",
@@ -23549,7 +23717,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "d25b777b438f",
@@ -23835,7 +24007,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "08ae46d4ae97",
@@ -23863,7 +24039,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "17aa6f8164ef",
@@ -25087,7 +25267,11 @@
   "response": null,
   "score": 22,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "825a49d14507",
@@ -25231,7 +25415,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "d93f631d1209",
@@ -25423,7 +25611,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "81eba6f2a8e8",
@@ -26528,7 +26720,11 @@
   "response": null,
   "score": 19,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "df4d0830f0be",
@@ -26796,7 +26992,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "c6eee19866ad",
@@ -29353,7 +29553,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "205e78573d0b",
@@ -34377,7 +34581,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "60f9cf7b714d",
@@ -38785,7 +38993,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "f6bc1342e1d8",
@@ -46648,7 +46860,11 @@
   "response": null,
   "score": 14,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "eb70f7253b47",
