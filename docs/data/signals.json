@@ -1,5 +1,33 @@
 [
  {
+  "id": "cbc95d070013",
+  "title": "EMAS Kantongi Restu Private Placement 1,47 Miliar Saham, Siapkan Tambahan Modal 10% - Bisnis.com",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcmpTbzNJa2FCamM0SEhZSmJGYTg5OWpVcnk3elIwUHkwc0UzRjcwTzkwY01zOUJ4d1RjMUNVNDVqRnozUjVHb0NTVWtLVmxkMldJbXA4Z1BKWkhRLXhCcmdGRDBySmt5dm41ckdHbGV3aHVGdG1odXIya2E5NFZ0Yl9IcUs5ZWQ5bkttdl9oNW9LZ3J4ZXdGZFZteGdyS1RNeG15Y0tXLWhIdWQyTTBSOTBkSGkyQ1hvbWpEMTVBcEZ1UUs2ZEh2VXptMUQ?oc=5",
+  "media": "Bisnis.com - Market",
+  "published": "2026-11-29T03:50:12+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [
+   "Penerbitan saham"
+  ],
+  "asal": [],
+  "first_seen": "2026-11-29T04:31:39.183937+00:00",
+  "anon": [],
+  "corp": [
+   "private placement"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "EMAS Kantongi Restu Private Placement 1,47 Miliar Saham, Siapkan Tambahan Modal 10% - Bisnis.com.  EMAS Kantongi Restu Private Placement 1,47 Miliar Saham, Siapkan Tambahan Modal 10% &nbsp;&nbsp; Bisnis.com - Market",
+  "corroboration": 0,
+  "response": null,
+  "score": 15,
+  "outcome": null,
+  "anomali": null
+ },
+ {
   "id": "c9252759f93f",
   "title": "CDIA disorot BEI soal aksi korporasi hingga rencana pengendali",
   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbTh5QXZDNWpQU01rUUlLWUdQa2pwVGpHdnRnMzBJZ3RJcElPX1RyM1pjcjlmdV9CeFhYeU9sSWZVSm5hOG5YSi1jb1VXR3dzTlZqQk1VWFpVbVZYRHlDTjZyTkJuZi03LWUwYXdtYjdNTGc4WVQ2cGNmcWF3NDdjSko5Y0owV19Hb0ROVkstNEdZay1aR1lCNlEwY0M3Q3Z3WU9NeUVNcXlydw?oc=5",
@@ -442,11 +470,7 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.17,
-   "abn5": 0.48,
-   "last": "2026-11-27"
-  }
+  "anomali": null
  },
  {
   "id": "888cf602d956",
@@ -2227,11 +2251,7 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.17,
-   "abn5": 0.48,
-   "last": "2026-11-27"
-  }
+  "anomali": null
  },
  {
   "id": "ad6e80963f5b",
@@ -4083,11 +4103,7 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.17,
-   "abn5": 0.48,
-   "last": "2026-11-27"
-  }
+  "anomali": null
  },
  {
   "id": "c748fe9fb0db",
@@ -5536,11 +5552,7 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.17,
-   "abn5": 0.48,
-   "last": "2026-11-27"
-  }
+  "anomali": null
  },
  {
   "id": "302ad4c73a78",
@@ -5598,11 +5610,7 @@
   "response": null,
   "score": 19,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.17,
-   "abn5": 0.48,
-   "last": "2026-11-27"
-  }
+  "anomali": null
  },
  {
   "id": "382b7d7b49fb",
@@ -5962,11 +5970,7 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.17,
-   "abn5": 0.48,
-   "last": "2026-11-27"
-  }
+  "anomali": null
  },
  {
   "id": "65c80626687b",
@@ -7646,11 +7650,7 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.17,
-   "abn5": 0.48,
-   "last": "2026-11-27"
-  }
+  "anomali": null
  },
  {
   "id": "70f223309779",
@@ -7866,11 +7866,7 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.17,
-   "abn5": 0.48,
-   "last": "2026-11-27"
-  }
+  "anomali": null
  },
  {
   "id": "601da5e093db",
@@ -9186,7 +9182,7 @@
   ],
   "first_seen": "2026-11-23T06:36:51.180923+00:00",
   "anon": [
-   "menurut sumber"
+   "sumber yang mengetahui"
   ],
   "corp": [],
   "stance": null,
@@ -9394,7 +9390,7 @@
   "asal": [],
   "first_seen": "2026-11-23T17:53:06.974028+00:00",
   "anon": [
-   "menurut sumber"
+   "sumber yang mengetahui"
   ],
   "corp": [],
   "stance": null,
@@ -10469,11 +10465,7 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.17,
-   "abn5": 0.48,
-   "last": "2026-11-27"
-  }
+  "anomali": null
  },
  {
   "id": "a627b4022b4d",
@@ -11531,11 +11523,7 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.17,
-   "abn5": 0.48,
-   "last": "2026-11-27"
-  }
+  "anomali": null
  },
  {
   "id": "1995d86583c9",
@@ -14073,11 +14061,7 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.17,
-   "abn5": 0.48,
-   "last": "2026-11-27"
-  }
+  "anomali": null
  },
  {
   "id": "a37d881b9b1c",
@@ -14189,11 +14173,7 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.17,
-   "abn5": 0.48,
-   "last": "2026-11-27"
-  }
+  "anomali": null
  },
  {
   "id": "d80d0ed236f4",
@@ -14281,11 +14261,7 @@
   "response": null,
   "score": 19,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.17,
-   "abn5": 0.48,
-   "last": "2026-11-27"
-  }
+  "anomali": null
  },
  {
   "id": "99f343d2e830",
@@ -14773,11 +14749,7 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.17,
-   "abn5": 0.48,
-   "last": "2026-11-27"
-  }
+  "anomali": null
  },
  {
   "id": "8f6a8a6b49dc",
@@ -16906,11 +16878,7 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.17,
-   "abn5": 0.48,
-   "last": "2026-11-27"
-  }
+  "anomali": null
  },
  {
   "id": "bdcb66076402",
@@ -18983,11 +18951,7 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.17,
-   "abn5": 0.48,
-   "last": "2026-11-27"
-  }
+  "anomali": null
  },
  {
   "id": "3d110404d793",
@@ -19237,11 +19201,7 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.17,
-   "abn5": 0.48,
-   "last": "2026-11-27"
-  }
+  "anomali": null
  },
  {
   "id": "ec9611bbda81",
@@ -22398,11 +22358,7 @@
   "response": null,
   "score": 26,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.17,
-   "abn5": 0.48,
-   "last": "2026-11-27"
-  }
+  "anomali": null
  },
  {
   "id": "c98b23e9e339",
@@ -22430,11 +22386,7 @@
   "response": null,
   "score": 21,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.17,
-   "abn5": 0.48,
-   "last": "2026-11-27"
-  }
+  "anomali": null
  },
  {
   "id": "c1fef08862b1",
@@ -22464,11 +22416,7 @@
   "response": null,
   "score": 11,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.17,
-   "abn5": 0.48,
-   "last": "2026-11-27"
-  }
+  "anomali": null
  },
  {
   "id": "f1936bfef4ed",
@@ -23233,11 +23181,7 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.17,
-   "abn5": 0.48,
-   "last": "2026-11-27"
-  }
+  "anomali": null
  },
  {
   "id": "9d5ee601b580",
@@ -23435,11 +23379,7 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.17,
-   "abn5": 0.48,
-   "last": "2026-11-27"
-  }
+  "anomali": null
  },
  {
   "id": "d25b777b438f",
@@ -23725,11 +23665,7 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.17,
-   "abn5": 0.48,
-   "last": "2026-11-27"
-  }
+  "anomali": null
  },
  {
   "id": "08ae46d4ae97",
@@ -23757,11 +23693,7 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.17,
-   "abn5": 0.48,
-   "last": "2026-11-27"
-  }
+  "anomali": null
  },
  {
   "id": "17aa6f8164ef",
@@ -24985,11 +24917,7 @@
   "response": null,
   "score": 22,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.17,
-   "abn5": 0.48,
-   "last": "2026-11-27"
-  }
+  "anomali": null
  },
  {
   "id": "825a49d14507",
@@ -25133,11 +25061,7 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.17,
-   "abn5": 0.48,
-   "last": "2026-11-27"
-  }
+  "anomali": null
  },
  {
   "id": "d93f631d1209",
@@ -25329,11 +25253,7 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.17,
-   "abn5": 0.48,
-   "last": "2026-11-27"
-  }
+  "anomali": null
  },
  {
   "id": "81eba6f2a8e8",
@@ -26438,11 +26358,7 @@
   "response": null,
   "score": 19,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.17,
-   "abn5": 0.48,
-   "last": "2026-11-27"
-  }
+  "anomali": null
  },
  {
   "id": "df4d0830f0be",
@@ -26710,11 +26626,7 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.17,
-   "abn5": 0.48,
-   "last": "2026-11-27"
-  }
+  "anomali": null
  },
  {
   "id": "c6eee19866ad",
@@ -29271,11 +29183,7 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.17,
-   "abn5": 0.48,
-   "last": "2026-11-27"
-  }
+  "anomali": null
  },
  {
   "id": "205e78573d0b",
@@ -34299,11 +34207,7 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.17,
-   "abn5": 0.48,
-   "last": "2026-11-27"
-  }
+  "anomali": null
  },
  {
   "id": "60f9cf7b714d",
@@ -38711,11 +38615,7 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.17,
-   "abn5": 0.48,
-   "last": "2026-11-27"
-  }
+  "anomali": null
  },
  {
   "id": "f6bc1342e1d8",
@@ -46578,11 +46478,7 @@
   "response": null,
   "score": 14,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.17,
-   "abn5": 0.48,
-   "last": "2026-11-27"
-  }
+  "anomali": null
  },
  {
   "id": "eb70f7253b47",
