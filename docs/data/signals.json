@@ -1,5 +1,151 @@
 [
  {
+  "id": "2259844cbc3a",
+  "title": "Mitratel Gelontorkan Rp 500 Miliar untuk Buyback Saham MTEL",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nVXhSY2g3ZXY5WlNDX09nM3Nkc2RWWEs5U3JDcElkbUpoLUFDamhMbC1zc0xPbTBxc0Z1VjZkS2llRFo4ZGkyOVN3R0F3TzNiNHg3cDZ1OXd3NW5XNmkzblBiUU1ITEdUdjFj?oc=5",
+  "media": "MediaKompeten",
+  "published": "2026-11-30T23:47:00+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [
+   "Pembelian/penjualan besar"
+  ],
+  "asal": [],
+  "first_seen": "2026-11-30T23:53:18.096532+00:00",
+  "anon": [],
+  "corp": [
+   "buyback"
+  ],
+  "stance": null,
+  "value_bn": 500.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Mitratel Gelontorkan Rp 500 Miliar untuk Buyback Saham MTEL.  Mitratel Gelontorkan Rp 500 Miliar untuk Buyback Saham MTEL &nbsp;&nbsp; MediaKompeten",
+  "corroboration": 0,
+  "response": null,
+  "score": 12,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "11914606a1e4",
+  "title": "Terjerat PKPU, Rugi WEGE Makin Bengkak",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sUWNLOWJrYXVLWWthN1ZkQWNTSVhabW9HZHdiOHh2M1VBZy16djdnQ3ZVMF9URTktajFYMEQ5V0g4UU5OXy1MN0ExQlFISjhmMk5Id0hVZVdzWXV3cDV0anZ0SmNXMGY1RUhXclAxZUZ6SzUzWl9FRQ?oc=5",
+  "media": "Emitennews.com",
+  "published": "2026-11-30T23:24:00+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [
+   "Utang/restrukturisasi"
+  ],
+  "asal": [],
+  "first_seen": "2026-11-30T23:53:18.096532+00:00",
+  "anon": [],
+  "corp": [
+   "pkpu"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Terjerat PKPU, Rugi WEGE Makin Bengkak.  Terjerat PKPU, Rugi WEGE Makin Bengkak &nbsp;&nbsp; Emitennews.com",
+  "corroboration": 0,
+  "response": null,
+  "score": 9,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "423c6dae966a",
+  "title": "Prakiraan Harga GBP/JPY: Penjual Mengincar 207,00 saat Pivot 208,50 Membatasi Kenaikan",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQX3U4dFlnNnZOQzVDVUVMZGgwT29fQkFNcWNab2xlSFlPbVhFa1pIV2E1VlJsZjMtWUNGX25fUEFIdzN4UWhuNEdYNllNYmxUYjc5d1pFSkJDVTFSaFpjRzlpeGJ3LTd3SUpFSTFrUHV5ZG5vTUExQWw4RnRiQVR5ZnUyQWdwMl9KaHZlMXZqaTVwbkFaem9uUUEyaHA2RDltNkRySnBPM2hYZHJUdXhDMGV0eDNsclAtWXpLazVRQ0MzNlpuWU1nZFE0Zw?oc=5",
+  "media": "www.fxstreet-id.com",
+  "published": "2026-11-30T22:42:43+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-11-30T23:53:18.096532+00:00",
+  "anon": [
+   "mengincar"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Prakiraan Harga GBP/JPY: Penjual Mengincar 207,00 saat Pivot 208,50 Membatasi Kenaikan.  Prakiraan Harga GBP/JPY: Penjual Mengincar 207,00 saat Pivot 208,50 Membatasi Kenaikan &nbsp;&nbsp; www.fxstreet-id.com",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "24615291d1c3",
+  "title": "Go Private, SMBC Indonesia (BTPN) Sodorkan Harga Penawaran 2 Kali Lipat",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdTh3U0YxWE4xcnMzNXFnODJraXdvOWNrUktrbi0ycXZDQldiaU5DSFh6bDVtMGxhTDFoVU1jM0NzaEN3TWFiT3FROEpKelRCTEZQeklnUDhZdGVQNnJBNU5naDJfbkRzUTZ5TFVVcjhzNWxTbC1OWU5fM0NXWXFkNURtaHVnWkhFaW5HQUtjNTdtc0g3M3lHcEFJZ2xYX0kwUG51azlBWVBHdnFTYlhsNNIBsAFBVV95cUxPdTh3U0YxWE4xcnMzNXFnODJraXdvOWNrUktrbi0ycXZDQldiaU5DSFh6bDVtMGxhTDFoVU1jM0NzaEN3TWFiT3FROEpKelRCTEZQeklnUDhZdGVQNnJBNU5naDJfbkRzUTZ5TFVVcjhzNWxTbC1OWU5fM0NXWXFkNURtaHVnWkhFaW5HQUtjNTdtc0g3M3lHcEFJZ2xYX0kwUG51azlBWVBHdnFTYlhsNA?oc=5",
+  "media": "IDX Channel",
+  "published": "2026-11-30T22:00:00+00:00",
+  "tickers": [
+   "BTPN"
+  ],
+  "uma": false,
+  "jenis": [
+   "M&A"
+  ],
+  "asal": [],
+  "first_seen": "2026-11-30T23:53:18.096532+00:00",
+  "anon": [],
+  "corp": [
+   "go private"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Go Private, SMBC Indonesia (BTPN) Sodorkan Harga Penawaran 2 Kali Lipat.  Go Private, SMBC Indonesia (BTPN) Sodorkan Harga Penawaran 2 Kali Lipat &nbsp;&nbsp; IDX Channel",
+  "corroboration": 3,
+  "response": null,
+  "score": 19,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "602823fb5541",
+  "title": "Babak Baru UNVR Usai Divestasi Bisnis Makanan",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRUwxbWdSOF8tRkV2X3MwR3A1aDM0QXpQNm03WGI4dnJBUFFWbGhZcWRMRlhuTV8zT0tUd2czdEZqTnU4Y1RVNlhoNk9ncmFnSm95ZFZlRGJEQkJUUFRsZUg2T2pIN0ZiUEhDMmg5N2xVU1pBYXZVMENuY3poZUZ4UlZqSzdjWmZpNFJMb3l6TDlyLTkxNjlkMUpuTzQzSVZzTEdEcElxNklUUQ?oc=5",
+  "media": "Bisnis Indonesia e-Paper",
+  "published": "2026-11-30T19:00:00+00:00",
+  "tickers": [
+   "UNVR"
+  ],
+  "uma": false,
+  "jenis": [
+   "M&A"
+  ],
+  "asal": [],
+  "first_seen": "2026-11-30T23:53:18.096532+00:00",
+  "anon": [],
+  "corp": [
+   "divestasi"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Babak Baru UNVR Usai Divestasi Bisnis Makanan.  Babak Baru UNVR Usai Divestasi Bisnis Makanan &nbsp;&nbsp; Bisnis Indonesia e-Paper",
+  "corroboration": 5,
+  "response": null,
+  "score": 40,
+  "outcome": null,
+  "anomali": {
+   "vol_z": 0.84,
+   "abn5": 5.81,
+   "last": "2026-11-27"
+  }
+ },
+ {
   "id": "d315ee360d40",
   "title": "Perusahaan Jepang Tokyu Construction Resmi Kuasai 25% Saham DGIK, Akuisisi 1,38 Miliar Saham",
   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPazdWanFkMnFfWE1uREZEN2hpSFpka1NjVFZRU2tkZWhOX3lZaEVXS1dvZXJpby1FamxsbHR5cTZiZEY4TFJqNEhfUEhPWE9VcGc1dXQ5MjA3UzdyaEJSRXh3UVYyTjhYellrVTNRT2J3UzMwXzdwdk9Ta0RBUnM5UWx4TkxFbnQtZ1VmRVppV1lURFZGMzFPLVdGOFRfVDctWTZtUWhQQlJ6Z20yR29rNkx0WUpqaHBudmc?oc=5",
@@ -51,7 +197,7 @@
   "schedule": false,
   "party": false,
   "snippet": "Proyeksi UNVR Usai Divestasi Rp20,5 T, Peluang Dividen Rp421 per Saham.  Proyeksi UNVR Usai Divestasi Rp20,5 T, Peluang Dividen Rp421 per Saham &nbsp;&nbsp; Emitennews.com",
-  "corroboration": 4,
+  "corroboration": 5,
   "response": null,
   "score": 34,
   "outcome": null,
@@ -250,9 +396,9 @@
   "schedule": false,
   "party": false,
   "snippet": "SMBC Indonesia (BTPN) Umumkan Harga Tender Offer Go Private Rp4.500 per Saham.  SMBC Indonesia (BTPN) Umumkan Harga Tender Offer Go Private Rp4.500 per Saham &nbsp;&nbsp; Bisnis.com",
-  "corroboration": 2,
+  "corroboration": 3,
   "response": null,
-  "score": 20,
+  "score": 25,
   "outcome": null,
   "anomali": null
  },
@@ -724,7 +870,7 @@
   "schedule": false,
   "party": false,
   "snippet": "Stockbit Sebut Divestasi Bisnis Makanan Unilever (UNVR) Tergolong Positif - Bisnis.com.  Stockbit Sebut Divestasi Bisnis Makanan Unilever (UNVR) Tergolong Positif &nbsp;&nbsp; Bisnis.com - Market",
-  "corroboration": 4,
+  "corroboration": 5,
   "response": null,
   "score": 40,
   "outcome": null,
@@ -786,7 +932,7 @@
   "schedule": false,
   "party": false,
   "snippet": "Divestasi Rp 20,5 T, Unilever (UNVR) Berpotensi Guyur Dividen Jumbo di 2027?.  Divestasi Rp 20,5 T, Unilever (UNVR) Berpotensi Guyur Dividen Jumbo di 2027? &nbsp;&nbsp; Katadata.co.id",
-  "corroboration": 4,
+  "corroboration": 5,
   "response": null,
   "score": 37,
   "outcome": null,
@@ -1040,7 +1186,7 @@
   "schedule": false,
   "party": false,
   "snippet": "UNVR Segera Divestasi Bisnis Makanan.  UNVR Segera Divestasi Bisnis Makanan &nbsp;&nbsp; KONTAN",
-  "corroboration": 4,
+  "corroboration": 5,
   "response": null,
   "score": 40,
   "outcome": null,
@@ -2988,7 +3134,7 @@
   "schedule": false,
   "party": false,
   "snippet": "Ini Alasan Unilever (UNVR) Divestasi Bisnis Makanan Rp20,5 Triliun ke McCormick - Bisnis.com.  Ini Alasan Unilever (UNVR) Divestasi Bisnis Makanan Rp20,5 Triliun ke McCormick &nbsp;&nbsp; Bisnis.com - Market",
-  "corroboration": 4,
+  "corroboration": 5,
   "response": null,
   "score": 50,
   "outcome": null,
@@ -9192,7 +9338,7 @@
  {
   "id": "f73cb324375c",
   "title": "BSI Siapkan Rights Issue Demi Penuhi Struktur Kepemilikan Saham Sesuai Standar Global",
-  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNX25GcF8tYVRCQ3J4X0FnRWFybmtXUkFaWDdLV1hWbXJUTkFwUTMwTm9pQmpvUDlXeDZLaHBta1cya2VqbDR6WElaNTJKWVlwSy04QXNFVjY4S3FJbEhuRTZGekE2bDlPSzVsTjFDSDZmWTVNSDhTRUhMQS1FQ3VEUXA2Vmx2NkxzQUpxdVhUNmx2VVhpT25OajE4ZVhJVC1XSU04eWlOczkxOXdxM2s3OFduckxYOFFqclY4ctIBwgFBVV95cUxNdFNobnQyWVZWUWh6dkdFYTY5dElTNE9IcW90eHJiNTctOW9XY2FXMzh6eGhWajAtYWgwTExsanYyNVlYSmZ0ZEtobk9kVUpUMjlIZE1FbnRjbWJkeUlYQlhwVF9aTFVWSmRQUlhINjR3d0FWd2k0UXVOamR2bnhfbklfMUV1akJsVUo2QWNsc2dtdjVVRVVMVUxxZ3F3aF9ycFBIblpjSWdobjJVQXNqOE53ZGJoUV82bTZaQnEwYkNyUQ?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcTVtVnZLVzFJSm93eVNZOGVkbm1LY3NJRjNELTVmZjJzWVgwR3RMUi1YSmFueGk4Z3M4SEFFclE0QzlMemowWDhfOHktNnQyVHNzbm5sRUZGZnZKdnFQODRpM0doQW5DbnJyUzh2czBTSldwVHBWSVhMTHdFT0g5MHBrb09ZbTViMmlKSnVhT19RcGpPMlJtMllTZF9VcW5DZ01feFg1Y3otd2xGbzJwbEpWMlh4RHhCOENIT3BsMNIBwgFBVV95cUxNdFNobnQyWVZWUWh6dkdFYTY5dElTNE9IcW90eHJiNTctOW9XY2FXMzh6eGhWajAtYWgwTExsanYyNVlYSmZ0ZEtobk9kVUpUMjlIZE1FbnRjbWJkeUlYQlhwVF9aTFVWSmRQUlhINjR3d0FWd2k0UXVOamR2bnhfbklfMUV1akJsVUo2QWNsc2dtdjVVRVVMVUxxZ3F3aF9ycFBIblpjSWdobjJVQXNqOE53ZGJoUV82bTZaQnEwYkNyUQ?oc=5",
   "media": "IDX Channel",
   "published": "2026-11-24T13:15:00+00:00",
   "tickers": [],
@@ -9623,7 +9769,7 @@
   ],
   "first_seen": "2026-11-27T05:59:07.357238+00:00",
   "anon": [
-   "menurut sumber"
+   "sumber yang mengetahui"
   ],
   "corp": [],
   "stance": null,
