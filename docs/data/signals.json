@@ -482,6 +482,32 @@
   "anomali": null
  },
  {
+  "id": "3cf0965d7657",
+  "title": "FIFA Jadi Korban Serangan Siber, Data Pribadi dan Informasi Bisnis Bocor",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWjhNVXNFc0tvODEzcTFRQWRBYmRDckUzUV9iVTIyUWN4U3ZTQ0VmN0EyRVJyZm95M2VReVc2c1k5eFZobHdOZGtodUx1ODF3LTRpUFlWNGNOdnd0b0M3bUM2YWVBZlV1VjAwZUhSamlaeVlCRDBsYWRxWVBzNkZ2bk50U1ZWMl96MmpIMDFEbzVLNXlpQjZpODJwdjcydUF3aVVMeUdQUTJyUTFJ?oc=5",
+  "media": "Akurat Banten",
+  "published": "2026-11-30T08:26:33+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-11-30T21:18:37.745516+00:00",
+  "anon": [
+   "sumber yang mengetahui"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "FIFA Jadi Korban Serangan Siber, Data Pribadi dan Informasi Bisnis Bocor.  FIFA Jadi Korban Serangan Siber, Data Pribadi dan Informasi Bisnis Bocor &nbsp;&nbsp; Akurat Banten",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
   "id": "0e2cd54646b3",
   "title": "BEI Minta CDIA Jelaskan Pergerakan Saham yang Volatil",
   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1pV2RGY1FxNWprVlU1V1pYLU15MndSV1lzUng2MHVCYzZ4S0JDMUZZT1dxb1lUM1phN0I0cGhhSC0tdHdQbnBYdnVpTXZ5ZGxDVGlST0VkZUNsbzNZbXpWV3pB?oc=5",
@@ -1971,6 +1997,34 @@
   "schedule": false,
   "party": false,
   "snippet": "OJK Bantah Kabar SMBC Indonesia Bakal Delisting dari BEI.  OJK Bantah Kabar SMBC Indonesia Bakal Delisting dari BEI &nbsp;&nbsp; IDX Channel",
+  "corroboration": 0,
+  "response": null,
+  "score": 9,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "da098e4fc6bf",
+  "title": "KIJA Akuisisi Kawasan Industri di Jawa Tengah",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9rZi1oNFBiR1BwRTVfZGcyMWdmR2tZQk93Z3VpcVQ4SkIxMXd2Rzc2NDlKSDlleWktU0F6MnI4VXVILXVYdG5XcjhoTV95U0piek5FZHpKdUJBcTF6TnJXaG90QzREdXdhbFhMeDAwSVVuc2dYVzNyUkJ3MGFqUQ?oc=5",
+  "media": "Emitennews.com",
+  "published": "2026-11-28T08:00:00+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [
+   "M&A"
+  ],
+  "asal": [],
+  "first_seen": "2026-11-30T21:18:37.745516+00:00",
+  "anon": [],
+  "corp": [
+   "akuisisi"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "KIJA Akuisisi Kawasan Industri di Jawa Tengah.  KIJA Akuisisi Kawasan Industri di Jawa Tengah &nbsp;&nbsp; Emitennews.com",
   "corroboration": 0,
   "response": null,
   "score": 9,
@@ -9541,7 +9595,7 @@
   ],
   "first_seen": "2026-11-27T05:59:07.357238+00:00",
   "anon": [
-   "sumber yang mengetahui"
+   "menurut sumber"
   ],
   "corp": [],
   "stance": null,
