@@ -1,5 +1,65 @@
 [
  {
+  "id": "67809ced5311",
+  "title": "UNVR Segera Divestasi Bisnis Makanan",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kT2xiLVBhbFpJOTREZjJkWHhPNHhfelRoM0tTVFFMYmZINjhENnotNmM4M01lQmVJaE1xOVk0X1VHdnBaWGx0aWhtenFJaEVhVXdnMzVJakpQT2VWU2VrbDZQbU1BY1BwVHl4NzlLcmU1UmNySVpzZm9R?oc=5",
+  "media": "KONTAN",
+  "published": "2026-11-30T00:47:55+00:00",
+  "tickers": [
+   "UNVR"
+  ],
+  "uma": false,
+  "jenis": [
+   "M&A"
+  ],
+  "asal": [],
+  "first_seen": "2026-11-30T00:52:59.394427+00:00",
+  "anon": [],
+  "corp": [
+   "divestasi"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "UNVR Segera Divestasi Bisnis Makanan.  UNVR Segera Divestasi Bisnis Makanan &nbsp;&nbsp; KONTAN",
+  "corroboration": 2,
+  "response": null,
+  "score": 35,
+  "outcome": null,
+  "anomali": {
+   "vol_z": 0.12,
+   "abn5": 5.81,
+   "last": "2026-11-27"
+  }
+ },
+ {
+  "id": "d84f4271bd27",
+  "title": "Inflasi November hingga Tingkat Pengangguran AS Jadi Perhatian Pekan Ini",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQamRRVjNuMTR4WmVQemQtVnl3SFhRYjBUYVpjdUc1elplaFBZQk5vbkgwOXRWRDF0N0lMQ3pFUHM0UjhLTmRSYkxELW9SdzU2OWRBWGdvbTlkWE5DV0VGeXlOV2oza3BiaVRfbFFpemFWeTVXUXZlQzBDM0kwbW5UY1h1MjdZYWpReTlESjloeUM5emtGNzNIeGcyYktFU2JTcVd5LV9BUWZodEktdnFUcVQyeE5CVFpV0gGuAUFVX3lxTE1MSDVVSWFXSVVkSlhjQ1ptSUd2SUtRQXg3bGFMOEFodWcyMVd1Rlo0VjQ1QkdMR2lGbkkyTG1vblZDWlhuVEE4QU5fNXc2YjVfWWRkanFCSnFUdF81a3JrczVCOVFQcnJ2ZmhaR2lnV0NHM2ZUYldPNktSY2VzTWQxejZoblhIUXVONGtRMkFKY21RclVvYXpzblhQWTExaWd4SjMyVllQamFodTlSdw?oc=5",
+  "media": "Liputan6.com",
+  "published": "2026-11-30T00:45:26+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-11-30T00:52:59.394427+00:00",
+  "anon": [],
+  "corp": [
+   "rights issue"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Inflasi November hingga Tingkat Pengangguran AS Jadi Perhatian Pekan Ini.  Inflasi November hingga Tingkat Pengangguran AS Jadi Perhatian Pekan Ini &nbsp;&nbsp; Liputan6.com",
+  "corroboration": 0,
+  "response": null,
+  "score": 6,
+  "outcome": null,
+  "anomali": null
+ },
+ {
   "id": "969b6cd23763",
   "title": "Bahlil Berseloroh Kehadiran Prabowo Pengaruhi Harga Saham di HUT ke-62 Partai Golkar",
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV0JoTWNvUlJmempuZkxhaUlVWDFQdmVVazBfZ1hXTnN6WE15SjVEX2Z2UUZHbG1heHRKSTlkeUYyQVZlT2lwdW82YU9zV09IS2YtRzNlRlViVzNKdUdPZzhQcmlTN1cwNG1fTXV6MlhWM3E5aTZXWE1SbXg3dWdJRmt1WjlDeWhQRmNsLWFqV25jbW44NG1Pc05FTzFRVmVGTThiS0R6MXplUVdKdHc?oc=5",
@@ -499,14 +559,16 @@
   "media": "IDNFinancials",
   "published": "2026-11-29T03:00:00+00:00",
   "tickers": [],
-  "uma": true,
+  "uma": false,
   "jenis": [],
   "asal": [
    "Regulator (OJK/BEI)"
   ],
   "first_seen": "2026-11-29T03:20:33.087212+00:00",
   "anon": [],
-  "corp": [],
+  "corp": [
+   "buyback"
+  ],
   "stance": null,
   "value_bn": 0.0,
   "schedule": false,
@@ -514,7 +576,7 @@
   "snippet": "CDIA disorot BEI soal aksi korporasi hingga rencana pengendali.  CDIA disorot BEI soal aksi korporasi hingga rencana pengendali &nbsp;&nbsp; IDNFinancials",
   "corroboration": 0,
   "response": null,
-  "score": 41,
+  "score": 6,
   "outcome": null,
   "anomali": null
  },
@@ -1069,7 +1131,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "888cf602d956",
@@ -1717,9 +1783,9 @@
   "schedule": false,
   "party": false,
   "snippet": "Ini Alasan Unilever (UNVR) Divestasi Bisnis Makanan Rp20,5 Triliun ke McCormick - Bisnis.com.  Ini Alasan Unilever (UNVR) Divestasi Bisnis Makanan Rp20,5 Triliun ke McCormick &nbsp;&nbsp; Bisnis.com - Market",
-  "corroboration": 1,
+  "corroboration": 2,
   "response": null,
-  "score": 40,
+  "score": 45,
   "outcome": null,
   "anomali": {
    "vol_z": 0.12,
@@ -1970,7 +2036,7 @@
  {
   "id": "d769eb64dfbd",
   "title": "Kontangi Restu Rights Issu, KOTA Incar Land Bank Baru Lewat Akuisisi Senilai Rp4,4 Triliun",
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbGU4eC1LSmk2MTVVLU96OHNyUFQzRmI4WVM2Vmx2eXYyQV9oUF9IRDJ2WFA3X2dyX2Vodi1YM2s1ZXlockpNSC1oWWIwUW9OV2VIM05Ua1lsTzc0a1pmeFlyNXFGZll0YnRpdXVyQ2dKUVdodEhJYmNkNVJGX3NuSjlMR2U3WXZjRFV6SXRWaEFueVg1Q09HQkdia3RwbEdkdi1DZzdFNWpUQXRvMHNaYVhaTE9OLXhmYzhQUHJiTkM2NXl0MHRBQ9IBywFBVV95cUxQQ1NoamMwa3c3Zk1TS003cUQ1cGlqOXpqb2JwM3NDdkhIUW1Cb1dzaE9jUEhERjBMSTNLYjZYRnVObGEzQ3pSZ0tNSHJ6cXdDYlpTbHpJQVdjZHZEeVlhREVrLWF4MGc0ZmZVeUhtREtpeHRMRUZZMHpBYkJSaG1UREl2TGlXVmw5Z2ctMk93UzlQTVp4dGJmazJSU0p2U0JscXpLOGtrbWc0R3E0Q1B1MnR4QktsTVdQTlFLTmk4eDFqam12QVpEc2dMaw?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQ1NoamMwa3c3Zk1TS003cUQ1cGlqOXpqb2JwM3NDdkhIUW1Cb1dzaE9jUEhERjBMSTNLYjZYRnVObGEzQ3pSZ0tNSHJ6cXdDYlpTbHpJQVdjZHZEeVlhREVrLWF4MGc0ZmZVeUhtREtpeHRMRUZZMHpBYkJSaG1UREl2TGlXVmw5Z2ctMk93UzlQTVp4dGJmazJSU0p2U0JscXpLOGtrbWc0R3E0Q1B1MnR4QktsTVdQTlFLTmk4eDFqam12QVpEc2dMa9IBywFBVV95cUxQQ1NoamMwa3c3Zk1TS003cUQ1cGlqOXpqb2JwM3NDdkhIUW1Cb1dzaE9jUEhERjBMSTNLYjZYRnVObGEzQ3pSZ0tNSHJ6cXdDYlpTbHpJQVdjZHZEeVlhREVrLWF4MGc0ZmZVeUhtREtpeHRMRUZZMHpBYkJSaG1UREl2TGlXVmw5Z2ctMk93UzlQTVp4dGJmazJSU0p2U0JscXpLOGtrbWc0R3E0Q1B1MnR4QktsTVdQTlFLTmk4eDFqam12QVpEc2dMaw?oc=5",
   "media": "IDX Channel",
   "published": "2026-11-27T09:47:00+00:00",
   "tickers": [],
@@ -2992,7 +3058,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "ad6e80963f5b",
@@ -4844,7 +4914,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "c748fe9fb0db",
@@ -4982,7 +5056,11 @@
   "response": null,
   "score": 6,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "8cddf823ca8a",
@@ -6408,7 +6486,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "302ad4c73a78",
@@ -6466,7 +6548,11 @@
   "response": null,
   "score": 19,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "382b7d7b49fb",
@@ -6826,7 +6912,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "65c80626687b",
@@ -8584,7 +8674,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "70f223309779",
@@ -8800,7 +8894,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "601da5e093db",
@@ -9141,7 +9239,7 @@
   "asal": [],
   "first_seen": "2026-11-24T00:52:14.190065+00:00",
   "anon": [
-   "menurut sumber"
+   "sumber yang mengetahui"
   ],
   "corp": [],
   "stance": null,
@@ -11510,7 +11608,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "a627b4022b4d",
@@ -12568,7 +12670,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "1995d86583c9",
@@ -15106,7 +15212,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "a37d881b9b1c",
@@ -15218,7 +15328,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "d80d0ed236f4",
@@ -15306,7 +15420,11 @@
   "response": null,
   "score": 19,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "99f343d2e830",
@@ -15794,7 +15912,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "8f6a8a6b49dc",
@@ -17923,7 +18045,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "bdcb66076402",
@@ -19996,7 +20122,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "3d110404d793",
@@ -20246,7 +20376,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "ec9611bbda81",
@@ -23166,6 +23300,33 @@
   "anomali": null
  },
  {
+  "id": "c02c7a3a78ec",
+  "title": "Saham MERI Bergejolak, Manajemen Beri Penjelasan Begini ke BEI",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbW1ZTDdlUy04ZkI0Z24xa2NjeTJhWFNXMHNUZG04X0NTMW9mOGwtNU5EQ0NEbEJuNkJVeTR3UGR2Z0pFZzZtT1F1eDNVNmE0YWxqWFA1N0g2bDVoNlZVU1g0T21RSEN0RC00T3RiYkJMM0R6N2l5N1gwSEtSRGhxa0FXSFJ5VUJJWHUxTw?oc=5",
+  "media": "StockWatch.id",
+  "published": "2026-11-16T08:00:00+00:00",
+  "tickers": [],
+  "uma": true,
+  "jenis": [],
+  "asal": [
+   "Direksi/manajemen",
+   "Regulator (OJK/BEI)"
+  ],
+  "first_seen": "2026-11-15T23:03:17.703977+00:00",
+  "anon": [],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Saham MERI Bergejolak, Manajemen Beri Penjelasan Begini ke BEI.  Saham MERI Bergejolak, Manajemen Beri Penjelasan Begini ke BEI &nbsp;&nbsp; StockWatch.id",
+  "corroboration": 0,
+  "response": null,
+  "score": 41,
+  "outcome": null,
+  "anomali": null
+ },
+ {
   "id": "665d59d80307",
   "title": "Perampingan BUMN, Semen Baturaja (SMBR) Proses Merger dengan BMU - Bisnis.com",
   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOekFFS0YyeHNDNklMdVdvbTVOVUg2N2FZS2RBLU9pZXJsbldrYXVlM0pSNTZYQW55R3B5UnpxVzcwdk03REZfc2hqeEpmQkhRQTlhRzdqZ1FRbjFPM3R1QzJuV3pYTm1tc1A1M1RmLUFhaVEzMXBuOWlqckVGRTE1a2hGcFc3TGh1NDhpdkM4TzRLc0VDeHc3eXVPdklROW81elRnWkpXM2N4RTBiS19jcUZpOA?oc=5",
@@ -23403,7 +23564,11 @@
   "response": null,
   "score": 26,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "c98b23e9e339",
@@ -23431,7 +23596,11 @@
   "response": null,
   "score": 21,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "c1fef08862b1",
@@ -23461,7 +23630,11 @@
   "response": null,
   "score": 11,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "f1936bfef4ed",
@@ -23734,33 +23907,6 @@
   "corroboration": 0,
   "response": null,
   "score": 16,
-  "outcome": null,
-  "anomali": null
- },
- {
-  "id": "c02c7a3a78ec",
-  "title": "Saham MERI Bergejolak, Manajemen Beri Penjelasan Begini ke BEI",
-  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbW1ZTDdlUy04ZkI0Z24xa2NjeTJhWFNXMHNUZG04X0NTMW9mOGwtNU5EQ0NEbEJuNkJVeTR3UGR2Z0pFZzZtT1F1eDNVNmE0YWxqWFA1N0g2bDVoNlZVU1g0T21RSEN0RC00T3RiYkJMM0R6N2l5N1gwSEtSRGhxa0FXSFJ5VUJJWHUxTw?oc=5",
-  "media": "StockWatch.id",
-  "published": "2026-11-15T22:45:41+00:00",
-  "tickers": [],
-  "uma": true,
-  "jenis": [],
-  "asal": [
-   "Direksi/manajemen",
-   "Regulator (OJK/BEI)"
-  ],
-  "first_seen": "2026-11-15T23:03:17.703977+00:00",
-  "anon": [],
-  "corp": [],
-  "stance": null,
-  "value_bn": 0.0,
-  "schedule": false,
-  "party": false,
-  "snippet": "Saham MERI Bergejolak, Manajemen Beri Penjelasan Begini ke BEI.  Saham MERI Bergejolak, Manajemen Beri Penjelasan Begini ke BEI &nbsp;&nbsp; StockWatch.id",
-  "corroboration": 0,
-  "response": null,
-  "score": 41,
   "outcome": null,
   "anomali": null
  },
@@ -24226,7 +24372,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "9d5ee601b580",
@@ -24424,7 +24574,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "d25b777b438f",
@@ -24710,7 +24864,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "08ae46d4ae97",
@@ -24738,7 +24896,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "17aa6f8164ef",
@@ -25962,7 +26124,11 @@
   "response": null,
   "score": 22,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "825a49d14507",
@@ -26106,7 +26272,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "d93f631d1209",
@@ -26298,7 +26468,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "81eba6f2a8e8",
@@ -27403,7 +27577,11 @@
   "response": null,
   "score": 19,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "df4d0830f0be",
@@ -27671,7 +27849,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "c6eee19866ad",
@@ -30228,7 +30410,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "205e78573d0b",
@@ -35252,7 +35438,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "60f9cf7b714d",
@@ -39660,7 +39850,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "f6bc1342e1d8",
@@ -47523,7 +47717,11 @@
   "response": null,
   "score": 14,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.17,
+   "abn5": 0.48,
+   "last": "2026-11-27"
+  }
  },
  {
   "id": "eb70f7253b47",
