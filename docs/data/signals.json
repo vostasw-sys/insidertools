@@ -88,6 +88,32 @@
   "anomali": null
  },
  {
+  "id": "61031e878a13",
+  "title": "Berita Bitcoin | Bitcoin Bertahan di Dekat $59.000 saat Trader Mengincar Level Penembusan $61.000–$62.000",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44LXprU003Y2E5aVNpWXlCY081ektZUnVkYUduUGlLM0huQ0FBcWJVVG9NMkxwd25wTjRuU2cyeFBIRldsa1FaRzREUkx2cFY4N0FWc2M5QzgwVGxxTlNFd210Vkk?oc=5",
+  "media": "Binance",
+  "published": "2026-11-30T13:26:05+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-11-30T19:03:56.858755+00:00",
+  "anon": [
+   "mengincar"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Berita Bitcoin | Bitcoin Bertahan di Dekat $59.000 saat Trader Mengincar Level Penembusan $61.000–$62.000.  Berita Bitcoin | Bitcoin Bertahan di Dekat $59.000 saat Trader Mengincar Level Penembusan $61.000–$62.000 &nbsp;&nbsp; Binance",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
   "id": "94dc638b0f41",
   "title": "Terdepak dari MSCI, MTEL buyback saham Rp500 miliar",
   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeVBpaFFuUFFULXIyeTdWMXl5VDhlMGVTa2VDVDZyVWxWMkJENUEwWWNOMGl0czNHY094enZPWEdoRUNZWlZEMGItZnI2MDRqMjBobENzXzRUVmFxVHBYTmJyXzhxNlZ5ZXYzUVhzcEhSenBHMXRseXN1LTY2V2FjeW1HOHRnVFVGbmkwcXplckJOV0hGN3liZzBB?oc=5",
@@ -392,6 +418,36 @@
   "corroboration": 0,
   "response": null,
   "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "d2f80cf7ceb6",
+  "title": "Mitratel (MTEL) Gelar Buyback tanpa RUPS, Siapkan Anggaran Rp 500 Miliar",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMGh2VXlMeUtUT2tZUXBtSGI1WlhUVS16N0hYbnZvRDlpM3dsNzhrOTFhdHhkLVd0VjZIMTd0UTFzaXNhZExMQzNXSmJPOUFjVmllRFBKeGJxWWVDZUI5enZIeXAtTTlhYWNrZ3Z5dmh4d0hBQlA1YnR3TGN6M2l1bGR1QW5rUjBIOG01WEFWbDFFWXFSd1lfbFVWWnpvSmw5S0RjWUd1M3PSAaABQVVfeXFMTjlHSUdOaGtMQ2hZNTJIUUFCRFhQQzhpWWp0RFVRVUxkdHdGd3lnUGZMejhoLUZpUTBmWGFzV2dsN0hkcEQ1MG5jSUJnVnZCZjBPcW1WZThNXzRrRU9XeWt4V2Z5eHEwbmhvdXozbDQyRGphUTN1am42NFFqbWtrQW5YZlV6Y2RDeGJMTlZBRFRYS250REhhRjlNM3BOMG5DNw?oc=5",
+  "media": "kontan.co.id",
+  "published": "2026-11-30T10:24:52+00:00",
+  "tickers": [
+   "MTEL"
+  ],
+  "uma": false,
+  "jenis": [
+   "Pembelian/penjualan besar"
+  ],
+  "asal": [],
+  "first_seen": "2026-11-30T19:03:56.858755+00:00",
+  "anon": [],
+  "corp": [
+   "buyback"
+  ],
+  "stance": null,
+  "value_bn": 500.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Mitratel (MTEL) Gelar Buyback tanpa RUPS, Siapkan Anggaran Rp 500 Miliar.  Mitratel (MTEL) Gelar Buyback tanpa RUPS, Siapkan Anggaran Rp 500 Miliar &nbsp;&nbsp; kontan.co.id",
+  "corroboration": 1,
+  "response": null,
+  "score": 21,
   "outcome": null,
   "anomali": null
  },
@@ -9054,7 +9110,7 @@
  {
   "id": "f73cb324375c",
   "title": "BSI Siapkan Rights Issue Demi Penuhi Struktur Kepemilikan Saham Sesuai Standar Global",
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcTVtVnZLVzFJSm93eVNZOGVkbm1LY3NJRjNELTVmZjJzWVgwR3RMUi1YSmFueGk4Z3M4SEFFclE0QzlMemowWDhfOHktNnQyVHNzbm5sRUZGZnZKdnFQODRpM0doQW5DbnJyUzh2czBTSldwVHBWSVhMTHdFT0g5MHBrb09ZbTViMmlKSnVhT19RcGpPMlJtMllTZF9VcW5DZ01feFg1Y3otd2xGbzJwbEpWMlh4RHhCOENIT3BsMNIBwgFBVV95cUxNdFNobnQyWVZWUWh6dkdFYTY5dElTNE9IcW90eHJiNTctOW9XY2FXMzh6eGhWajAtYWgwTExsanYyNVlYSmZ0ZEtobk9kVUpUMjlIZE1FbnRjbWJkeUlYQlhwVF9aTFVWSmRQUlhINjR3d0FWd2k0UXVOamR2bnhfbklfMUV1akJsVUo2QWNsc2dtdjVVRVVMVUxxZ3F3aF9ycFBIblpjSWdobjJVQXNqOE53ZGJoUV82bTZaQnEwYkNyUQ?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZHNWWUFfRDU2TFlDeVVtQjYyeXZ2cWZNaHgxQTlJZUVFcUhtMzBSRlgtZUdGSUdMMllSN05zWnlGeTR6RlVDNDJYallHR0sxVzlIMVFPUXpodVRGbVN0Y2VQem1Fd1NsXzctUzcxMXJzbmc3NEszNmtGR0g3UF8wS3JaN1ZSOTZLckJzQURyaERFTFlFWFE3ODhTQW82emQtM0tzLXVPQ01aQnJEYmczSVMxYUNIdl9EMUlaUDdMQdIBwgFBVV95cUxNdFNobnQyWVZWUWh6dkdFYTY5dElTNE9IcW90eHJiNTctOW9XY2FXMzh6eGhWajAtYWgwTExsanYyNVlYSmZ0ZEtobk9kVUpUMjlIZE1FbnRjbWJkeUlYQlhwVF9aTFVWSmRQUlhINjR3d0FWd2k0UXVOamR2bnhfbklfMUV1akJsVUo2QWNsc2dtdjVVRVVMVUxxZ3F3aF9ycFBIblpjSWdobjJVQXNqOE53ZGJoUV82bTZaQnEwYkNyUQ?oc=5",
   "media": "IDX Channel",
   "published": "2026-11-24T13:15:00+00:00",
   "tickers": [],
@@ -9485,7 +9541,7 @@
   ],
   "first_seen": "2026-11-27T05:59:07.357238+00:00",
   "anon": [
-   "menurut sumber"
+   "sumber yang mengetahui"
   ],
   "corp": [],
   "stance": null,
