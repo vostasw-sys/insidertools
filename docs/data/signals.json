@@ -1,5 +1,35 @@
 [
  {
+  "id": "aa76ee28c59a",
+  "title": "Fortune Indonesia (FORU) Pinjamkan Dana Rights Issue Rp 555 Miliar ke Borneo Prima",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUkRkb2R2SGZWSWVHckV1MW9IUFlpWDBGTV9tdUFGcjNESWhMaVFTXzYzaXBocFhIdkFWX0E5RGhXbUFEc1JIVVVUdUF0Z3NkTzNoMUJUYlFseHhpZnV5Vk85ZDd0cVJkX0MzanUyNksyTEZBbHRGU2dUVWxDNkh0cXR0WVBLb0M1Ql9XZUtPTkVOdFU0UzNPRkU3MEhiSjR3c1JWbi1rNy03WElrQUZ6ZjhaMjVFZU3SAa8BQVVfeXFMT2NUYUt3SGZyaXJXZllSV0ZxZFc3N1V1UktlUzR2MXEtOERoRWl5bWZ1NVY2SmNWMlJ2THpMS3dzUFZmTThuMjBaeXFVZW1yNE5fRjhLejdrSmJNbEhDR0FpYzA0Yk5NSWw2YmpmNG1DdmFSSF9ZMkppWXRlZ1R1dXUwVFp6aElQU0JCandVN2ViYklReHBmYmQ5V2NlODU0TnQ2ckdSdS1HbEQxbEFIYw?oc=5",
+  "media": "kontan.co.id",
+  "published": "2026-11-30T09:46:57+00:00",
+  "tickers": [
+   "FORU"
+  ],
+  "uma": false,
+  "jenis": [
+   "Penerbitan saham"
+  ],
+  "asal": [],
+  "first_seen": "2026-11-30T10:12:43.906760+00:00",
+  "anon": [],
+  "corp": [
+   "rights issue"
+  ],
+  "stance": null,
+  "value_bn": 555.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Fortune Indonesia (FORU) Pinjamkan Dana Rights Issue Rp 555 Miliar ke Borneo Prima.  Fortune Indonesia (FORU) Pinjamkan Dana Rights Issue Rp 555 Miliar ke Borneo Prima &nbsp;&nbsp; kontan.co.id",
+  "corroboration": 1,
+  "response": null,
+  "score": 21,
+  "outcome": null,
+  "anomali": null
+ },
+ {
   "id": "0e2cd54646b3",
   "title": "BEI Minta CDIA Jelaskan Pergerakan Saham yang Volatil",
   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1pV2RGY1FxNWprVlU1V1pYLU15MndSV1lzUng2MHVCYzZ4S0JDMUZZT1dxb1lUM1phN0I0cGhhSC0tdHdQbnBYdnVpTXZ5ZGxDVGlST0VkZUNsbzNZbXpWV3pB?oc=5",
@@ -53,8 +83,8 @@
   "score": 56,
   "outcome": null,
   "anomali": {
-   "vol_z": 5.59,
-   "abn5": 0.57,
+   "vol_z": 5.74,
+   "abn5": 0.21,
    "last": "2026-11-30"
   }
  },
@@ -113,8 +143,8 @@
   "score": 40,
   "outcome": null,
   "anomali": {
-   "vol_z": 0.75,
-   "abn5": 9.17,
+   "vol_z": 0.84,
+   "abn5": 8.87,
    "last": "2026-11-30"
   }
  },
@@ -203,8 +233,8 @@
   "score": 37,
   "outcome": null,
   "anomali": {
-   "vol_z": 0.75,
-   "abn5": 9.17,
+   "vol_z": 0.84,
+   "abn5": 8.87,
    "last": "2026-11-30"
   }
  },
@@ -427,8 +457,8 @@
   "score": 40,
   "outcome": null,
   "anomali": {
-   "vol_z": 0.75,
-   "abn5": 9.17,
+   "vol_z": 0.84,
+   "abn5": 8.87,
    "last": "2026-11-30"
   }
  },
@@ -601,8 +631,7 @@
   "first_seen": "2026-11-29T11:18:47.638949+00:00",
   "anon": [],
   "corp": [
-   "rights issue",
-   "private placement"
+   "rights issue"
   ],
   "stance": null,
   "value_bn": 0.0,
@@ -1234,10 +1263,10 @@
    "Regulator (OJK/BEI)"
   ],
   "first_seen": "2026-11-28T13:57:24.194837+00:00",
-  "anon": [],
-  "corp": [
-   "buyback"
+  "anon": [
+   "informasi yang dihimpun"
   ],
+  "corp": [],
   "stance": null,
   "value_bn": 0.0,
   "schedule": false,
@@ -1245,7 +1274,7 @@
   "snippet": "OJK Luncurkan Portal Terpadu untuk Buka Informasi Pasar Modal.  OJK Luncurkan Portal Terpadu untuk Buka Informasi Pasar Modal &nbsp;&nbsp; cwibc.co.id",
   "corroboration": 0,
   "response": null,
-  "score": 6,
+  "score": 16,
   "outcome": null,
   "anomali": null
  },
@@ -1385,8 +1414,8 @@
   "score": 56,
   "outcome": null,
   "anomali": {
-   "vol_z": 5.59,
-   "abn5": 0.57,
+   "vol_z": 5.74,
+   "abn5": 0.21,
    "last": "2026-11-30"
   }
  },
@@ -1611,8 +1640,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.21,
-   "abn5": -0.43,
+   "vol_z": -1.16,
+   "abn5": -1.17,
    "last": "2026-11-30"
   }
  },
@@ -1669,8 +1698,8 @@
   "score": 40,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.73,
-   "abn5": -8.75,
+   "vol_z": -0.71,
+   "abn5": -8.28,
    "last": "2026-11-30"
   }
  },
@@ -1779,8 +1808,8 @@
   "score": 6,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.12,
-   "abn5": 1.96,
+   "vol_z": 0.05,
+   "abn5": 2.04,
    "last": "2026-11-30"
   }
  },
@@ -2319,8 +2348,8 @@
   "score": 50,
   "outcome": null,
   "anomali": {
-   "vol_z": 0.75,
-   "abn5": 9.17,
+   "vol_z": 0.84,
+   "abn5": 8.87,
    "last": "2026-11-30"
   }
  },
@@ -2567,7 +2596,7 @@
  {
   "id": "d769eb64dfbd",
   "title": "Kontangi Restu Rights Issu, KOTA Incar Land Bank Baru Lewat Akuisisi Senilai Rp4,4 Triliun",
-  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQ1NoamMwa3c3Zk1TS003cUQ1cGlqOXpqb2JwM3NDdkhIUW1Cb1dzaE9jUEhERjBMSTNLYjZYRnVObGEzQ3pSZ0tNSHJ6cXdDYlpTbHpJQVdjZHZEeVlhREVrLWF4MGc0ZmZVeUhtREtpeHRMRUZZMHpBYkJSaG1UREl2TGlXVmw5Z2ctMk93UzlQTVp4dGJmazJSU0p2U0JscXpLOGtrbWc0R3E0Q1B1MnR4QktsTVdQTlFLTmk4eDFqam12QVpEc2dMa9IBywFBVV95cUxQQ1NoamMwa3c3Zk1TS003cUQ1cGlqOXpqb2JwM3NDdkhIUW1Cb1dzaE9jUEhERjBMSTNLYjZYRnVObGEzQ3pSZ0tNSHJ6cXdDYlpTbHpJQVdjZHZEeVlhREVrLWF4MGc0ZmZVeUhtREtpeHRMRUZZMHpBYkJSaG1UREl2TGlXVmw5Z2ctMk93UzlQTVp4dGJmazJSU0p2U0JscXpLOGtrbWc0R3E0Q1B1MnR4QktsTVdQTlFLTmk4eDFqam12QVpEc2dMaw?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbGU4eC1LSmk2MTVVLU96OHNyUFQzRmI4WVM2Vmx2eXYyQV9oUF9IRDJ2WFA3X2dyX2Vodi1YM2s1ZXlockpNSC1oWWIwUW9OV2VIM05Ua1lsTzc0a1pmeFlyNXFGZll0YnRpdXVyQ2dKUVdodEhJYmNkNVJGX3NuSjlMR2U3WXZjRFV6SXRWaEFueVg1Q09HQkdia3RwbEdkdi1DZzdFNWpUQXRvMHNaYVhaTE9OLXhmYzhQUHJiTkM2NXl0MHRBQ9IBywFBVV95cUxQQ1NoamMwa3c3Zk1TS003cUQ1cGlqOXpqb2JwM3NDdkhIUW1Cb1dzaE9jUEhERjBMSTNLYjZYRnVObGEzQ3pSZ0tNSHJ6cXdDYlpTbHpJQVdjZHZEeVlhREVrLWF4MGc0ZmZVeUhtREtpeHRMRUZZMHpBYkJSaG1UREl2TGlXVmw5Z2ctMk93UzlQTVp4dGJmazJSU0p2U0JscXpLOGtrbWc0R3E0Q1B1MnR4QktsTVdQTlFLTmk4eDFqam12QVpEc2dMaw?oc=5",
   "media": "IDX Channel",
   "published": "2026-11-27T09:47:00+00:00",
   "tickers": [],
@@ -2644,11 +2673,11 @@
   "snippet": "IHSG Hari Ini Melonjak ke 5.338, Saham INCO Melambung 2,9%.  IHSG Hari Ini Melonjak ke 5.338, Saham INCO Melambung 2,9% &nbsp;&nbsp; Liputan6.com",
   "corroboration": 1,
   "response": null,
-  "score": 21,
+  "score": 6,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.6,
-   "abn5": 5.98,
+   "vol_z": -0.41,
+   "abn5": 4.45,
    "last": "2026-11-30"
   }
  },
@@ -3075,8 +3104,8 @@
   "score": 21,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.21,
-   "abn5": -7.18,
+   "vol_z": -0.19,
+   "abn5": -8.13,
    "last": "2026-11-30"
   }
  },
@@ -3093,7 +3122,7 @@
   "first_seen": "2026-11-27T07:14:50.198746+00:00",
   "anon": [],
   "corp": [
-   "buyback"
+   "rights issue"
   ],
   "stance": null,
   "value_bn": 0.0,
@@ -3237,8 +3266,8 @@
   "score": 41,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.75,
-   "abn5": -15.79,
+   "vol_z": -0.74,
+   "abn5": -13.95,
    "last": "2026-11-30"
   }
  },
@@ -3644,8 +3673,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.21,
-   "abn5": -0.43,
+   "vol_z": -1.16,
+   "abn5": -1.17,
    "last": "2026-11-30"
   }
  },
@@ -3676,8 +3705,8 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.53,
-   "abn5": -0.8,
+   "vol_z": -0.09,
+   "abn5": 0.25,
    "last": "2026-11-30"
   }
  },
@@ -3837,11 +3866,11 @@
   "snippet": "Vale Kembangkan Truk Tambang Listrik 100 Ton di Indonesia.  Vale Kembangkan Truk Tambang Listrik 100 Ton di Indonesia &nbsp;&nbsp; Demokratis.co.id",
   "corroboration": 1,
   "response": null,
-  "score": 31,
+  "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.6,
-   "abn5": 5.98,
+   "vol_z": -0.41,
+   "abn5": 4.45,
    "last": "2026-11-30"
   }
  },
@@ -3988,7 +4017,7 @@
   "first_seen": "2026-11-27T14:21:21.700222+00:00",
   "anon": [],
   "corp": [
-   "private placement"
+   "rights issue"
   ],
   "stance": null,
   "value_bn": 0.0,
@@ -4042,7 +4071,7 @@
   "first_seen": "2026-11-27T00:58:29.952561+00:00",
   "anon": [],
   "corp": [
-   "private placement"
+   "rights issue"
   ],
   "stance": null,
   "value_bn": 0.0,
@@ -5276,8 +5305,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.12,
-   "abn5": 1.96,
+   "vol_z": 0.05,
+   "abn5": 2.04,
    "last": "2026-11-30"
   }
  },
@@ -5526,8 +5555,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.21,
-   "abn5": -0.43,
+   "vol_z": -1.16,
+   "abn5": -1.17,
    "last": "2026-11-30"
   }
  },
@@ -5668,8 +5697,8 @@
   "score": 6,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.21,
-   "abn5": -0.43,
+   "vol_z": -1.16,
+   "abn5": -1.17,
    "last": "2026-11-30"
   }
  },
@@ -6634,8 +6663,8 @@
   "score": 12,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.12,
-   "abn5": 1.96,
+   "vol_z": 0.05,
+   "abn5": 2.04,
    "last": "2026-11-30"
   }
  },
@@ -7228,8 +7257,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.21,
-   "abn5": -0.43,
+   "vol_z": -1.16,
+   "abn5": -1.17,
    "last": "2026-11-30"
   }
  },
@@ -7316,8 +7345,8 @@
   "score": 19,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.21,
-   "abn5": -0.43,
+   "vol_z": -1.16,
+   "abn5": -1.17,
    "last": "2026-11-30"
   }
  },
@@ -7680,8 +7709,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.21,
-   "abn5": -0.43,
+   "vol_z": -1.16,
+   "abn5": -1.17,
    "last": "2026-11-30"
   }
  },
@@ -8009,7 +8038,7 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.75,
-   "abn5": -7.37,
+   "abn5": -6.01,
    "last": "2026-11-30"
   }
  },
@@ -8737,7 +8766,7 @@
   ],
   "first_seen": "2026-11-27T05:59:07.357238+00:00",
   "anon": [
-   "menurut sumber"
+   "sumber yang mengetahui"
   ],
   "corp": [],
   "stance": null,
@@ -9472,8 +9501,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.21,
-   "abn5": -0.43,
+   "vol_z": -1.16,
+   "abn5": -1.17,
    "last": "2026-11-30"
   }
  },
@@ -9718,8 +9747,8 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.21,
-   "abn5": -0.43,
+   "vol_z": -1.16,
+   "abn5": -1.17,
    "last": "2026-11-30"
   }
  },
@@ -9836,8 +9865,8 @@
   "score": 40,
   "outcome": null,
   "anomali": {
-   "vol_z": 5.59,
-   "abn5": 0.57,
+   "vol_z": 5.74,
+   "abn5": 0.21,
    "last": "2026-11-30"
   }
  },
@@ -11181,8 +11210,8 @@
   "score": 31,
   "outcome": null,
   "anomali": {
-   "vol_z": 5.59,
-   "abn5": 0.57,
+   "vol_z": 5.74,
+   "abn5": 0.21,
    "last": "2026-11-30"
   }
  },
@@ -11288,11 +11317,11 @@
   "snippet": "Mirae Asset Pangkas Target Saham Vale Indonesia ke Rp 4.560.  Mirae Asset Pangkas Target Saham Vale Indonesia ke Rp 4.560 &nbsp;&nbsp; Demokratis.co.id",
   "corroboration": 0,
   "response": null,
-  "score": 56,
+  "score": 41,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.6,
-   "abn5": 5.98,
+   "vol_z": -0.41,
+   "abn5": 4.45,
    "last": "2026-11-30"
   }
  },
@@ -12160,8 +12189,8 @@
   "score": 50,
   "outcome": null,
   "anomali": {
-   "vol_z": 5.59,
-   "abn5": 0.57,
+   "vol_z": 5.74,
+   "abn5": 0.21,
    "last": "2026-11-30"
   }
  },
@@ -12452,8 +12481,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.12,
-   "abn5": 1.96,
+   "vol_z": 0.05,
+   "abn5": 2.04,
    "last": "2026-11-30"
   }
  },
@@ -12569,8 +12598,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.21,
-   "abn5": -0.43,
+   "vol_z": -1.16,
+   "abn5": -1.17,
    "last": "2026-11-30"
   }
  },
@@ -12763,8 +12792,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.79,
-   "abn5": 2.97,
+   "vol_z": -0.36,
+   "abn5": 3.06,
    "last": "2026-11-30"
   }
  },
@@ -13631,8 +13660,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.21,
-   "abn5": -0.43,
+   "vol_z": -1.16,
+   "abn5": -1.17,
    "last": "2026-11-30"
   }
  },
@@ -13689,8 +13718,8 @@
   "score": 36,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.12,
-   "abn5": 1.96,
+   "vol_z": 0.05,
+   "abn5": 2.04,
    "last": "2026-11-30"
   }
  },
@@ -14237,8 +14266,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.12,
-   "abn5": 1.96,
+   "vol_z": 0.05,
+   "abn5": 2.04,
    "last": "2026-11-30"
   }
  },
@@ -14351,8 +14380,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.38,
-   "abn5": -2.73,
+   "vol_z": -0.24,
+   "abn5": -3.42,
    "last": "2026-11-30"
   }
  },
@@ -15797,8 +15826,8 @@
   "score": 41,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.41,
-   "abn5": -3.78,
+   "vol_z": -0.36,
+   "abn5": -0.13,
    "last": "2026-11-30"
   }
  },
@@ -16173,8 +16202,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.21,
-   "abn5": -0.43,
+   "vol_z": -1.16,
+   "abn5": -1.17,
    "last": "2026-11-30"
   }
  },
@@ -16289,8 +16318,8 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.21,
-   "abn5": -0.43,
+   "vol_z": -1.16,
+   "abn5": -1.17,
    "last": "2026-11-30"
   }
  },
@@ -16381,8 +16410,8 @@
   "score": 19,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.21,
-   "abn5": -0.43,
+   "vol_z": -1.16,
+   "abn5": -1.17,
    "last": "2026-11-30"
   }
  },
@@ -16873,8 +16902,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.21,
-   "abn5": -0.43,
+   "vol_z": -1.16,
+   "abn5": -1.17,
    "last": "2026-11-30"
   }
  },
@@ -16985,8 +17014,8 @@
   "score": 31,
   "outcome": null,
   "anomali": {
-   "vol_z": 0.75,
-   "abn5": 9.17,
+   "vol_z": 0.84,
+   "abn5": 8.87,
    "last": "2026-11-30"
   }
  },
@@ -17049,8 +17078,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.07,
-   "abn5": -3.06,
+   "vol_z": -0.06,
+   "abn5": -2.24,
    "last": "2026-11-30"
   }
  },
@@ -17892,8 +17921,8 @@
   "score": 59,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.21,
-   "abn5": -7.18,
+   "vol_z": -0.19,
+   "abn5": -8.13,
    "last": "2026-11-30"
   }
  },
@@ -17972,8 +18001,8 @@
   "score": 56,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.21,
-   "abn5": -7.18,
+   "vol_z": -0.19,
+   "abn5": -8.13,
    "last": "2026-11-30"
   }
  },
@@ -18724,8 +18753,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.38,
-   "abn5": -2.73,
+   "vol_z": -0.24,
+   "abn5": -3.42,
    "last": "2026-11-30"
   }
  },
@@ -19006,8 +19035,8 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.21,
-   "abn5": -0.43,
+   "vol_z": -1.16,
+   "abn5": -1.17,
    "last": "2026-11-30"
   }
  },
@@ -19892,8 +19921,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.38,
-   "abn5": -2.73,
+   "vol_z": -0.24,
+   "abn5": -3.42,
    "last": "2026-11-30"
   }
  },
@@ -19924,8 +19953,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.38,
-   "abn5": -2.73,
+   "vol_z": -0.24,
+   "abn5": -3.42,
    "last": "2026-11-30"
   }
  },
@@ -20012,8 +20041,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.38,
-   "abn5": -2.73,
+   "vol_z": -0.24,
+   "abn5": -3.42,
    "last": "2026-11-30"
   }
  },
@@ -20218,8 +20247,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.38,
-   "abn5": -2.73,
+   "vol_z": -0.24,
+   "abn5": -3.42,
    "last": "2026-11-30"
   }
  },
@@ -20638,8 +20667,8 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.79,
-   "abn5": 2.97,
+   "vol_z": -0.36,
+   "abn5": 3.06,
    "last": "2026-11-30"
   }
  },
@@ -21083,8 +21112,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.21,
-   "abn5": -0.43,
+   "vol_z": -1.16,
+   "abn5": -1.17,
    "last": "2026-11-30"
   }
  },
@@ -21337,8 +21366,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.21,
-   "abn5": -0.43,
+   "vol_z": -1.16,
+   "abn5": -1.17,
    "last": "2026-11-30"
   }
  },
@@ -22159,8 +22188,8 @@
   "score": 41,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.16,
-   "abn5": -1.94,
+   "vol_z": -0.12,
+   "abn5": -1.75,
    "last": "2026-11-30"
   }
  },
@@ -23758,8 +23787,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.79,
-   "abn5": 2.97,
+   "vol_z": -0.36,
+   "abn5": 3.06,
    "last": "2026-11-30"
   }
  },
@@ -23790,8 +23819,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.79,
-   "abn5": 2.97,
+   "vol_z": -0.36,
+   "abn5": 3.06,
    "last": "2026-11-30"
   }
  },
@@ -24040,8 +24069,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.79,
-   "abn5": 2.97,
+   "vol_z": -0.36,
+   "abn5": 3.06,
    "last": "2026-11-30"
   }
  },
@@ -24072,8 +24101,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.79,
-   "abn5": 2.97,
+   "vol_z": -0.36,
+   "abn5": 3.06,
    "last": "2026-11-30"
   }
  },
@@ -24104,8 +24133,8 @@
   "score": 30,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.79,
-   "abn5": 2.97,
+   "vol_z": -0.36,
+   "abn5": 3.06,
    "last": "2026-11-30"
   }
  },
@@ -24136,8 +24165,8 @@
   "score": 30,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.79,
-   "abn5": 2.97,
+   "vol_z": -0.36,
+   "abn5": 3.06,
    "last": "2026-11-30"
   }
  },
@@ -24168,8 +24197,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.79,
-   "abn5": 2.97,
+   "vol_z": -0.36,
+   "abn5": 3.06,
    "last": "2026-11-30"
   }
  },
@@ -24200,8 +24229,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.79,
-   "abn5": 2.97,
+   "vol_z": -0.36,
+   "abn5": 3.06,
    "last": "2026-11-30"
   }
  },
@@ -24397,8 +24426,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.79,
-   "abn5": 2.97,
+   "vol_z": -0.36,
+   "abn5": 3.06,
    "last": "2026-11-30"
   }
  },
@@ -24429,8 +24458,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.79,
-   "abn5": 2.97,
+   "vol_z": -0.36,
+   "abn5": 3.06,
    "last": "2026-11-30"
   }
  },
@@ -24463,8 +24492,8 @@
   "score": 35,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.79,
-   "abn5": 2.97,
+   "vol_z": -0.36,
+   "abn5": 3.06,
    "last": "2026-11-30"
   }
  },
@@ -24525,8 +24554,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.21,
-   "abn5": -0.43,
+   "vol_z": -1.16,
+   "abn5": -1.17,
    "last": "2026-11-30"
   }
  },
@@ -24557,8 +24586,8 @@
   "score": 21,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.21,
-   "abn5": -0.43,
+   "vol_z": -1.16,
+   "abn5": -1.17,
    "last": "2026-11-30"
   }
  },
@@ -24591,8 +24620,8 @@
   "score": 11,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.21,
-   "abn5": -0.43,
+   "vol_z": -1.16,
+   "abn5": -1.17,
    "last": "2026-11-30"
   }
  },
@@ -24623,8 +24652,8 @@
   "score": 29,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.79,
-   "abn5": 2.97,
+   "vol_z": -0.36,
+   "abn5": 3.06,
    "last": "2026-11-30"
   }
  },
@@ -24813,8 +24842,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.38,
-   "abn5": -2.73,
+   "vol_z": -0.24,
+   "abn5": -3.42,
    "last": "2026-11-30"
   }
  },
@@ -25221,8 +25250,8 @@
   "score": 6,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.79,
-   "abn5": 2.97,
+   "vol_z": -0.36,
+   "abn5": 3.06,
    "last": "2026-11-30"
   }
  },
@@ -25333,8 +25362,8 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.21,
-   "abn5": -0.43,
+   "vol_z": -1.16,
+   "abn5": -1.17,
    "last": "2026-11-30"
   }
  },
@@ -25535,8 +25564,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.21,
-   "abn5": -0.43,
+   "vol_z": -1.16,
+   "abn5": -1.17,
    "last": "2026-11-30"
   }
  },
@@ -25825,8 +25854,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.21,
-   "abn5": -0.43,
+   "vol_z": -1.16,
+   "abn5": -1.17,
    "last": "2026-11-30"
   }
  },
@@ -25857,8 +25886,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.21,
-   "abn5": -0.43,
+   "vol_z": -1.16,
+   "abn5": -1.17,
    "last": "2026-11-30"
   }
  },
@@ -27085,8 +27114,8 @@
   "score": 22,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.21,
-   "abn5": -0.43,
+   "vol_z": -1.16,
+   "abn5": -1.17,
    "last": "2026-11-30"
   }
  },
@@ -27171,8 +27200,8 @@
   "score": 27,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.21,
-   "abn5": -7.18,
+   "vol_z": -0.19,
+   "abn5": -8.13,
    "last": "2026-11-30"
   }
  },
@@ -27233,8 +27262,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.21,
-   "abn5": -0.43,
+   "vol_z": -1.16,
+   "abn5": -1.17,
    "last": "2026-11-30"
   }
  },
@@ -27429,8 +27458,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.21,
-   "abn5": -0.43,
+   "vol_z": -1.16,
+   "abn5": -1.17,
    "last": "2026-11-30"
   }
  },
@@ -27847,8 +27876,8 @@
   "score": 21,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.12,
-   "abn5": 1.96,
+   "vol_z": 0.05,
+   "abn5": 2.04,
    "last": "2026-11-30"
   }
  },
@@ -28538,8 +28567,8 @@
   "score": 19,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.21,
-   "abn5": -0.43,
+   "vol_z": -1.16,
+   "abn5": -1.17,
    "last": "2026-11-30"
   }
  },
@@ -28810,8 +28839,8 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.21,
-   "abn5": -0.43,
+   "vol_z": -1.16,
+   "abn5": -1.17,
    "last": "2026-11-30"
   }
  },
@@ -28844,8 +28873,8 @@
   "score": 11,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.12,
-   "abn5": 1.96,
+   "vol_z": 0.05,
+   "abn5": 2.04,
    "last": "2026-11-30"
   }
  },
@@ -31371,8 +31400,8 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.21,
-   "abn5": -0.43,
+   "vol_z": -1.16,
+   "abn5": -1.17,
    "last": "2026-11-30"
   }
  },
@@ -34863,8 +34892,8 @@
   "score": 11,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.38,
-   "abn5": -2.73,
+   "vol_z": -0.24,
+   "abn5": -3.42,
    "last": "2026-11-30"
   }
  },
@@ -35583,8 +35612,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.38,
-   "abn5": -2.73,
+   "vol_z": -0.24,
+   "abn5": -3.42,
    "last": "2026-11-30"
   }
  },
@@ -35618,8 +35647,8 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.38,
-   "abn5": -2.73,
+   "vol_z": -0.24,
+   "abn5": -3.42,
    "last": "2026-11-30"
   }
  },
@@ -35847,8 +35876,8 @@
   "score": 21,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.38,
-   "abn5": -2.73,
+   "vol_z": -0.24,
+   "abn5": -3.42,
    "last": "2026-11-30"
   }
  },
@@ -35937,8 +35966,8 @@
   "score": 22,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.38,
-   "abn5": -2.73,
+   "vol_z": -0.24,
+   "abn5": -3.42,
    "last": "2026-11-30"
   }
  },
@@ -36089,8 +36118,8 @@
   "score": 19,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.38,
-   "abn5": -2.73,
+   "vol_z": -0.24,
+   "abn5": -3.42,
    "last": "2026-11-30"
   }
  },
@@ -36399,8 +36428,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.21,
-   "abn5": -0.43,
+   "vol_z": -1.16,
+   "abn5": -1.17,
    "last": "2026-11-30"
   }
  },
@@ -37597,8 +37626,8 @@
   "score": 21,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.12,
-   "abn5": 1.96,
+   "vol_z": 0.05,
+   "abn5": 2.04,
    "last": "2026-11-30"
   }
  },
@@ -40695,8 +40724,8 @@
   "score": 14,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.12,
-   "abn5": 1.96,
+   "vol_z": 0.05,
+   "abn5": 2.04,
    "last": "2026-11-30"
   }
  },
@@ -40811,8 +40840,8 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.21,
-   "abn5": -0.43,
+   "vol_z": -1.16,
+   "abn5": -1.17,
    "last": "2026-11-30"
   }
  },
@@ -44744,8 +44773,8 @@
   "score": 19,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.16,
-   "abn5": -1.94,
+   "vol_z": -0.12,
+   "abn5": -1.75,
    "last": "2026-11-30"
   }
  },
@@ -47527,8 +47556,8 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.16,
-   "abn5": -1.94,
+   "vol_z": -0.12,
+   "abn5": -1.75,
    "last": "2026-11-30"
   }
  },
@@ -48678,8 +48707,8 @@
   "score": 14,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.21,
-   "abn5": -0.43,
+   "vol_z": -1.16,
+   "abn5": -1.17,
    "last": "2026-11-30"
   }
  },
@@ -48960,8 +48989,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.16,
-   "abn5": -1.94,
+   "vol_z": -0.12,
+   "abn5": -1.75,
    "last": "2026-11-30"
   }
  },
@@ -49022,8 +49051,8 @@
   "score": 19,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.16,
-   "abn5": -1.94,
+   "vol_z": -0.12,
+   "abn5": -1.75,
    "last": "2026-11-30"
   }
  },
@@ -49278,8 +49307,8 @@
   "score": 14,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.12,
-   "abn5": 1.96,
+   "vol_z": 0.05,
+   "abn5": 2.04,
    "last": "2026-11-30"
   }
  },
@@ -49312,8 +49341,8 @@
   "score": 4,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.12,
-   "abn5": 1.96,
+   "vol_z": 0.05,
+   "abn5": 2.04,
    "last": "2026-11-30"
   }
  },
@@ -49873,8 +49902,8 @@
   "score": 4,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.12,
-   "abn5": 1.96,
+   "vol_z": 0.05,
+   "abn5": 2.04,
    "last": "2026-11-30"
   }
  },
@@ -49985,8 +50014,8 @@
   "score": 0,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.12,
-   "abn5": 1.96,
+   "vol_z": 0.05,
+   "abn5": 2.04,
    "last": "2026-11-30"
   }
  },
@@ -50473,8 +50502,8 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.53,
-   "abn5": -0.8,
+   "vol_z": -0.09,
+   "abn5": 0.25,
    "last": "2026-11-30"
   }
  },
@@ -50615,8 +50644,8 @@
   "score": 4,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.12,
-   "abn5": 1.96,
+   "vol_z": 0.05,
+   "abn5": 2.04,
    "last": "2026-11-30"
   }
  },
@@ -50996,8 +51025,8 @@
   "score": 4,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.12,
-   "abn5": 1.96,
+   "vol_z": 0.05,
+   "abn5": 2.04,
    "last": "2026-11-30"
   }
  },
@@ -51108,8 +51137,8 @@
   "score": 22,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.53,
-   "abn5": -0.8,
+   "vol_z": -0.09,
+   "abn5": 0.25,
    "last": "2026-11-30"
   }
  },
@@ -51420,8 +51449,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.53,
-   "abn5": -0.8,
+   "vol_z": -0.09,
+   "abn5": 0.25,
    "last": "2026-11-30"
   }
  },
@@ -51454,8 +51483,8 @@
   "score": 22,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.53,
-   "abn5": -0.8,
+   "vol_z": -0.09,
+   "abn5": 0.25,
    "last": "2026-11-30"
   }
  },
@@ -51488,8 +51517,8 @@
   "score": 30,
   "outcome": null,
   "anomali": {
-   "vol_z": 0.75,
-   "abn5": 9.17,
+   "vol_z": 0.84,
+   "abn5": 8.87,
    "last": "2026-11-30"
   }
  },
