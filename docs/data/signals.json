@@ -1,5 +1,33 @@
 [
  {
+  "id": "ddae0b643a3e",
+  "title": "Saham CDIA Melonjak 30,32 Persen Usai Umumkan Buyback Rp1 Triliun",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rUU5BcGpDejlJZjdhWjRUZXUxU0ljUXNrd2draEFadDhuYWRZWFFiR0tkWTY0YU9jc2ozQWZsYzRoSlppQmUyZzFRUUZtQXBpYUNGLUFMMWMySTdHSlhFQzFscFBIMkItUmhfWA?oc=5",
+  "media": "Lensa Hukum",
+  "published": "2026-11-30T03:28:10+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [
+   "Pembelian/penjualan besar"
+  ],
+  "asal": [],
+  "first_seen": "2026-11-30T03:35:12.671570+00:00",
+  "anon": [],
+  "corp": [
+   "buyback"
+  ],
+  "stance": null,
+  "value_bn": 1000.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Saham CDIA Melonjak 30,32 Persen Usai Umumkan Buyback Rp1 Triliun.  Saham CDIA Melonjak 30,32 Persen Usai Umumkan Buyback Rp1 Triliun &nbsp;&nbsp; Lensa Hukum",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
   "id": "bd9c590a5c20",
   "title": "Saham Terbang 720%, Dari Diakuisisi hingga Ada Dimas Beck",
   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb2ViV2xBOEhiTWxxRTJwM1VKMDNURGlWNU5qOFZNbFI4WWZfTEsxVF9ldUpOUUlaaFA3dWpZWTUyYWZIaEJWV0JhTWNzTEVsSnBhTkt6bEh4QktiYml4YWxvWVpiX3EwaEtvYUtxcnVxRHE2R01aUEJRVDdoMVhidk9iZ3RUTktWZHFYNEdpVjVrNHM?oc=5",
@@ -45,6 +73,32 @@
   "schedule": false,
   "party": false,
   "snippet": "IHSG Menguat 3.73% dan Sentuh Posisi 5.338,45.  IHSG Menguat 3.73% dan Sentuh Posisi 5.338,45 &nbsp;&nbsp; MediaKompeten",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "7d57efcd1e20",
+  "title": "Enam Emiten Masuki Cum Date Dividen Awal Desember 2026",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50Y1MzNFFwT1dWZmxSYmxYOEtNQ3h4V29yQklBWEFQRnRCQTdnckVab3c2LUhldmdvUnB1eXlVcWZaRy1CQ1ZpUG9TaXRsSnRaMUpvZjhUZlNXUGNwQ1RRY2hSVkNNZFJhcmNyWVZOZDYwYU1ubXc?oc=5",
+  "media": "www.suaralandak.co.id",
+  "published": "2026-11-30T01:36:53+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-11-30T03:35:12.671570+00:00",
+  "anon": [
+   "informasi yang dihimpun"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Enam Emiten Masuki Cum Date Dividen Awal Desember 2026.  Enam Emiten Masuki Cum Date Dividen Awal Desember 2026 &nbsp;&nbsp; www.suaralandak.co.id",
   "corroboration": 0,
   "response": null,
   "score": 16,
@@ -106,8 +160,8 @@
   "score": 35,
   "outcome": null,
   "anomali": {
-   "vol_z": 0.31,
-   "abn5": 11.5,
+   "vol_z": 0.53,
+   "abn5": 9.94,
    "last": "2026-11-30"
   }
  },
@@ -984,8 +1038,8 @@
   "score": 56,
   "outcome": null,
   "anomali": {
-   "vol_z": 4.84,
-   "abn5": 1.53,
+   "vol_z": 5.07,
+   "abn5": 1.82,
    "last": "2026-11-30"
   }
  },
@@ -1209,7 +1263,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.34,
+   "abn5": -0.36,
+   "last": "2026-11-30"
+  }
  },
  {
   "id": "888cf602d956",
@@ -1238,8 +1296,8 @@
   "score": 40,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.89,
-   "abn5": -12.7,
+   "vol_z": -0.83,
+   "abn5": -10.54,
    "last": "2026-11-30"
   }
  },
@@ -1266,6 +1324,32 @@
   "corroboration": 0,
   "response": null,
   "score": 6,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "e4c1946bfe35",
+  "title": "'Trump Accounts' Kantongi Rp165 T, Elon Musk Sumbang Saham SpaceX",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRzl4cUJzWE0ySTVhWVZmcnZ6YnNmaVhHQmU3YUF5S1h3VGVzU3NXQTZsc0Q1M3ppaGdHVHZFcVdJSzJRRUtzdTg1TF9XbWtwV3hWY2NFRFh6QTI4SDdWZTN3SGxNck41R2t1UzB0cVBneFJmOXhxUHFhOEVCSXZ5R1JuTTRwUTVtTzJDZzhZR3VUZnY1eVRXclREc3dvR3JNMFVudG9KZEZDR1dvbUVIMzBMTENSM2ZUUG9US2Mxd3pVNW_SAcMBQVVfeXFMTUc5eHFCc1hNMkk1YVlWZnJ2emJzZmlYR0JlN2FBeUtYd1Rlc1NzV0E2bHNENTN6aWhnR1R2RXFXSUsyUUVLc3U4NUxfV21rcFd4VmNjRURYekEyOEg3VmUzd0hsTXJONUdrdVMwdHFQZ3hSZjl4cVBxYThFQkl2eUdSbk00cFE1bU8yQ2c4WUd1VGZ2NXlUV3JURHN3b0dyTTBVbnRvSmRGQ0dXb21FSDMwTExDUjNmVFBvVEtjMXd6VTVv?oc=5",
+  "media": "CNBC Indonesia",
+  "published": "2026-11-27T23:30:02+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-11-30T03:35:12.671570+00:00",
+  "anon": [
+   "menurut sumber"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "'Trump Accounts' Kantongi Rp165 T, Elon Musk Sumbang Saham SpaceX.  'Trump Accounts' Kantongi Rp165 T, Elon Musk Sumbang Saham SpaceX &nbsp;&nbsp; CNBC Indonesia",
+  "corroboration": 0,
+  "response": null,
+  "score": 24,
   "outcome": null,
   "anomali": null
  },
@@ -1322,8 +1406,8 @@
   "score": 6,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.3,
-   "abn5": 4.11,
+   "vol_z": -0.21,
+   "abn5": 3.87,
    "last": "2026-11-30"
   }
  },
@@ -1862,8 +1946,8 @@
   "score": 45,
   "outcome": null,
   "anomali": {
-   "vol_z": 0.31,
-   "abn5": 11.5,
+   "vol_z": 0.53,
+   "abn5": 9.94,
    "last": "2026-11-30"
   }
  },
@@ -2187,11 +2271,11 @@
   "snippet": "IHSG Hari Ini Melonjak ke 5.338, Saham INCO Melambung 2,9%.  IHSG Hari Ini Melonjak ke 5.338, Saham INCO Melambung 2,9% &nbsp;&nbsp; Liputan6.com",
   "corroboration": 1,
   "response": null,
-  "score": 6,
+  "score": 21,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.94,
-   "abn5": 3.28,
+   "vol_z": -0.83,
+   "abn5": 5.39,
    "last": "2026-11-30"
   }
  },
@@ -2592,8 +2676,8 @@
   "score": 21,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.32,
-   "abn5": -5.54,
+   "vol_z": -0.27,
+   "abn5": -5.7,
    "last": "2026-11-30"
   }
  },
@@ -2754,8 +2838,8 @@
   "score": 41,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.84,
-   "abn5": -18.17,
+   "vol_z": -0.78,
+   "abn5": -15.39,
    "last": "2026-11-30"
   }
  },
@@ -3160,7 +3244,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.34,
+   "abn5": -0.36,
+   "last": "2026-11-30"
+  }
  },
  {
   "id": "ad6e80963f5b",
@@ -3189,8 +3277,8 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.69,
-   "abn5": 0.25,
+   "vol_z": -0.64,
+   "abn5": -0.25,
    "last": "2026-11-30"
   }
  },
@@ -3350,11 +3438,11 @@
   "snippet": "Vale Kembangkan Truk Tambang Listrik 100 Ton di Indonesia.  Vale Kembangkan Truk Tambang Listrik 100 Ton di Indonesia &nbsp;&nbsp; Demokratis.co.id",
   "corroboration": 1,
   "response": null,
-  "score": 16,
+  "score": 31,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.94,
-   "abn5": 3.28,
+   "vol_z": -0.83,
+   "abn5": 5.39,
    "last": "2026-11-30"
   }
  },
@@ -4763,8 +4851,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.3,
-   "abn5": 4.11,
+   "vol_z": -0.21,
+   "abn5": 3.87,
    "last": "2026-11-30"
   }
  },
@@ -5012,7 +5100,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.34,
+   "abn5": -0.36,
+   "last": "2026-11-30"
+  }
  },
  {
   "id": "c748fe9fb0db",
@@ -5150,7 +5242,11 @@
   "response": null,
   "score": 6,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.34,
+   "abn5": -0.36,
+   "last": "2026-11-30"
+  }
  },
  {
   "id": "8cddf823ca8a",
@@ -5425,6 +5521,32 @@
   "corroboration": 0,
   "response": null,
   "score": 9,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "af82676e5b2d",
+  "title": "Nvidia Bangkit Berkat Comeback Jensen Huang, Saham Anthropic dalam Ancaman",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTTdabURCTXU5T280dkxrU3cxbUpOSjFfT0x5QVJrY1hMZnFKZ0czUGRTc0NrZy1hQU9SZXhBak0wSGhwUjZhcmt2LXVSUGl6clB5ZUpMRXNoVllMZ2tnWGZOVkJxdVZNb24yX2tpOFRMZlh1c1dJQUlLMmF2LXVEcGVjNlZQWEN3WmZnR1pzdnF6UHdCOVFGU0hZSXpZNllTRUlWbGpaS1V1NUxlRDJibNIBtgFBVV95cUxNY0ZQbmpNQmV3WHowc3dRMWpuendfdklVOFNRZURqV1huekQ4ZmJXYm1xclJ4U0J6YjhnVVl2QmVMb09TdlJRUUNYMkVEMzhzVlQyaU5NYnFjY245SUtQV1hSeE84d1UzbklodGx2NDYtZmFuVU4xZnlVVzZjT21PSFJoVDVjNkVSRjZnejV4UGx6QWJXNHppaHA1X0NsN21uUTRkMGtaY2NXN0VGN0lTNVJNZmxRQQ?oc=5",
+  "media": "Warta Ekonomi",
+  "published": "2026-11-25T13:47:00+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-11-30T03:35:12.671570+00:00",
+  "anon": [
+   "menurut sumber"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Nvidia Bangkit Berkat Comeback Jensen Huang, Saham Anthropic dalam Ancaman.  Nvidia Bangkit Berkat Comeback Jensen Huang, Saham Anthropic dalam Ancaman &nbsp;&nbsp; Warta Ekonomi",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
   "outcome": null,
   "anomali": null
  },
@@ -6035,8 +6157,8 @@
   "score": 12,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.3,
-   "abn5": 4.11,
+   "vol_z": -0.21,
+   "abn5": 3.87,
    "last": "2026-11-30"
   }
  },
@@ -6576,7 +6698,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.34,
+   "abn5": -0.36,
+   "last": "2026-11-30"
+  }
  },
  {
   "id": "302ad4c73a78",
@@ -6634,7 +6760,11 @@
   "response": null,
   "score": 19,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.34,
+   "abn5": -0.36,
+   "last": "2026-11-30"
+  }
  },
  {
   "id": "382b7d7b49fb",
@@ -6994,7 +7124,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.34,
+   "abn5": -0.36,
+   "last": "2026-11-30"
+  }
  },
  {
   "id": "65c80626687b",
@@ -7316,11 +7450,11 @@
   "snippet": "Red Planet Indonesia (PSKT) Intip Kenaikan Okupansi Saat Nataru.  Red Planet Indonesia (PSKT) Intip Kenaikan Okupansi Saat Nataru &nbsp;&nbsp; TradingView",
   "corroboration": 1,
   "response": null,
-  "score": 16,
+  "score": 31,
   "outcome": null,
   "anomali": {
    "vol_z": -0.76,
-   "abn5": -4.88,
+   "abn5": -5.07,
    "last": "2026-11-30"
   }
  },
@@ -8752,7 +8886,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.34,
+   "abn5": -0.36,
+   "last": "2026-11-30"
+  }
  },
  {
   "id": "70f223309779",
@@ -8968,7 +9106,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.34,
+   "abn5": -0.36,
+   "last": "2026-11-30"
+  }
  },
  {
   "id": "601da5e093db",
@@ -9054,8 +9196,8 @@
   "score": 40,
   "outcome": null,
   "anomali": {
-   "vol_z": 4.84,
-   "abn5": 1.53,
+   "vol_z": 5.07,
+   "abn5": 1.82,
    "last": "2026-11-30"
   }
  },
@@ -10291,8 +10433,8 @@
   "score": 31,
   "outcome": null,
   "anomali": {
-   "vol_z": 4.84,
-   "abn5": 1.53,
+   "vol_z": 5.07,
+   "abn5": 1.82,
    "last": "2026-11-30"
   }
  },
@@ -10398,11 +10540,11 @@
   "snippet": "Mirae Asset Pangkas Target Saham Vale Indonesia ke Rp 4.560.  Mirae Asset Pangkas Target Saham Vale Indonesia ke Rp 4.560 &nbsp;&nbsp; Demokratis.co.id",
   "corroboration": 0,
   "response": null,
-  "score": 41,
+  "score": 56,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.94,
-   "abn5": 3.28,
+   "vol_z": -0.83,
+   "abn5": 5.39,
    "last": "2026-11-30"
   }
  },
@@ -11270,8 +11412,8 @@
   "score": 50,
   "outcome": null,
   "anomali": {
-   "vol_z": 4.84,
-   "abn5": 1.53,
+   "vol_z": 5.07,
+   "abn5": 1.82,
    "last": "2026-11-30"
   }
  },
@@ -11562,8 +11704,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.3,
-   "abn5": 4.11,
+   "vol_z": -0.21,
+   "abn5": 3.87,
    "last": "2026-11-30"
   }
  },
@@ -11678,7 +11820,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.34,
+   "abn5": -0.36,
+   "last": "2026-11-30"
+  }
  },
  {
   "id": "a627b4022b4d",
@@ -11869,8 +12015,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.95,
-   "abn5": 3.82,
+   "vol_z": -0.9,
+   "abn5": 2.66,
    "last": "2026-11-30"
   }
  },
@@ -12736,7 +12882,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.34,
+   "abn5": -0.36,
+   "last": "2026-11-30"
+  }
  },
  {
   "id": "1995d86583c9",
@@ -12791,8 +12941,8 @@
   "score": 36,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.3,
-   "abn5": 4.11,
+   "vol_z": -0.21,
+   "abn5": 3.87,
    "last": "2026-11-30"
   }
  },
@@ -13339,8 +13489,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.3,
-   "abn5": 4.11,
+   "vol_z": -0.21,
+   "abn5": 3.87,
    "last": "2026-11-30"
   }
  },
@@ -13453,8 +13603,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.53,
-   "abn5": -1.5,
+   "vol_z": -0.44,
+   "abn5": -2.7,
    "last": "2026-11-30"
   }
  },
@@ -14899,8 +15049,8 @@
   "score": 41,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.51,
-   "abn5": -3.16,
+   "vol_z": -0.46,
+   "abn5": -3.35,
    "last": "2026-11-30"
   }
  },
@@ -15274,7 +15424,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.34,
+   "abn5": -0.36,
+   "last": "2026-11-30"
+  }
  },
  {
   "id": "a37d881b9b1c",
@@ -15386,7 +15540,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.34,
+   "abn5": -0.36,
+   "last": "2026-11-30"
+  }
  },
  {
   "id": "d80d0ed236f4",
@@ -15474,7 +15632,11 @@
   "response": null,
   "score": 19,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.34,
+   "abn5": -0.36,
+   "last": "2026-11-30"
+  }
  },
  {
   "id": "99f343d2e830",
@@ -15962,7 +16124,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.34,
+   "abn5": -0.36,
+   "last": "2026-11-30"
+  }
  },
  {
   "id": "8f6a8a6b49dc",
@@ -16071,8 +16237,8 @@
   "score": 31,
   "outcome": null,
   "anomali": {
-   "vol_z": 0.31,
-   "abn5": 11.5,
+   "vol_z": 0.53,
+   "abn5": 9.94,
    "last": "2026-11-30"
   }
  },
@@ -16135,8 +16301,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.44,
-   "abn5": -4.31,
+   "vol_z": -0.4,
+   "abn5": -3.35,
    "last": "2026-11-30"
   }
  },
@@ -16978,8 +17144,8 @@
   "score": 59,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.32,
-   "abn5": -5.54,
+   "vol_z": -0.27,
+   "abn5": -5.7,
    "last": "2026-11-30"
   }
  },
@@ -17058,8 +17224,8 @@
   "score": 56,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.32,
-   "abn5": -5.54,
+   "vol_z": -0.27,
+   "abn5": -5.7,
    "last": "2026-11-30"
   }
  },
@@ -17810,8 +17976,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.53,
-   "abn5": -1.5,
+   "vol_z": -0.44,
+   "abn5": -2.7,
    "last": "2026-11-30"
   }
  },
@@ -18091,7 +18257,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.34,
+   "abn5": -0.36,
+   "last": "2026-11-30"
+  }
  },
  {
   "id": "bdcb66076402",
@@ -18974,8 +19144,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.53,
-   "abn5": -1.5,
+   "vol_z": -0.44,
+   "abn5": -2.7,
    "last": "2026-11-30"
   }
  },
@@ -19006,8 +19176,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.53,
-   "abn5": -1.5,
+   "vol_z": -0.44,
+   "abn5": -2.7,
    "last": "2026-11-30"
   }
  },
@@ -19094,8 +19264,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.53,
-   "abn5": -1.5,
+   "vol_z": -0.44,
+   "abn5": -2.7,
    "last": "2026-11-30"
   }
  },
@@ -19300,8 +19470,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.53,
-   "abn5": -1.5,
+   "vol_z": -0.44,
+   "abn5": -2.7,
    "last": "2026-11-30"
   }
  },
@@ -19720,8 +19890,8 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.95,
-   "abn5": 3.82,
+   "vol_z": -0.9,
+   "abn5": 2.66,
    "last": "2026-11-30"
   }
  },
@@ -20164,7 +20334,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.34,
+   "abn5": -0.36,
+   "last": "2026-11-30"
+  }
  },
  {
   "id": "3d110404d793",
@@ -20414,7 +20588,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.34,
+   "abn5": -0.36,
+   "last": "2026-11-30"
+  }
  },
  {
   "id": "ec9611bbda81",
@@ -21230,11 +21408,11 @@
   "snippet": "Belum Kantongi Investor, Merdeka Battery (MBMA) Jelaskan Rencana PMTHMETD II ke BEI.  Belum Kantongi Investor, Merdeka Battery (MBMA) Jelaskan Rencana PMTHMETD II ke BEI &nbsp;&nbsp; StockWatch.id",
   "corroboration": 1,
   "response": null,
-  "score": 41,
+  "score": 56,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.43,
-   "abn5": -4.3,
+   "vol_z": -0.35,
+   "abn5": -5.02,
    "last": "2026-11-30"
   }
  },
@@ -22832,8 +23010,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.95,
-   "abn5": 3.82,
+   "vol_z": -0.9,
+   "abn5": 2.66,
    "last": "2026-11-30"
   }
  },
@@ -22864,8 +23042,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.95,
-   "abn5": 3.82,
+   "vol_z": -0.9,
+   "abn5": 2.66,
    "last": "2026-11-30"
   }
  },
@@ -23114,8 +23292,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.95,
-   "abn5": 3.82,
+   "vol_z": -0.9,
+   "abn5": 2.66,
    "last": "2026-11-30"
   }
  },
@@ -23146,8 +23324,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.95,
-   "abn5": 3.82,
+   "vol_z": -0.9,
+   "abn5": 2.66,
    "last": "2026-11-30"
   }
  },
@@ -23178,8 +23356,8 @@
   "score": 30,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.95,
-   "abn5": 3.82,
+   "vol_z": -0.9,
+   "abn5": 2.66,
    "last": "2026-11-30"
   }
  },
@@ -23210,8 +23388,8 @@
   "score": 30,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.95,
-   "abn5": 3.82,
+   "vol_z": -0.9,
+   "abn5": 2.66,
    "last": "2026-11-30"
   }
  },
@@ -23242,8 +23420,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.95,
-   "abn5": 3.82,
+   "vol_z": -0.9,
+   "abn5": 2.66,
    "last": "2026-11-30"
   }
  },
@@ -23274,8 +23452,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.95,
-   "abn5": 3.82,
+   "vol_z": -0.9,
+   "abn5": 2.66,
    "last": "2026-11-30"
   }
  },
@@ -23471,8 +23649,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.95,
-   "abn5": 3.82,
+   "vol_z": -0.9,
+   "abn5": 2.66,
    "last": "2026-11-30"
   }
  },
@@ -23503,8 +23681,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.95,
-   "abn5": 3.82,
+   "vol_z": -0.9,
+   "abn5": 2.66,
    "last": "2026-11-30"
   }
  },
@@ -23537,8 +23715,8 @@
   "score": 35,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.95,
-   "abn5": 3.82,
+   "vol_z": -0.9,
+   "abn5": 2.66,
    "last": "2026-11-30"
   }
  },
@@ -23598,7 +23776,11 @@
   "response": null,
   "score": 26,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.34,
+   "abn5": -0.36,
+   "last": "2026-11-30"
+  }
  },
  {
   "id": "c98b23e9e339",
@@ -23626,7 +23808,11 @@
   "response": null,
   "score": 21,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.34,
+   "abn5": -0.36,
+   "last": "2026-11-30"
+  }
  },
  {
   "id": "c1fef08862b1",
@@ -23656,7 +23842,11 @@
   "response": null,
   "score": 11,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.34,
+   "abn5": -0.36,
+   "last": "2026-11-30"
+  }
  },
  {
   "id": "f1936bfef4ed",
@@ -23685,8 +23875,8 @@
   "score": 29,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.95,
-   "abn5": 3.82,
+   "vol_z": -0.9,
+   "abn5": 2.66,
    "last": "2026-11-30"
   }
  },
@@ -23875,8 +24065,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.53,
-   "abn5": -1.5,
+   "vol_z": -0.44,
+   "abn5": -2.7,
    "last": "2026-11-30"
   }
  },
@@ -24283,8 +24473,8 @@
   "score": 6,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.95,
-   "abn5": 3.82,
+   "vol_z": -0.9,
+   "abn5": 2.66,
    "last": "2026-11-30"
   }
  },
@@ -24394,7 +24584,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.34,
+   "abn5": -0.36,
+   "last": "2026-11-30"
+  }
  },
  {
   "id": "9d5ee601b580",
@@ -24592,7 +24786,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.34,
+   "abn5": -0.36,
+   "last": "2026-11-30"
+  }
  },
  {
   "id": "d25b777b438f",
@@ -24878,7 +25076,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.34,
+   "abn5": -0.36,
+   "last": "2026-11-30"
+  }
  },
  {
   "id": "08ae46d4ae97",
@@ -24906,7 +25108,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.34,
+   "abn5": -0.36,
+   "last": "2026-11-30"
+  }
  },
  {
   "id": "17aa6f8164ef",
@@ -26130,7 +26336,11 @@
   "response": null,
   "score": 22,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.34,
+   "abn5": -0.36,
+   "last": "2026-11-30"
+  }
  },
  {
   "id": "825a49d14507",
@@ -26213,8 +26423,8 @@
   "score": 27,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.32,
-   "abn5": -5.54,
+   "vol_z": -0.27,
+   "abn5": -5.7,
    "last": "2026-11-30"
   }
  },
@@ -26274,7 +26484,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.34,
+   "abn5": -0.36,
+   "last": "2026-11-30"
+  }
  },
  {
   "id": "d93f631d1209",
@@ -26466,7 +26680,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.34,
+   "abn5": -0.36,
+   "last": "2026-11-30"
+  }
  },
  {
   "id": "81eba6f2a8e8",
@@ -26881,8 +27099,8 @@
   "score": 21,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.3,
-   "abn5": 4.11,
+   "vol_z": -0.21,
+   "abn5": 3.87,
    "last": "2026-11-30"
   }
  },
@@ -27571,7 +27789,11 @@
   "response": null,
   "score": 19,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.34,
+   "abn5": -0.36,
+   "last": "2026-11-30"
+  }
  },
  {
   "id": "df4d0830f0be",
@@ -27839,7 +28061,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.34,
+   "abn5": -0.36,
+   "last": "2026-11-30"
+  }
  },
  {
   "id": "c6eee19866ad",
@@ -27870,8 +28096,8 @@
   "score": 11,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.3,
-   "abn5": 4.11,
+   "vol_z": -0.21,
+   "abn5": 3.87,
    "last": "2026-11-30"
   }
  },
@@ -30396,7 +30622,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.34,
+   "abn5": -0.36,
+   "last": "2026-11-30"
+  }
  },
  {
   "id": "205e78573d0b",
@@ -33885,8 +34115,8 @@
   "score": 11,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.53,
-   "abn5": -1.5,
+   "vol_z": -0.44,
+   "abn5": -2.7,
    "last": "2026-11-30"
   }
  },
@@ -34605,8 +34835,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.53,
-   "abn5": -1.5,
+   "vol_z": -0.44,
+   "abn5": -2.7,
    "last": "2026-11-30"
   }
  },
@@ -34640,8 +34870,8 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.53,
-   "abn5": -1.5,
+   "vol_z": -0.44,
+   "abn5": -2.7,
    "last": "2026-11-30"
   }
  },
@@ -34869,8 +35099,8 @@
   "score": 21,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.53,
-   "abn5": -1.5,
+   "vol_z": -0.44,
+   "abn5": -2.7,
    "last": "2026-11-30"
   }
  },
@@ -34959,8 +35189,8 @@
   "score": 22,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.53,
-   "abn5": -1.5,
+   "vol_z": -0.44,
+   "abn5": -2.7,
    "last": "2026-11-30"
   }
  },
@@ -35111,8 +35341,8 @@
   "score": 19,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.53,
-   "abn5": -1.5,
+   "vol_z": -0.44,
+   "abn5": -2.7,
    "last": "2026-11-30"
   }
  },
@@ -35420,7 +35650,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.34,
+   "abn5": -0.36,
+   "last": "2026-11-30"
+  }
  },
  {
   "id": "60f9cf7b714d",
@@ -36615,8 +36849,8 @@
   "score": 21,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.3,
-   "abn5": 4.11,
+   "vol_z": -0.21,
+   "abn5": 3.87,
    "last": "2026-11-30"
   }
  },
@@ -39713,8 +39947,8 @@
   "score": 14,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.3,
-   "abn5": 4.11,
+   "vol_z": -0.21,
+   "abn5": 3.87,
    "last": "2026-11-30"
   }
  },
@@ -39828,7 +40062,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.34,
+   "abn5": -0.36,
+   "last": "2026-11-30"
+  }
  },
  {
   "id": "f6bc1342e1d8",
@@ -43755,11 +43993,11 @@
   "snippet": "Merdeka Battery (MBMA) Gelar Private Placement, Siap Terbitkan 10,8 Miliar Saham.  Merdeka Battery (MBMA) Gelar Private Placement, Siap Terbitkan 10,8 Miliar Saham &nbsp;&nbsp; IDX Channel",
   "corroboration": 4,
   "response": null,
-  "score": 19,
+  "score": 34,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.43,
-   "abn5": -4.3,
+   "vol_z": -0.35,
+   "abn5": -5.02,
    "last": "2026-11-30"
   }
  },
@@ -46538,11 +46776,11 @@
   "snippet": "Merdeka Battery (MBMA) Meminta Restu untuk Gelar Private Placement.  Merdeka Battery (MBMA) Meminta Restu untuk Gelar Private Placement &nbsp;&nbsp; investor.id",
   "corroboration": 4,
   "response": null,
-  "score": 16,
+  "score": 31,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.43,
-   "abn5": -4.3,
+   "vol_z": -0.35,
+   "abn5": -5.02,
    "last": "2026-11-30"
   }
  },
@@ -47691,7 +47929,11 @@
   "response": null,
   "score": 14,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -1.34,
+   "abn5": -0.36,
+   "last": "2026-11-30"
+  }
  },
  {
   "id": "eb70f7253b47",
@@ -47967,11 +48209,11 @@
   "snippet": "Merdeka Battery (MBMA) Gelar Private Placement, Bakal Terbitkan 10,8 Miliar Saham.  Merdeka Battery (MBMA) Gelar Private Placement, Bakal Terbitkan 10,8 Miliar Saham &nbsp;&nbsp; kontan.co.id",
   "corroboration": 4,
   "response": null,
-  "score": 25,
+  "score": 40,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.43,
-   "abn5": -4.3,
+   "vol_z": -0.35,
+   "abn5": -5.02,
    "last": "2026-11-30"
   }
  },
@@ -48029,11 +48271,11 @@
   "snippet": "Tambah Modal! Merdeka Battery (MBMA) Bakal Private Placement Lagi.  Tambah Modal! Merdeka Battery (MBMA) Bakal Private Placement Lagi &nbsp;&nbsp; Emitennews.com",
   "corroboration": 4,
   "response": null,
-  "score": 19,
+  "score": 34,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.43,
-   "abn5": -4.3,
+   "vol_z": -0.35,
+   "abn5": -5.02,
    "last": "2026-11-30"
   }
  },
@@ -48288,8 +48530,8 @@
   "score": 14,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.3,
-   "abn5": 4.11,
+   "vol_z": -0.21,
+   "abn5": 3.87,
    "last": "2026-11-30"
   }
  },
@@ -48322,8 +48564,8 @@
   "score": 4,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.3,
-   "abn5": 4.11,
+   "vol_z": -0.21,
+   "abn5": 3.87,
    "last": "2026-11-30"
   }
  },
@@ -48909,8 +49151,8 @@
   "score": 4,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.3,
-   "abn5": 4.11,
+   "vol_z": -0.21,
+   "abn5": 3.87,
    "last": "2026-11-30"
   }
  },
@@ -49021,8 +49263,8 @@
   "score": 0,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.3,
-   "abn5": 4.11,
+   "vol_z": -0.21,
+   "abn5": 3.87,
    "last": "2026-11-30"
   }
  },
@@ -49509,8 +49751,8 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.69,
-   "abn5": 0.25,
+   "vol_z": -0.64,
+   "abn5": -0.25,
    "last": "2026-11-30"
   }
  },
@@ -49651,8 +49893,8 @@
   "score": 4,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.3,
-   "abn5": 4.11,
+   "vol_z": -0.21,
+   "abn5": 3.87,
    "last": "2026-11-30"
   }
  },
@@ -50032,8 +50274,8 @@
   "score": 4,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.3,
-   "abn5": 4.11,
+   "vol_z": -0.21,
+   "abn5": 3.87,
    "last": "2026-11-30"
   }
  },
@@ -50144,8 +50386,8 @@
   "score": 22,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.69,
-   "abn5": 0.25,
+   "vol_z": -0.64,
+   "abn5": -0.25,
    "last": "2026-11-30"
   }
  },
@@ -50456,8 +50698,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.69,
-   "abn5": 0.25,
+   "vol_z": -0.64,
+   "abn5": -0.25,
    "last": "2026-11-30"
   }
  },
@@ -50490,8 +50732,8 @@
   "score": 22,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.69,
-   "abn5": 0.25,
+   "vol_z": -0.64,
+   "abn5": -0.25,
    "last": "2026-11-30"
   }
  },
@@ -50524,8 +50766,8 @@
   "score": 30,
   "outcome": null,
   "anomali": {
-   "vol_z": 0.31,
-   "abn5": 11.5,
+   "vol_z": 0.53,
+   "abn5": 9.94,
    "last": "2026-11-30"
   }
  },
