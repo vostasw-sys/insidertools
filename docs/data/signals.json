@@ -1,10 +1,70 @@
 [
  {
+  "id": "54d3cd79fc0e",
+  "title": "BOJ soroti risiko stablecoin, Jepang kembangkan transaksi blockchain",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeVZsNkticEFGWGRzT3lzMFdjRkRSRUtaREdNVTF3TDgybE1SaG15cU45RUd3REFrTU54dzlBRkNiQnA3Sk1GcXBDVlgxWmFGQUhKMjJCbnE2NElGemxfQk5QbDJSSG10ckd3QUd1VHVrTmhiaGI2S2swTXBzM2R4OHRrOTdWY0NxY2JTU0Q3cUdscGhrSUZ4cWY5WVlhWVZWd0x1ZUNINFhfR3E0cGkwNjNmdjY5QTcwM1Vfdg?oc=5",
+  "media": "IDNFinancials",
+  "published": "2026-11-30T06:20:00+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-11-30T06:47:04.445742+00:00",
+  "anon": [
+   "tengah menjajaki"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "BOJ soroti risiko stablecoin, Jepang kembangkan transaksi blockchain.  BOJ soroti risiko stablecoin, Jepang kembangkan transaksi blockchain &nbsp;&nbsp; IDNFinancials",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "27c36ce01a9c",
+  "title": "Stockbit Sebut Divestasi Bisnis Makanan Unilever (UNVR) Tergolong Positif - Bisnis.com",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT3JydnhNZy1fUlhhWTFZN1RRUnc1bFBwLVYyYjBFd3l0dUc2ZFNwRTd3UWJ0VWQ4WEx2RmZpamhqZE5mclRFUlExTEV0elpJalMySVFRSHJxdmlmU0JBcjZObURiUGE1Ulk5bi1pbWVSUXRjb1NkUHZnUksyVGNMLWZTam5nTEhyaFhMdU5RVkpQeV9ZTldvczdaSDVxTGE0VXlOOWVSWVNMRnVkckdKVXVMYlRNS05lUklCRUNONC0?oc=5",
+  "media": "Bisnis.com - Market",
+  "published": "2026-11-30T05:19:02+00:00",
+  "tickers": [
+   "UNVR"
+  ],
+  "uma": false,
+  "jenis": [
+   "M&A"
+  ],
+  "asal": [],
+  "first_seen": "2026-11-30T06:47:04.445742+00:00",
+  "anon": [],
+  "corp": [
+   "divestasi"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Stockbit Sebut Divestasi Bisnis Makanan Unilever (UNVR) Tergolong Positif - Bisnis.com.  Stockbit Sebut Divestasi Bisnis Makanan Unilever (UNVR) Tergolong Positif &nbsp;&nbsp; Bisnis.com - Market",
+  "corroboration": 3,
+  "response": null,
+  "score": 40,
+  "outcome": null,
+  "anomali": {
+   "vol_z": 0.61,
+   "abn5": 9.54,
+   "last": "2026-11-30"
+  }
+ },
+ {
   "id": "548a031d1cbe",
   "title": "RUPS EMAS Setujui Private Placement Hingga 1,47 Miliar Saham",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLTd3aFZOX2pvekhyY3FmTzhUQWpvOVpOVUVrRHpoZ3lYem9PVmlXaGZiOU5yd2hYTTBJRjRxWXpDRVFsS1ktdEhBLXQ1Uno2Z3Z0ZGhSVTJrYlUybzA3OEVVWVpzdkwwcjZlSlN2TGtuZFI0eEpOaGU4Y1ZDM3phNFJwVDBjQ01KZlRrUUVXYU5kcVdSZnc?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWjR1UXdvcDZPUklXdUZOOTk1WHFZZkhQX2lqQm1hRGlSbUZKcmpFN0NJbmJ2ZzdScFpJcHI5cFZ1X3VtVmdBSHB3SklkREswU2FFeld0QkpOTkFKNC1hMDEyMGNBQVZuazc3VGlPUTc1SndONUt3RXZXdHo5RWFVaXVjTFY2SVdGOUhXUmdramE?oc=5",
   "media": "Emitennews.com",
-  "published": "2026-11-30T05:01:30+00:00",
+  "published": "2026-11-30T05:13:29+00:00",
   "tickers": [],
   "uma": false,
   "jenis": [
@@ -85,9 +145,37 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.61,
-   "abn5": 9.95,
+   "abn5": 9.54,
    "last": "2026-11-30"
   }
+ },
+ {
+  "id": "7beaaa18db73",
+  "title": "Saham CDIA Melonjak 30,32 Persen Usai Umumkan Buyback Rp1 Triliun",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vN2ZURDViVTgwdktrZTJOdjFoX21rTGUyVlZ3RGZRU3hRT2xxVmh1Nks5TjJDa0RxSkQ0V0twdmdWNXFRX3ZfalNET0RrajRxN253?oc=5",
+  "media": "شبكة تواصل الإخبارية",
+  "published": "2026-11-30T03:28:52+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [
+   "Pembelian/penjualan besar"
+  ],
+  "asal": [],
+  "first_seen": "2026-11-30T06:47:04.445742+00:00",
+  "anon": [],
+  "corp": [
+   "buyback"
+  ],
+  "stance": null,
+  "value_bn": 1000.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Saham CDIA Melonjak 30,32 Persen Usai Umumkan Buyback Rp1 Triliun.  Saham CDIA Melonjak 30,32 Persen Usai Umumkan Buyback Rp1 Triliun &nbsp;&nbsp; شبكة تواصل الإخبارية",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
  },
  {
   "id": "ddae0b643a3e",
@@ -281,7 +369,7 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.61,
-   "abn5": 9.95,
+   "abn5": 9.54,
    "last": "2026-11-30"
   }
  },
@@ -308,6 +396,30 @@
   "corroboration": 0,
   "response": null,
   "score": 6,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "b2cc6e918092",
+  "title": "BRIDS Soroti Dampak Rebalancing Indeks MSCI terhadap Saham",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBlNE8tMk0yTTZ2b0I4cnRNaEx4MUtQS1BGUGxRZU9qcXZnS1pZQ2hhZ3l4QTJnOG10U0hBZ3dSU0plZ2IxbWVlbGloMWpUNEt1TnJlRy1Tdi1FWlMyVURvX1dPU3luZ0xFd2FkMG9OLXhEYnJhZTI0?oc=5",
+  "media": "MediaKompeten",
+  "published": "2026-11-30T00:36:14+00:00",
+  "tickers": [],
+  "uma": true,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-11-30T06:47:04.445742+00:00",
+  "anon": [],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "BRIDS Soroti Dampak Rebalancing Indeks MSCI terhadap Saham.  BRIDS Soroti Dampak Rebalancing Indeks MSCI terhadap Saham &nbsp;&nbsp; MediaKompeten",
+  "corroboration": 0,
+  "response": null,
+  "score": 41,
   "outcome": null,
   "anomali": null
  },
@@ -349,7 +461,7 @@
   "asal": [],
   "first_seen": "2026-11-29T17:38:26.710970+00:00",
   "anon": [
-   "menurut sumber"
+   "sumber yang mengetahui"
   ],
   "corp": [],
   "stance": null,
@@ -357,6 +469,32 @@
   "schedule": false,
   "party": false,
   "snippet": "Pandu Sjahrir Miliki 27,5 Persen Saham Supra Sekuritas.  Pandu Sjahrir Miliki 27,5 Persen Saham Supra Sekuritas &nbsp;&nbsp; شبكة تواصل الإخبارية",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "4fe51f65a752",
+  "title": "Pandu Sjahrir Miliki 27,5 Persen Saham Supra Sekuritas",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN0twZGRnQ3VHdUZ2MGVHNWpvVkRxZzRRSVgtNUNpZTZ2NHRBa05QdHo4dGJKcGlLcTBhckVpbVZtYU5ZSmNqZ3ZVZmtjQnNrYkRZVzNWc0pOSGFzU0FmeURQUnZjbDdza1hfLXpHM3NDdWhVQkk3ZHZ1VlBSSVNDQzlJM2RnN043dGZuWS1tWFFtdzQ?oc=5",
+  "media": "Lensa Hukum",
+  "published": "2026-11-29T17:22:00+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-11-04T11:52:57.956619+00:00",
+  "anon": [
+   "menurut sumber"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Pandu Sjahrir Miliki 27,5 Persen Saham Supra Sekuritas.  Pandu Sjahrir Miliki 27,5 Persen Saham Supra Sekuritas &nbsp;&nbsp; Lensa Hukum",
   "corroboration": 0,
   "response": null,
   "score": 16,
@@ -811,16 +949,14 @@
   "media": "IDNFinancials",
   "published": "2026-11-29T03:00:00+00:00",
   "tickers": [],
-  "uma": false,
+  "uma": true,
   "jenis": [],
   "asal": [
    "Regulator (OJK/BEI)"
   ],
   "first_seen": "2026-11-29T03:20:33.087212+00:00",
   "anon": [],
-  "corp": [
-   "buyback"
-  ],
+  "corp": [],
   "stance": null,
   "value_bn": 0.0,
   "schedule": false,
@@ -828,7 +964,7 @@
   "snippet": "CDIA disorot BEI soal aksi korporasi hingga rencana pengendali.  CDIA disorot BEI soal aksi korporasi hingga rencana pengendali &nbsp;&nbsp; IDNFinancials",
   "corroboration": 0,
   "response": null,
-  "score": 6,
+  "score": 41,
   "outcome": null,
   "anomali": null
  },
@@ -883,6 +1019,36 @@
   "corroboration": 0,
   "response": null,
   "score": 26,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "7fb83ed01e08",
+  "title": "rencana RUPSLB - Petrosea (PTRO) Rights Issue 170 Juta Saham Baru, Cek Prospek Sahamnya",
+  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJQU5CM2pTQ2h1TTZsbXUxZkkya2N2TTVRX3R4X0FBeHVvdG42eEpRcFAtOTh3dzQwQ0d4RTFQYWo3UGVyVjJvOUp5TEljSEFI?oc=5",
+  "media": "KONTAN",
+  "published": "2026-11-29T00:10:20+00:00",
+  "tickers": [
+   "PTRO"
+  ],
+  "uma": false,
+  "jenis": [
+   "Penerbitan saham"
+  ],
+  "asal": [],
+  "first_seen": "2026-11-30T06:47:04.445742+00:00",
+  "anon": [],
+  "corp": [
+   "rights issue"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "rencana RUPSLB - Petrosea (PTRO) Rights Issue 170 Juta Saham Baru, Cek Prospek Sahamnya.  rencana RUPSLB - Petrosea (PTRO) Rights Issue 170 Juta Saham Baru, Cek Prospek Sahamnya &nbsp;&nbsp; KONTAN",
+  "corroboration": 5,
+  "response": null,
+  "score": 25,
   "outcome": null,
   "anomali": null
  },
@@ -1158,8 +1324,8 @@
   "score": 56,
   "outcome": null,
   "anomali": {
-   "vol_z": 5.23,
-   "abn5": 0.75,
+   "vol_z": 5.24,
+   "abn5": 1.78,
    "last": "2026-11-30"
   }
  },
@@ -1384,10 +1550,36 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.3,
-   "abn5": -0.78,
+   "vol_z": -1.24,
+   "abn5": -0.07,
    "last": "2026-11-30"
   }
+ },
+ {
+  "id": "351c3251d9e1",
+  "title": "Diduga Jadi Aktor Makar, Ini Profil Arif Kurniawan si \"Raja Nikel\"",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPanR3eXk4Z05mY3dJVm9IWEU1TVBpdGNhS2EybUxpVUJ0S0xzUTY1X05Qc3E4d1UxRUZtOS1keVdRaW5LSnFnZElYMjBzNS11TzZZZGpPcVE2ZjlKSGt6ZEw2eWM2dXE1V3B0T1FFXy1FX3NNX0lCdGluZFlFeXpmODNrSC00aW9lUzJGX2N6dExjdkdRQ0hDQ3I5V0dMZUo0VHZqTVNHalVMdHZCZW5Ld3VMU2pOMVpadlI2MmJpUdIBxAFBVV95cUxNVXFhQml6VklOS05KSnJhcDRaOTZ1ZUh5U21HbncwYlNpeXptUzl3M1ppWGdCZ0NUNzdURldzTFdBeFhWX2NjdWhuNzVIMC1adzFHQ2lYakpSeGRzTTh0UVFPejZpTm80ajFhWGJVU1NuQUhsZVV0dVdvNTIyeWlUT1Q2dmpCcmV1Y1QxbnJNbVg0V0FCOXphS3BqUWw3dGZtR2JaMElMVU5hajF4d00tamR2dzRMUDNHU2kzalF6YUJaYVlq?oc=5",
+  "media": "CNBC Indonesia",
+  "published": "2026-11-28T01:30:01+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-11-30T06:47:04.445742+00:00",
+  "anon": [
+   "informasi yang dihimpun"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Diduga Jadi Aktor Makar, Ini Profil Arif Kurniawan si \"Raja Nikel\".  Diduga Jadi Aktor Makar, Ini Profil Arif Kurniawan si \"Raja Nikel\" &nbsp;&nbsp; CNBC Indonesia",
+  "corroboration": 0,
+  "response": null,
+  "score": 24,
+  "outcome": null,
+  "anomali": null
  },
  {
   "id": "888cf602d956",
@@ -1417,7 +1609,7 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.8,
-   "abn5": -10.53,
+   "abn5": -10.59,
    "last": "2026-11-30"
   }
  },
@@ -1526,8 +1718,8 @@
   "score": 6,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.19,
-   "abn5": 3.39,
+   "vol_z": -0.18,
+   "abn5": 2.5,
    "last": "2026-11-30"
   }
  },
@@ -2067,7 +2259,7 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.61,
-   "abn5": 9.95,
+   "abn5": 9.54,
    "last": "2026-11-30"
   }
  },
@@ -2394,8 +2586,8 @@
   "score": 21,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.76,
-   "abn5": 5.35,
+   "vol_z": -0.75,
+   "abn5": 5.34,
    "last": "2026-11-30"
   }
  },
@@ -2823,7 +3015,7 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.25,
-   "abn5": -7.46,
+   "abn5": -7.53,
    "last": "2026-11-30"
   }
  },
@@ -2985,7 +3177,7 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.77,
-   "abn5": -16.17,
+   "abn5": -15.43,
    "last": "2026-11-30"
   }
  },
@@ -3391,8 +3583,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.3,
-   "abn5": -0.78,
+   "vol_z": -1.24,
+   "abn5": -0.07,
    "last": "2026-11-30"
   }
  },
@@ -3424,7 +3616,7 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.6,
-   "abn5": -0.86,
+   "abn5": -0.3,
    "last": "2026-11-30"
   }
  },
@@ -3587,8 +3779,8 @@
   "score": 31,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.76,
-   "abn5": 5.35,
+   "vol_z": -0.75,
+   "abn5": 5.34,
    "last": "2026-11-30"
   }
  },
@@ -4904,7 +5096,7 @@
   "schedule": false,
   "party": false,
   "snippet": "Petrosea (PTRO) Resmi Kantongi Restu Rights Issue Maksimal 170 Juta Saham.  Petrosea (PTRO) Resmi Kantongi Restu Rights Issue Maksimal 170 Juta Saham &nbsp;&nbsp; Rmol.id",
-  "corroboration": 4,
+  "corroboration": 5,
   "response": null,
   "score": 16,
   "outcome": null,
@@ -5023,8 +5215,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.19,
-   "abn5": 3.39,
+   "vol_z": -0.18,
+   "abn5": 2.5,
    "last": "2026-11-30"
   }
  },
@@ -5273,8 +5465,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.3,
-   "abn5": -0.78,
+   "vol_z": -1.24,
+   "abn5": -0.07,
    "last": "2026-11-30"
   }
  },
@@ -5415,8 +5607,8 @@
   "score": 6,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.3,
-   "abn5": -0.78,
+   "vol_z": -1.24,
+   "abn5": -0.07,
    "last": "2026-11-30"
   }
  },
@@ -5942,7 +6134,7 @@
   "schedule": false,
   "party": false,
   "snippet": "Petrosea (PTRO) Rights Issue 170 Juta Saham Baru, Cek Prospek Sahamnya.  Petrosea (PTRO) Rights Issue 170 Juta Saham Baru, Cek Prospek Sahamnya &nbsp;&nbsp; kontan.co.id",
-  "corroboration": 4,
+  "corroboration": 5,
   "response": null,
   "score": 25,
   "outcome": null,
@@ -6216,7 +6408,7 @@
   "schedule": false,
   "party": false,
   "snippet": "Petrosea (PTRO) Siapkan Rights Issue, Bakal Terbitkan 170 Juta Saham Baru.  Petrosea (PTRO) Siapkan Rights Issue, Bakal Terbitkan 170 Juta Saham Baru &nbsp;&nbsp; IDX Channel",
-  "corroboration": 4,
+  "corroboration": 5,
   "response": null,
   "score": 19,
   "outcome": null,
@@ -6355,8 +6547,8 @@
   "score": 12,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.19,
-   "abn5": 3.39,
+   "vol_z": -0.18,
+   "abn5": 2.5,
    "last": "2026-11-30"
   }
  },
@@ -6408,6 +6600,32 @@
   "schedule": false,
   "party": false,
   "snippet": "MSCI Bantah Batalkan Rencana Downgrade Status Pasar Saham Indonesia.  MSCI Bantah Batalkan Rencana Downgrade Status Pasar Saham Indonesia &nbsp;&nbsp; BeritaSatu.com",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "8ef884eec2ef",
+  "title": "Trump Lempar Wacana Gila, Minta Nvidia Serahkan Saham ke Pemerintah AS?",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTHkzQXdhNmJIVHhqV284Y0FkMXBlMkNXUVVMd2x1SENCRUt3UUtyZ3JjelhuUkk3Rk5GRWNRanJUSHdxZFlMbWRDVEZodUlmS2xkaDEybk9aYkFOWm5XVUtNM0lWZURtSWJTVFc3X1Q3QXN3VnY3YmFGLWszSTE0WEVPRXlCcWJiQzdLQV9NY1I2V01uUTA1OXhkNW1NcTYwdFdiTFBaM2NYRFZ1Y3JvWko4S2JTY03SAbcBQVVfeXFMT3I2TkpuQ2Z3MXBLNW0yZE5oY0xwblk3Zzh1SDJlYk9RYWlNaC05OHVrelkyV1l4ZzdWcm55SW83Q1c5Tm5VQjV1bUlhNEJRby11bmJLZUVKcndSbk5TSW9mdkQ1dUM0NEM2cW00RlEzdjNYNjlKRkY5SDNYYjAyWGFneE1FNk14Y0JHUkcwM2VZY09xejRCX1pESkdhb3JyeUNjdzQ3MVZha3F6blpfSlZCejBPNUZ3?oc=5",
+  "media": "Suara.com",
+  "published": "2026-11-25T05:08:57+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-11-30T06:47:04.445742+00:00",
+  "anon": [
+   "sumber yang mengetahui"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Trump Lempar Wacana Gila, Minta Nvidia Serahkan Saham ke Pemerintah AS?.  Trump Lempar Wacana Gila, Minta Nvidia Serahkan Saham ke Pemerintah AS? &nbsp;&nbsp; Suara.com",
   "corroboration": 0,
   "response": null,
   "score": 16,
@@ -6636,6 +6854,32 @@
   "party": false,
   "snippet": "DMS Propertindo (KOTA) Mau Akuisisi 2 Perusahaan.  DMS Propertindo (KOTA) Mau Akuisisi 2 Perusahaan &nbsp;&nbsp; investor.id",
   "corroboration": 3,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "254dbae140e9",
+  "title": "Tarif Impor Amerika Bakal Naik, Nasdaq 100 Turun 2%",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWW12TW5UWXhIVXU0VTNKQTByeElIMlgwaXdWQlFBYmtydkJSMS1nQUJUSW0ybjZpSGppZC1UdU13Y3lZel9kTExodWwzMzE3cVpsQTRZVkczcFo0THJrdEhxMDdVcENIMnlzellrRi01OEx0eU9BdFd5VloxNE1fYlpzaGN4dw?oc=5",
+  "media": "Gotrade",
+  "published": "2026-11-25T04:18:00+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-11-30T06:47:04.445742+00:00",
+  "anon": [
+   "sumber yang mengetahui"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Tarif Impor Amerika Bakal Naik, Nasdaq 100 Turun 2%.  Tarif Impor Amerika Bakal Naik, Nasdaq 100 Turun 2% &nbsp;&nbsp; Gotrade",
+  "corroboration": 0,
   "response": null,
   "score": 16,
   "outcome": null,
@@ -6897,10 +7141,36 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.3,
-   "abn5": -0.78,
+   "vol_z": -1.24,
+   "abn5": -0.07,
    "last": "2026-11-30"
   }
+ },
+ {
+  "id": "05d0f3f1cb5e",
+  "title": "Lautan Merah Bursa Asia: IHSG Ikut Melemah, Taiwan Paling Parah",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcTU5RnBOU1VRZ29QQnJpM2x6aGFPWU5hUlh5NlF4VnNmSVY3aENlTGJTT0E3eTNYQnFxb1NTaDlrRmlyUGd4cnpFbVZsTGgwbTFwV3V4U21mV2d2ZnR6ZTBiUWs0c2x3UllQdWpjYlYwR1diWmlxdGJITldaRmVBeVJGTGFCWllid0U0RFVJRFZoOUdQQklFMmJoU1Y5Z3RURkpDWVdvbWp3Z0ZmNVhhNDJtMA?oc=5",
+  "media": "Bloomberg Technoz",
+  "published": "2026-11-25T03:05:02+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-11-30T06:47:04.445742+00:00",
+  "anon": [
+   "sumber yang mengetahui"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Lautan Merah Bursa Asia: IHSG Ikut Melemah, Taiwan Paling Parah.  Lautan Merah Bursa Asia: IHSG Ikut Melemah, Taiwan Paling Parah &nbsp;&nbsp; Bloomberg Technoz",
+  "corroboration": 0,
+  "response": null,
+  "score": 25,
+  "outcome": null,
+  "anomali": null
  },
  {
   "id": "302ad4c73a78",
@@ -6959,8 +7229,8 @@
   "score": 19,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.3,
-   "abn5": -0.78,
+   "vol_z": -1.24,
+   "abn5": -0.07,
    "last": "2026-11-30"
   }
  },
@@ -7323,8 +7593,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.3,
-   "abn5": -0.78,
+   "vol_z": -1.24,
+   "abn5": -0.07,
    "last": "2026-11-30"
   }
  },
@@ -7652,7 +7922,7 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.75,
-   "abn5": -5.98,
+   "abn5": -6.0,
    "last": "2026-11-30"
   }
  },
@@ -8352,7 +8622,7 @@
   ],
   "first_seen": "2026-11-26T19:56:38.742822+00:00",
   "anon": [
-   "sumber yang mengetahui"
+   "menurut sumber"
   ],
   "corp": [],
   "stance": null,
@@ -8527,6 +8797,36 @@
   "corroboration": 0,
   "response": null,
   "score": 12,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "77df95f368a7",
+  "title": "Macquarie akuisisi aset menara Axiata senilai US$1,2 miliar",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRmFfODEtWVEzUHFSM0lNZnZKd1VCX192ZldWdDRkMUg5Ykx0YlJ5cklUbE5RMkpaNk5SRW9yQjhFX3otY19keGl5cnBLMHczeWFSRU1TcHoxUVhocGY0Y2ZOVmJnMGd2dWNPUHJTdlF3MGNySU50ZmlSRGVjeHRIcmxIMEJsR21qTzhLRzVKWU13Yk5fWVFYM3NTWmZURGJHU0YtNA?oc=5",
+  "media": "IDNFinancials",
+  "published": "2026-11-24T05:40:00+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [
+   "M&A"
+  ],
+  "asal": [],
+  "first_seen": "2026-11-30T06:47:04.445742+00:00",
+  "anon": [
+   "sumber yang mengetahui"
+  ],
+  "corp": [
+   "akuisisi"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Macquarie akuisisi aset menara Axiata senilai US$1,2 miliar.  Macquarie akuisisi aset menara Axiata senilai US$1,2 miliar &nbsp;&nbsp; IDNFinancials",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
   "outcome": null,
   "anomali": null
  },
@@ -8889,7 +9189,7 @@
  {
   "id": "84a72b985dec",
   "title": "Kedekatan Ray Dalio dengan Pasar Indonesia - Market",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS0ZDc00tRXdIelZHblo1OVp6LTFOWmZ4T3hRZ3UxVGFta3JqcVd1SWZfbnlvRWhVUkstRndBUVd2cVhWNlAyWkNURzBsM2lDYkNORGNpVXk2ZmlKUzR0VFAycHh3MnBlZ1d1UHVzSFBQbnBoOG9VNF82Q1oya1c3S1NwdmtsOXBrZlBJYmVVQkliUzlIWjRLaWtR?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUFJNYjZ6Zl9lcDdJQkNPVGdhWEg1NUFqQjRPb1VkU3Z3ZmxzTTFyblRYeG1BSHdBUWdoallnUXZHQldxVTFubDBTUFF2aERSdl94RWp5VVM1S0prdWNBMEhGSDRGd3pkcWcybWtvS0ZBVnZiOHFJR1Jkb1cwR2NlQzUyczRtOWpYaVAzWGE5WHlNeF80WjRBVlRkckk?oc=5",
   "media": "Bloomberg Technoz",
   "published": "2026-11-24T03:30:00+00:00",
   "tickers": [],
@@ -9085,8 +9385,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.3,
-   "abn5": -0.78,
+   "vol_z": -1.24,
+   "abn5": -0.07,
    "last": "2026-11-30"
   }
  },
@@ -9305,8 +9605,8 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.3,
-   "abn5": -0.78,
+   "vol_z": -1.24,
+   "abn5": -0.07,
    "last": "2026-11-30"
   }
  },
@@ -9394,8 +9694,8 @@
   "score": 40,
   "outcome": null,
   "anomali": {
-   "vol_z": 5.23,
-   "abn5": 0.75,
+   "vol_z": 5.24,
+   "abn5": 1.78,
    "last": "2026-11-30"
   }
  },
@@ -10407,7 +10707,8 @@
   "first_seen": "2026-11-23T09:51:07.612957+00:00",
   "anon": [],
   "corp": [
-   "go private"
+   "go private",
+   "tender offer"
   ],
   "stance": null,
   "value_bn": 0.0,
@@ -10493,6 +10794,32 @@
   "corroboration": 0,
   "response": null,
   "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "e9f76bc6d85e",
+  "title": "MSCI Buka Peluang Pertahankan Pasar Saham RI Di Emerging Market, IHSG Hijau",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOelFqNW1VVHVkZU5xSm40Sm5abEctbWgxTk9JTTVkZFRPYkdCVnB1WDZTVXROWFVISHlzZ2x1VlBVNDhnV096WmtvZWFmQ3JONktuWXBJaG1VNUFOMjdPelUtcFo3Zzl1S3BQdDcwWXNFcUVaR1RMOHUxa0lhWENnX1FaMVl6ZUY5Mngtc25iRFNuNkxsRDhPUHNzY0I5cDRPeG5qWlRKVGhXYXAyNlc00gGnAUFVX3lxTE9pbW5NQ3FIejFDX3VzM3pQaGlmLWhhRmlBaWhJclhGUXdiX2NHZGZnbzR6Uy1FVURySXVhQWYtaUl1YTdXck9WMzdtQkNyMDVPNTdicXI3ZG5ESG1GWVhKR3NBZWotbnBoVkZYUkJiOWtpQXE0dmdab0tfNGZUYkQ4WWhjd3c3SWdvS1VaRVB4Ml83VXhYajlMTnZWcy1zZC1IaGV6anJN?oc=5",
+  "media": "kontan.co.id",
+  "published": "2026-11-23T08:09:32+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-11-30T06:47:04.445742+00:00",
+  "anon": [
+   "sumber yang mengetahui"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "MSCI Buka Peluang Pertahankan Pasar Saham RI Di Emerging Market, IHSG Hijau.  MSCI Buka Peluang Pertahankan Pasar Saham RI Di Emerging Market, IHSG Hijau &nbsp;&nbsp; kontan.co.id",
+  "corroboration": 0,
+  "response": null,
+  "score": 25,
   "outcome": null,
   "anomali": null
  },
@@ -10657,8 +10984,8 @@
   "score": 31,
   "outcome": null,
   "anomali": {
-   "vol_z": 5.23,
-   "abn5": 0.75,
+   "vol_z": 5.24,
+   "abn5": 1.78,
    "last": "2026-11-30"
   }
  },
@@ -10767,8 +11094,8 @@
   "score": 56,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.76,
-   "abn5": 5.35,
+   "vol_z": -0.75,
+   "abn5": 5.34,
    "last": "2026-11-30"
   }
  },
@@ -11218,7 +11545,7 @@
   "schedule": false,
   "party": false,
   "snippet": "Petrosea (PTRO) Gelar RUPSLB Hari Ini (23/11), Bahas Rights Issue 170 Juta Saham - Bisnis.com.  Petrosea (PTRO) Gelar RUPSLB Hari Ini (23/11), Bahas Rights Issue 170 Juta Saham &nbsp;&nbsp; Bisnis.com - Market",
-  "corroboration": 4,
+  "corroboration": 5,
   "response": null,
   "score": 25,
   "outcome": null,
@@ -11636,8 +11963,8 @@
   "score": 50,
   "outcome": null,
   "anomali": {
-   "vol_z": 5.23,
-   "abn5": 0.75,
+   "vol_z": 5.24,
+   "abn5": 1.78,
    "last": "2026-11-30"
   }
  },
@@ -11928,8 +12255,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.19,
-   "abn5": 3.39,
+   "vol_z": -0.18,
+   "abn5": 2.5,
    "last": "2026-11-30"
   }
  },
@@ -12045,8 +12372,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.3,
-   "abn5": -0.78,
+   "vol_z": -1.24,
+   "abn5": -0.07,
    "last": "2026-11-30"
   }
  },
@@ -12239,7 +12566,7 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.87,
+   "vol_z": -0.86,
    "abn5": 2.62,
    "last": "2026-11-30"
   }
@@ -13107,8 +13434,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.3,
-   "abn5": -0.78,
+   "vol_z": -1.24,
+   "abn5": -0.07,
    "last": "2026-11-30"
   }
  },
@@ -13165,8 +13492,8 @@
   "score": 36,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.19,
-   "abn5": 3.39,
+   "vol_z": -0.18,
+   "abn5": 2.5,
    "last": "2026-11-30"
   }
  },
@@ -13713,8 +14040,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.19,
-   "abn5": 3.39,
+   "vol_z": -0.18,
+   "abn5": 2.5,
    "last": "2026-11-30"
   }
  },
@@ -13828,7 +14155,7 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.42,
-   "abn5": -2.74,
+   "abn5": -3.08,
    "last": "2026-11-30"
   }
  },
@@ -15274,7 +15601,7 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.45,
-   "abn5": -3.4,
+   "abn5": -3.46,
    "last": "2026-11-30"
   }
  },
@@ -15649,8 +15976,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.3,
-   "abn5": -0.78,
+   "vol_z": -1.24,
+   "abn5": -0.07,
    "last": "2026-11-30"
   }
  },
@@ -15765,8 +16092,8 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.3,
-   "abn5": -0.78,
+   "vol_z": -1.24,
+   "abn5": -0.07,
    "last": "2026-11-30"
   }
  },
@@ -15857,8 +16184,8 @@
   "score": 19,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.3,
-   "abn5": -0.78,
+   "vol_z": -1.24,
+   "abn5": -0.07,
    "last": "2026-11-30"
   }
  },
@@ -16349,8 +16676,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.3,
-   "abn5": -0.78,
+   "vol_z": -1.24,
+   "abn5": -0.07,
    "last": "2026-11-30"
   }
  },
@@ -16462,7 +16789,7 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.61,
-   "abn5": 9.95,
+   "abn5": 9.54,
    "last": "2026-11-30"
   }
  },
@@ -16525,8 +16852,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.23,
-   "abn5": 0.14,
+   "vol_z": -0.22,
+   "abn5": -1.05,
    "last": "2026-11-30"
   }
  },
@@ -17369,7 +17696,7 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.25,
-   "abn5": -7.46,
+   "abn5": -7.53,
    "last": "2026-11-30"
   }
  },
@@ -17449,7 +17776,7 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.25,
-   "abn5": -7.46,
+   "abn5": -7.53,
    "last": "2026-11-30"
   }
  },
@@ -18201,7 +18528,7 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.42,
-   "abn5": -2.74,
+   "abn5": -3.08,
    "last": "2026-11-30"
   }
  },
@@ -18482,8 +18809,8 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.3,
-   "abn5": -0.78,
+   "vol_z": -1.24,
+   "abn5": -0.07,
    "last": "2026-11-30"
   }
  },
@@ -19369,7 +19696,7 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.42,
-   "abn5": -2.74,
+   "abn5": -3.08,
    "last": "2026-11-30"
   }
  },
@@ -19401,7 +19728,7 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.42,
-   "abn5": -2.74,
+   "abn5": -3.08,
    "last": "2026-11-30"
   }
  },
@@ -19489,7 +19816,7 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.42,
-   "abn5": -2.74,
+   "abn5": -3.08,
    "last": "2026-11-30"
   }
  },
@@ -19695,7 +20022,7 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.42,
-   "abn5": -2.74,
+   "abn5": -3.08,
    "last": "2026-11-30"
   }
  },
@@ -20114,7 +20441,7 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.87,
+   "vol_z": -0.86,
    "abn5": 2.62,
    "last": "2026-11-30"
   }
@@ -20559,8 +20886,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.3,
-   "abn5": -0.78,
+   "vol_z": -1.24,
+   "abn5": -0.07,
    "last": "2026-11-30"
   }
  },
@@ -20813,8 +21140,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.3,
-   "abn5": -0.78,
+   "vol_z": -1.24,
+   "abn5": -0.07,
    "last": "2026-11-30"
   }
  },
@@ -21635,8 +21962,8 @@
   "score": 41,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.27,
-   "abn5": -2.28,
+   "vol_z": -0.25,
+   "abn5": -1.78,
    "last": "2026-11-30"
   }
  },
@@ -23234,7 +23561,7 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.87,
+   "vol_z": -0.86,
    "abn5": 2.62,
    "last": "2026-11-30"
   }
@@ -23266,7 +23593,7 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.87,
+   "vol_z": -0.86,
    "abn5": 2.62,
    "last": "2026-11-30"
   }
@@ -23516,7 +23843,7 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.87,
+   "vol_z": -0.86,
    "abn5": 2.62,
    "last": "2026-11-30"
   }
@@ -23548,7 +23875,7 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.87,
+   "vol_z": -0.86,
    "abn5": 2.62,
    "last": "2026-11-30"
   }
@@ -23580,7 +23907,7 @@
   "score": 30,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.87,
+   "vol_z": -0.86,
    "abn5": 2.62,
    "last": "2026-11-30"
   }
@@ -23612,7 +23939,7 @@
   "score": 30,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.87,
+   "vol_z": -0.86,
    "abn5": 2.62,
    "last": "2026-11-30"
   }
@@ -23644,7 +23971,7 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.87,
+   "vol_z": -0.86,
    "abn5": 2.62,
    "last": "2026-11-30"
   }
@@ -23676,7 +24003,7 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.87,
+   "vol_z": -0.86,
    "abn5": 2.62,
    "last": "2026-11-30"
   }
@@ -23873,7 +24200,7 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.87,
+   "vol_z": -0.86,
    "abn5": 2.62,
    "last": "2026-11-30"
   }
@@ -23905,7 +24232,7 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.87,
+   "vol_z": -0.86,
    "abn5": 2.62,
    "last": "2026-11-30"
   }
@@ -23939,7 +24266,7 @@
   "score": 35,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.87,
+   "vol_z": -0.86,
    "abn5": 2.62,
    "last": "2026-11-30"
   }
@@ -24001,8 +24328,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.3,
-   "abn5": -0.78,
+   "vol_z": -1.24,
+   "abn5": -0.07,
    "last": "2026-11-30"
   }
  },
@@ -24033,8 +24360,8 @@
   "score": 21,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.3,
-   "abn5": -0.78,
+   "vol_z": -1.24,
+   "abn5": -0.07,
    "last": "2026-11-30"
   }
  },
@@ -24067,8 +24394,8 @@
   "score": 11,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.3,
-   "abn5": -0.78,
+   "vol_z": -1.24,
+   "abn5": -0.07,
    "last": "2026-11-30"
   }
  },
@@ -24099,7 +24426,7 @@
   "score": 29,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.87,
+   "vol_z": -0.86,
    "abn5": 2.62,
    "last": "2026-11-30"
   }
@@ -24290,7 +24617,7 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.42,
-   "abn5": -2.74,
+   "abn5": -3.08,
    "last": "2026-11-30"
   }
  },
@@ -24697,7 +25024,7 @@
   "score": 6,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.87,
+   "vol_z": -0.86,
    "abn5": 2.62,
    "last": "2026-11-30"
   }
@@ -24809,8 +25136,8 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.3,
-   "abn5": -0.78,
+   "vol_z": -1.24,
+   "abn5": -0.07,
    "last": "2026-11-30"
   }
  },
@@ -25011,8 +25338,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.3,
-   "abn5": -0.78,
+   "vol_z": -1.24,
+   "abn5": -0.07,
    "last": "2026-11-30"
   }
  },
@@ -25301,8 +25628,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.3,
-   "abn5": -0.78,
+   "vol_z": -1.24,
+   "abn5": -0.07,
    "last": "2026-11-30"
   }
  },
@@ -25333,8 +25660,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.3,
-   "abn5": -0.78,
+   "vol_z": -1.24,
+   "abn5": -0.07,
    "last": "2026-11-30"
   }
  },
@@ -26561,8 +26888,8 @@
   "score": 22,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.3,
-   "abn5": -0.78,
+   "vol_z": -1.24,
+   "abn5": -0.07,
    "last": "2026-11-30"
   }
  },
@@ -26648,7 +26975,7 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.25,
-   "abn5": -7.46,
+   "abn5": -7.53,
    "last": "2026-11-30"
   }
  },
@@ -26709,8 +27036,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.3,
-   "abn5": -0.78,
+   "vol_z": -1.24,
+   "abn5": -0.07,
    "last": "2026-11-30"
   }
  },
@@ -26905,8 +27232,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.3,
-   "abn5": -0.78,
+   "vol_z": -1.24,
+   "abn5": -0.07,
    "last": "2026-11-30"
   }
  },
@@ -27323,8 +27650,8 @@
   "score": 21,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.19,
-   "abn5": 3.39,
+   "vol_z": -0.18,
+   "abn5": 2.5,
    "last": "2026-11-30"
   }
  },
@@ -28014,8 +28341,8 @@
   "score": 19,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.3,
-   "abn5": -0.78,
+   "vol_z": -1.24,
+   "abn5": -0.07,
    "last": "2026-11-30"
   }
  },
@@ -28286,8 +28613,8 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.3,
-   "abn5": -0.78,
+   "vol_z": -1.24,
+   "abn5": -0.07,
    "last": "2026-11-30"
   }
  },
@@ -28320,8 +28647,8 @@
   "score": 11,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.19,
-   "abn5": 3.39,
+   "vol_z": -0.18,
+   "abn5": 2.5,
    "last": "2026-11-30"
   }
  },
@@ -30847,8 +31174,8 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.3,
-   "abn5": -0.78,
+   "vol_z": -1.24,
+   "abn5": -0.07,
    "last": "2026-11-30"
   }
  },
@@ -34340,7 +34667,7 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.42,
-   "abn5": -2.74,
+   "abn5": -3.08,
    "last": "2026-11-30"
   }
  },
@@ -35060,7 +35387,7 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.42,
-   "abn5": -2.74,
+   "abn5": -3.08,
    "last": "2026-11-30"
   }
  },
@@ -35095,7 +35422,7 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.42,
-   "abn5": -2.74,
+   "abn5": -3.08,
    "last": "2026-11-30"
   }
  },
@@ -35324,7 +35651,7 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.42,
-   "abn5": -2.74,
+   "abn5": -3.08,
    "last": "2026-11-30"
   }
  },
@@ -35414,7 +35741,7 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.42,
-   "abn5": -2.74,
+   "abn5": -3.08,
    "last": "2026-11-30"
   }
  },
@@ -35566,7 +35893,7 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.42,
-   "abn5": -2.74,
+   "abn5": -3.08,
    "last": "2026-11-30"
   }
  },
@@ -35875,8 +36202,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.3,
-   "abn5": -0.78,
+   "vol_z": -1.24,
+   "abn5": -0.07,
    "last": "2026-11-30"
   }
  },
@@ -37073,8 +37400,8 @@
   "score": 21,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.19,
-   "abn5": 3.39,
+   "vol_z": -0.18,
+   "abn5": 2.5,
    "last": "2026-11-30"
   }
  },
@@ -40171,8 +40498,8 @@
   "score": 14,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.19,
-   "abn5": 3.39,
+   "vol_z": -0.18,
+   "abn5": 2.5,
    "last": "2026-11-30"
   }
  },
@@ -40287,8 +40614,8 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.3,
-   "abn5": -0.78,
+   "vol_z": -1.24,
+   "abn5": -0.07,
    "last": "2026-11-30"
   }
  },
@@ -44220,8 +44547,8 @@
   "score": 19,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.27,
-   "abn5": -2.28,
+   "vol_z": -0.25,
+   "abn5": -1.78,
    "last": "2026-11-30"
   }
  },
@@ -47003,8 +47330,8 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.27,
-   "abn5": -2.28,
+   "vol_z": -0.25,
+   "abn5": -1.78,
    "last": "2026-11-30"
   }
  },
@@ -48154,8 +48481,8 @@
   "score": 14,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.3,
-   "abn5": -0.78,
+   "vol_z": -1.24,
+   "abn5": -0.07,
    "last": "2026-11-30"
   }
  },
@@ -48436,8 +48763,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.27,
-   "abn5": -2.28,
+   "vol_z": -0.25,
+   "abn5": -1.78,
    "last": "2026-11-30"
   }
  },
@@ -48498,8 +48825,8 @@
   "score": 19,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.27,
-   "abn5": -2.28,
+   "vol_z": -0.25,
+   "abn5": -1.78,
    "last": "2026-11-30"
   }
  },
@@ -48754,8 +49081,8 @@
   "score": 14,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.19,
-   "abn5": 3.39,
+   "vol_z": -0.18,
+   "abn5": 2.5,
    "last": "2026-11-30"
   }
  },
@@ -48788,8 +49115,8 @@
   "score": 4,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.19,
-   "abn5": 3.39,
+   "vol_z": -0.18,
+   "abn5": 2.5,
    "last": "2026-11-30"
   }
  },
@@ -49215,32 +49542,6 @@
   "anomali": null
  },
  {
-  "id": "4fe51f65a752",
-  "title": "Pandu Sjahrir Miliki 27,5 Persen Saham Supra Sekuritas",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZHY2YkNQTWpRbzQtZGhXSDB0NkpjU1VhWDZMNjQ4elF4Vmo0dTdJZzAtbmljUGNEZUF6VzlQMm5aN0pLak0tdkphVmxYMUR3ZEFJR21zSnZSSXltSUF5U3dCQTRJRktjMDdiUXZsSUdueVJjaWk0VklheEozX21IbGZlWFU?oc=5",
-  "media": "Lensa Hukum",
-  "published": "2026-10-30T05:15:23+00:00",
-  "tickers": [],
-  "uma": false,
-  "jenis": [],
-  "asal": [],
-  "first_seen": "2026-11-04T11:52:57.956619+00:00",
-  "anon": [
-   "menurut sumber"
-  ],
-  "corp": [],
-  "stance": null,
-  "value_bn": 0.0,
-  "schedule": false,
-  "party": false,
-  "snippet": "Pandu Sjahrir Miliki 27,5 Persen Saham Supra Sekuritas.  Pandu Sjahrir Miliki 27,5 Persen Saham Supra Sekuritas &nbsp;&nbsp; Lensa Hukum",
-  "corroboration": 0,
-  "response": null,
-  "score": 16,
-  "outcome": null,
-  "anomali": null
- },
- {
   "id": "33706e55e55b",
   "title": "Saham Koka Indonesia (KOKA) Masuk Radar UMA di BEI",
   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iek1zRkROUDhjZHJ2Zldvd2xtcU5YSUMzb3BUb2xvb0J4Y2ZGenVDa1JfRC12bUhXaEN2N3dOODlTODZuMWdVdFdUcXZRcF9fSV9oVDFmVzhYbm0wY1liQ3RWSzZUdw?oc=5",
@@ -49375,8 +49676,8 @@
   "score": 4,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.19,
-   "abn5": 3.39,
+   "vol_z": -0.18,
+   "abn5": 2.5,
    "last": "2026-11-30"
   }
  },
@@ -49487,8 +49788,8 @@
   "score": 0,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.19,
-   "abn5": 3.39,
+   "vol_z": -0.18,
+   "abn5": 2.5,
    "last": "2026-11-30"
   }
  },
@@ -49976,7 +50277,7 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.6,
-   "abn5": -0.86,
+   "abn5": -0.3,
    "last": "2026-11-30"
   }
  },
@@ -50117,8 +50418,8 @@
   "score": 4,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.19,
-   "abn5": 3.39,
+   "vol_z": -0.18,
+   "abn5": 2.5,
    "last": "2026-11-30"
   }
  },
@@ -50498,8 +50799,8 @@
   "score": 4,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.19,
-   "abn5": 3.39,
+   "vol_z": -0.18,
+   "abn5": 2.5,
    "last": "2026-11-30"
   }
  },
@@ -50611,7 +50912,7 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.6,
-   "abn5": -0.86,
+   "abn5": -0.3,
    "last": "2026-11-30"
   }
  },
@@ -50923,7 +51224,7 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.6,
-   "abn5": -0.86,
+   "abn5": -0.3,
    "last": "2026-11-30"
   }
  },
@@ -50957,7 +51258,7 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.6,
-   "abn5": -0.86,
+   "abn5": -0.3,
    "last": "2026-11-30"
   }
  },
@@ -50991,7 +51292,7 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.61,
-   "abn5": 9.95,
+   "abn5": 9.54,
    "last": "2026-11-30"
   }
  },
