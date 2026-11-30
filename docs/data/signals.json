@@ -1,5 +1,33 @@
 [
  {
+  "id": "d315ee360d40",
+  "title": "Perusahaan Jepang Tokyu Construction Resmi Kuasai 25% Saham DGIK, Akuisisi 1,38 Miliar Saham",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPazdWanFkMnFfWE1uREZEN2hpSFpka1NjVFZRU2tkZWhOX3lZaEVXS1dvZXJpby1FamxsbHR5cTZiZEY4TFJqNEhfUEhPWE9VcGc1dXQ5MjA3UzdyaEJSRXh3UVYyTjhYellrVTNRT2J3UzMwXzdwdk9Ta0RBUnM5UWx4TkxFbnQtZ1VmRVppV1lURFZGMzFPLVdGOFRfVDctWTZtUWhQQlJ6Z20yR29rNkx0WUpqaHBudmc?oc=5",
+  "media": "Konstruksi Media",
+  "published": "2026-11-30T17:26:11+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [
+   "M&A"
+  ],
+  "asal": [],
+  "first_seen": "2026-11-30T17:58:24.474577+00:00",
+  "anon": [],
+  "corp": [
+   "akuisisi"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Perusahaan Jepang Tokyu Construction Resmi Kuasai 25% Saham DGIK, Akuisisi 1,38 Miliar Saham.  Perusahaan Jepang Tokyu Construction Resmi Kuasai 25% Saham DGIK, Akuisisi 1,38 Miliar Saham &nbsp;&nbsp; Konstruksi Media",
+  "corroboration": 0,
+  "response": null,
+  "score": 6,
+  "outcome": null,
+  "anomali": null
+ },
+ {
   "id": "3a847b26c528",
   "title": "Proyeksi UNVR Usai Divestasi Rp20,5 T, Peluang Dividen Rp421 per Saham",
   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQamlwOTlmY0NjYlJVemJINnZYb01DRGN5ZnJYb1RvaDFhQlE3U2Z2bXdqWHdrMHo1Rk42SW1jeHNSblBJNEs2NEFaUHZjVFJaT3hQaER5eks1MXBXaWwxaE5NU0lwa2FseEk3endWX1VHX0RidjNzZDVUbkZmVUgtbEVBT29qOTVPWkNLZTVIdUxvMlN0c19JUEIxZTc?oc=5",
@@ -29,8 +57,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.84,
-   "abn5": 8.87,
-   "last": "2026-11-30"
+   "abn5": 5.81,
+   "last": "2026-11-27"
   }
  },
  {
@@ -452,8 +480,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 5.74,
-   "abn5": 0.21,
-   "last": "2026-11-30"
+   "abn5": 26.59,
+   "last": "2026-11-27"
   }
  },
  {
@@ -620,8 +648,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.84,
-   "abn5": 8.87,
-   "last": "2026-11-30"
+   "abn5": 5.81,
+   "last": "2026-11-27"
   }
  },
  {
@@ -682,8 +710,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.84,
-   "abn5": 8.87,
-   "last": "2026-11-30"
+   "abn5": 5.81,
+   "last": "2026-11-27"
   }
  },
  {
@@ -936,8 +964,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.84,
-   "abn5": 8.87,
-   "last": "2026-11-30"
+   "abn5": 5.81,
+   "last": "2026-11-27"
   }
  },
  {
@@ -1786,6 +1814,34 @@
   "anomali": null
  },
  {
+  "id": "548a031d1cbe",
+  "title": "RUPS EMAS Setujui Private Placement Hingga 1,47 Miliar Saham",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLTd3aFZOX2pvekhyY3FmTzhUQWpvOVpOVUVrRHpoZ3lYem9PVmlXaGZiOU5yd2hYTTBJRjRxWXpDRVFsS1ktdEhBLXQ1Uno2Z3Z0ZGhSVTJrYlUybzA3OEVVWVpzdkwwcjZlSlN2TGtuZFI0eEpOaGU4Y1ZDM3phNFJwVDBjQ01KZlRrUUVXYU5kcVdSZnc?oc=5",
+  "media": "Emitennews.com",
+  "published": "2026-11-28T11:22:00+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [
+   "Penerbitan saham"
+  ],
+  "asal": [],
+  "first_seen": "2026-11-30T05:08:14.196317+00:00",
+  "anon": [],
+  "corp": [
+   "private placement"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "RUPS EMAS Setujui Private Placement Hingga 1,47 Miliar Saham.  RUPS EMAS Setujui Private Placement Hingga 1,47 Miliar Saham &nbsp;&nbsp; Emitennews.com",
+  "corroboration": 0,
+  "response": null,
+  "score": 9,
+  "outcome": null,
+  "anomali": null
+ },
+ {
   "id": "145bc9afc0d2",
   "title": "ANDA Bidik Lima Besar Kontraktor Tambang, Ekspansi ke Nikel hingga Emas",
   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRkRrMmhzbl9ic0lkZndmU0hTNXlfdUhjbF9Dc2MxdVVHSEFHQVJ0MWRDNVJUM3A4TXdONmxoY255LVVfNTJjLURCMloyY096YkRMZG5zREtDV3FWSGRrekNQSzZYYnQtVUNRNHllQkwxYnZ0MWNmMmxWVFBUbTU2c0dQVXNqdy1TOTN6RjI0bUI0c0xlbHJLLWcyZERpUjVmaDk5VFJpcF9YallibVZwT0tn0gGyAUFVX3lxTFBGRGsyaHNuX2JzSWRmd2ZTSFM1eV91SGNsX0NzYzF1VUdIQUdBUnQxZEM1UlQzcDhNd042bGhjbnktVV81MmMtREIyWjJjT3piRExkbnNES0NXcVZIZGt6Q1BLNlhidC1VQ1E0eWVCTDFidnQxY2YybFZUUFRtNTZzR1BVc2p3LVM5M3pGMjRtQjRzTGVsckstZzJkRGlSNWZoOTlUUmlwX1hqWWJtVnBPS2c?oc=5",
@@ -1894,37 +1950,9 @@
   "outcome": null,
   "anomali": {
    "vol_z": 5.74,
-   "abn5": 0.21,
-   "last": "2026-11-30"
+   "abn5": 26.59,
+   "last": "2026-11-27"
   }
- },
- {
-  "id": "548a031d1cbe",
-  "title": "RUPS EMAS Setujui Private Placement Hingga 1,47 Miliar Saham",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLTd3aFZOX2pvekhyY3FmTzhUQWpvOVpOVUVrRHpoZ3lYem9PVmlXaGZiOU5yd2hYTTBJRjRxWXpDRVFsS1ktdEhBLXQ1Uno2Z3Z0ZGhSVTJrYlUybzA3OEVVWVpzdkwwcjZlSlN2TGtuZFI0eEpOaGU4Y1ZDM3phNFJwVDBjQ01KZlRrUUVXYU5kcVdSZnc?oc=5",
-  "media": "Emitennews.com",
-  "published": "2026-11-28T07:01:00+00:00",
-  "tickers": [],
-  "uma": false,
-  "jenis": [
-   "Penerbitan saham"
-  ],
-  "asal": [],
-  "first_seen": "2026-11-30T05:08:14.196317+00:00",
-  "anon": [],
-  "corp": [
-   "private placement"
-  ],
-  "stance": null,
-  "value_bn": 0.0,
-  "schedule": false,
-  "party": false,
-  "snippet": "RUPS EMAS Setujui Private Placement Hingga 1,47 Miliar Saham.  RUPS EMAS Setujui Private Placement Hingga 1,47 Miliar Saham &nbsp;&nbsp; Emitennews.com",
-  "corroboration": 0,
-  "response": null,
-  "score": 9,
-  "outcome": null,
-  "anomali": null
  },
  {
   "id": "e918e46d4edc",
@@ -2148,8 +2176,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -1.16,
-   "abn5": -1.17,
-   "last": "2026-11-30"
+   "abn5": 0.48,
+   "last": "2026-11-27"
   }
  },
  {
@@ -2206,8 +2234,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.71,
-   "abn5": -8.28,
-   "last": "2026-11-30"
+   "abn5": -10.26,
+   "last": "2026-11-27"
   }
  },
  {
@@ -2316,8 +2344,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.05,
-   "abn5": 2.04,
-   "last": "2026-11-30"
+   "abn5": 4.37,
+   "last": "2026-11-27"
   }
  },
  {
@@ -2856,8 +2884,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.84,
-   "abn5": 8.87,
-   "last": "2026-11-30"
+   "abn5": 5.81,
+   "last": "2026-11-27"
   }
  },
  {
@@ -3184,8 +3212,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.41,
-   "abn5": 4.45,
-   "last": "2026-11-30"
+   "abn5": 3.96,
+   "last": "2026-11-27"
   }
  },
  {
@@ -3608,12 +3636,12 @@
   "snippet": "OJK Minta Klarifikasi, Emiten Haji ISAM (PACK) Tunda RUPSLB Bahas 2 Hal Ini.  OJK Minta Klarifikasi, Emiten Haji ISAM (PACK) Tunda RUPSLB Bahas 2 Hal Ini &nbsp;&nbsp; Warta Ekonomi",
   "corroboration": 1,
   "response": null,
-  "score": 21,
+  "score": 6,
   "outcome": null,
   "anomali": {
    "vol_z": -0.19,
-   "abn5": -8.13,
-   "last": "2026-11-30"
+   "abn5": 2.04,
+   "last": "2026-11-27"
   }
  },
  {
@@ -3774,8 +3802,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.74,
-   "abn5": -13.95,
-   "last": "2026-11-30"
+   "abn5": -15.45,
+   "last": "2026-11-27"
   }
  },
  {
@@ -4181,8 +4209,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -1.16,
-   "abn5": -1.17,
-   "last": "2026-11-30"
+   "abn5": 0.48,
+   "last": "2026-11-27"
   }
  },
  {
@@ -4213,8 +4241,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.09,
-   "abn5": 0.25,
-   "last": "2026-11-30"
+   "abn5": -2.33,
+   "last": "2026-11-27"
   }
  },
  {
@@ -4403,8 +4431,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.41,
-   "abn5": 4.45,
-   "last": "2026-11-30"
+   "abn5": 3.96,
+   "last": "2026-11-27"
   }
  },
  {
@@ -5917,8 +5945,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.05,
-   "abn5": 2.04,
-   "last": "2026-11-30"
+   "abn5": 4.37,
+   "last": "2026-11-27"
   }
  },
  {
@@ -6167,8 +6195,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -1.16,
-   "abn5": -1.17,
-   "last": "2026-11-30"
+   "abn5": 0.48,
+   "last": "2026-11-27"
   }
  },
  {
@@ -6309,8 +6337,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -1.16,
-   "abn5": -1.17,
-   "last": "2026-11-30"
+   "abn5": 0.48,
+   "last": "2026-11-27"
   }
  },
  {
@@ -7301,8 +7329,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.05,
-   "abn5": 2.04,
-   "last": "2026-11-30"
+   "abn5": 4.37,
+   "last": "2026-11-27"
   }
  },
  {
@@ -7921,8 +7949,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -1.16,
-   "abn5": -1.17,
-   "last": "2026-11-30"
+   "abn5": 0.48,
+   "last": "2026-11-27"
   }
  },
  {
@@ -8009,8 +8037,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -1.16,
-   "abn5": -1.17,
-   "last": "2026-11-30"
+   "abn5": 0.48,
+   "last": "2026-11-27"
   }
  },
  {
@@ -8373,8 +8401,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -1.16,
-   "abn5": -1.17,
-   "last": "2026-11-30"
+   "abn5": 0.48,
+   "last": "2026-11-27"
   }
  },
  {
@@ -8701,8 +8729,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.75,
-   "abn5": -6.01,
-   "last": "2026-11-30"
+   "abn5": -5.47,
+   "last": "2026-11-27"
   }
  },
  {
@@ -9026,7 +9054,7 @@
  {
   "id": "f73cb324375c",
   "title": "BSI Siapkan Rights Issue Demi Penuhi Struktur Kepemilikan Saham Sesuai Standar Global",
-  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNX25GcF8tYVRCQ3J4X0FnRWFybmtXUkFaWDdLV1hWbXJUTkFwUTMwTm9pQmpvUDlXeDZLaHBta1cya2VqbDR6WElaNTJKWVlwSy04QXNFVjY4S3FJbEhuRTZGekE2bDlPSzVsTjFDSDZmWTVNSDhTRUhMQS1FQ3VEUXA2Vmx2NkxzQUpxdVhUNmx2VVhpT25OajE4ZVhJVC1XSU04eWlOczkxOXdxM2s3OFduckxYOFFqclY4ctIBwgFBVV95cUxNdFNobnQyWVZWUWh6dkdFYTY5dElTNE9IcW90eHJiNTctOW9XY2FXMzh6eGhWajAtYWgwTExsanYyNVlYSmZ0ZEtobk9kVUpUMjlIZE1FbnRjbWJkeUlYQlhwVF9aTFVWSmRQUlhINjR3d0FWd2k0UXVOamR2bnhfbklfMUV1akJsVUo2QWNsc2dtdjVVRVVMVUxxZ3F3aF9ycFBIblpjSWdobjJVQXNqOE53ZGJoUV82bTZaQnEwYkNyUQ?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcTVtVnZLVzFJSm93eVNZOGVkbm1LY3NJRjNELTVmZjJzWVgwR3RMUi1YSmFueGk4Z3M4SEFFclE0QzlMemowWDhfOHktNnQyVHNzbm5sRUZGZnZKdnFQODRpM0doQW5DbnJyUzh2czBTSldwVHBWSVhMTHdFT0g5MHBrb09ZbTViMmlKSnVhT19RcGpPMlJtMllTZF9VcW5DZ01feFg1Y3otd2xGbzJwbEpWMlh4RHhCOENIT3BsMNIBwgFBVV95cUxNdFNobnQyWVZWUWh6dkdFYTY5dElTNE9IcW90eHJiNTctOW9XY2FXMzh6eGhWajAtYWgwTExsanYyNVlYSmZ0ZEtobk9kVUpUMjlIZE1FbnRjbWJkeUlYQlhwVF9aTFVWSmRQUlhINjR3d0FWd2k0UXVOamR2bnhfbklfMUV1akJsVUo2QWNsc2dtdjVVRVVMVUxxZ3F3aF9ycFBIblpjSWdobjJVQXNqOE53ZGJoUV82bTZaQnEwYkNyUQ?oc=5",
   "media": "IDX Channel",
   "published": "2026-11-24T13:15:00+00:00",
   "tickers": [],
@@ -9457,7 +9485,7 @@
   ],
   "first_seen": "2026-11-27T05:59:07.357238+00:00",
   "anon": [
-   "sumber yang mengetahui"
+   "menurut sumber"
   ],
   "corp": [],
   "stance": null,
@@ -10193,8 +10221,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -1.16,
-   "abn5": -1.17,
-   "last": "2026-11-30"
+   "abn5": 0.48,
+   "last": "2026-11-27"
   }
  },
  {
@@ -10439,8 +10467,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -1.16,
-   "abn5": -1.17,
-   "last": "2026-11-30"
+   "abn5": 0.48,
+   "last": "2026-11-27"
   }
  },
  {
@@ -10557,8 +10585,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 5.74,
-   "abn5": 0.21,
-   "last": "2026-11-30"
+   "abn5": 26.59,
+   "last": "2026-11-27"
   }
  },
  {
@@ -11902,8 +11930,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 5.74,
-   "abn5": 0.21,
-   "last": "2026-11-30"
+   "abn5": 26.59,
+   "last": "2026-11-27"
   }
  },
  {
@@ -12012,8 +12040,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.41,
-   "abn5": 4.45,
-   "last": "2026-11-30"
+   "abn5": 3.96,
+   "last": "2026-11-27"
   }
  },
  {
@@ -12881,8 +12909,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 5.74,
-   "abn5": 0.21,
-   "last": "2026-11-30"
+   "abn5": 26.59,
+   "last": "2026-11-27"
   }
  },
  {
@@ -13173,8 +13201,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.05,
-   "abn5": 2.04,
-   "last": "2026-11-30"
+   "abn5": 4.37,
+   "last": "2026-11-27"
   }
  },
  {
@@ -13290,8 +13318,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -1.16,
-   "abn5": -1.17,
-   "last": "2026-11-30"
+   "abn5": 0.48,
+   "last": "2026-11-27"
   }
  },
  {
@@ -13484,8 +13512,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.36,
-   "abn5": 3.06,
-   "last": "2026-11-30"
+   "abn5": 4.76,
+   "last": "2026-11-27"
   }
  },
  {
@@ -14352,8 +14380,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -1.16,
-   "abn5": -1.17,
-   "last": "2026-11-30"
+   "abn5": 0.48,
+   "last": "2026-11-27"
   }
  },
  {
@@ -14410,8 +14438,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.05,
-   "abn5": 2.04,
-   "last": "2026-11-30"
+   "abn5": 4.37,
+   "last": "2026-11-27"
   }
  },
  {
@@ -14958,8 +14986,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.05,
-   "abn5": 2.04,
-   "last": "2026-11-30"
+   "abn5": 4.37,
+   "last": "2026-11-27"
   }
  },
  {
@@ -15072,8 +15100,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.24,
-   "abn5": -3.42,
-   "last": "2026-11-30"
+   "abn5": -3.08,
+   "last": "2026-11-27"
   }
  },
  {
@@ -16518,8 +16546,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.36,
-   "abn5": -0.13,
-   "last": "2026-11-30"
+   "abn5": 1.9,
+   "last": "2026-11-27"
   }
  },
  {
@@ -16894,8 +16922,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -1.16,
-   "abn5": -1.17,
-   "last": "2026-11-30"
+   "abn5": 0.48,
+   "last": "2026-11-27"
   }
  },
  {
@@ -17010,8 +17038,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -1.16,
-   "abn5": -1.17,
-   "last": "2026-11-30"
+   "abn5": 0.48,
+   "last": "2026-11-27"
   }
  },
  {
@@ -17102,8 +17130,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -1.16,
-   "abn5": -1.17,
-   "last": "2026-11-30"
+   "abn5": 0.48,
+   "last": "2026-11-27"
   }
  },
  {
@@ -17594,8 +17622,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -1.16,
-   "abn5": -1.17,
-   "last": "2026-11-30"
+   "abn5": 0.48,
+   "last": "2026-11-27"
   }
  },
  {
@@ -17706,8 +17734,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.84,
-   "abn5": 8.87,
-   "last": "2026-11-30"
+   "abn5": 5.81,
+   "last": "2026-11-27"
   }
  },
  {
@@ -17770,8 +17798,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.06,
-   "abn5": -2.24,
-   "last": "2026-11-30"
+   "abn5": 2.6,
+   "last": "2026-11-27"
   }
  },
  {
@@ -18609,12 +18637,12 @@
   "snippet": "Emiten Nikel Isam (PACK) Bantah Bidik Saham Eramet di Weda Bay Nickel.  Emiten Nikel Isam (PACK) Bantah Bidik Saham Eramet di Weda Bay Nickel &nbsp;&nbsp; Emitennews.com",
   "corroboration": 0,
   "response": null,
-  "score": 59,
+  "score": 44,
   "outcome": null,
   "anomali": {
    "vol_z": -0.19,
-   "abn5": -8.13,
-   "last": "2026-11-30"
+   "abn5": 2.04,
+   "last": "2026-11-27"
   }
  },
  {
@@ -18689,12 +18717,12 @@
   "snippet": "Emiten Nikel Isam (PACK) Bantah Bidik Saham Eramet di Weda Bay Nickel.  Emiten Nikel Isam (PACK) Bantah Bidik Saham Eramet di Weda Bay Nickel &nbsp;&nbsp; Lotus Andalan Sekuritas",
   "corroboration": 0,
   "response": null,
-  "score": 56,
+  "score": 41,
   "outcome": null,
   "anomali": {
    "vol_z": -0.19,
-   "abn5": -8.13,
-   "last": "2026-11-30"
+   "abn5": 2.04,
+   "last": "2026-11-27"
   }
  },
  {
@@ -19445,8 +19473,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.24,
-   "abn5": -3.42,
-   "last": "2026-11-30"
+   "abn5": -3.08,
+   "last": "2026-11-27"
   }
  },
  {
@@ -19727,8 +19755,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -1.16,
-   "abn5": -1.17,
-   "last": "2026-11-30"
+   "abn5": 0.48,
+   "last": "2026-11-27"
   }
  },
  {
@@ -20613,8 +20641,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.24,
-   "abn5": -3.42,
-   "last": "2026-11-30"
+   "abn5": -3.08,
+   "last": "2026-11-27"
   }
  },
  {
@@ -20645,8 +20673,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.24,
-   "abn5": -3.42,
-   "last": "2026-11-30"
+   "abn5": -3.08,
+   "last": "2026-11-27"
   }
  },
  {
@@ -20733,8 +20761,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.24,
-   "abn5": -3.42,
-   "last": "2026-11-30"
+   "abn5": -3.08,
+   "last": "2026-11-27"
   }
  },
  {
@@ -20939,8 +20967,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.24,
-   "abn5": -3.42,
-   "last": "2026-11-30"
+   "abn5": -3.08,
+   "last": "2026-11-27"
   }
  },
  {
@@ -21359,8 +21387,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.36,
-   "abn5": 3.06,
-   "last": "2026-11-30"
+   "abn5": 4.76,
+   "last": "2026-11-27"
   }
  },
  {
@@ -21804,8 +21832,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -1.16,
-   "abn5": -1.17,
-   "last": "2026-11-30"
+   "abn5": 0.48,
+   "last": "2026-11-27"
   }
  },
  {
@@ -22058,8 +22086,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -1.16,
-   "abn5": -1.17,
-   "last": "2026-11-30"
+   "abn5": 0.48,
+   "last": "2026-11-27"
   }
  },
  {
@@ -22880,8 +22908,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.12,
-   "abn5": -1.75,
-   "last": "2026-11-30"
+   "abn5": -1.41,
+   "last": "2026-11-27"
   }
  },
  {
@@ -24479,8 +24507,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.36,
-   "abn5": 3.06,
-   "last": "2026-11-30"
+   "abn5": 4.76,
+   "last": "2026-11-27"
   }
  },
  {
@@ -24511,8 +24539,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.36,
-   "abn5": 3.06,
-   "last": "2026-11-30"
+   "abn5": 4.76,
+   "last": "2026-11-27"
   }
  },
  {
@@ -24761,8 +24789,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.36,
-   "abn5": 3.06,
-   "last": "2026-11-30"
+   "abn5": 4.76,
+   "last": "2026-11-27"
   }
  },
  {
@@ -24793,8 +24821,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.36,
-   "abn5": 3.06,
-   "last": "2026-11-30"
+   "abn5": 4.76,
+   "last": "2026-11-27"
   }
  },
  {
@@ -24825,8 +24853,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.36,
-   "abn5": 3.06,
-   "last": "2026-11-30"
+   "abn5": 4.76,
+   "last": "2026-11-27"
   }
  },
  {
@@ -24857,8 +24885,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.36,
-   "abn5": 3.06,
-   "last": "2026-11-30"
+   "abn5": 4.76,
+   "last": "2026-11-27"
   }
  },
  {
@@ -24889,8 +24917,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.36,
-   "abn5": 3.06,
-   "last": "2026-11-30"
+   "abn5": 4.76,
+   "last": "2026-11-27"
   }
  },
  {
@@ -24921,8 +24949,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.36,
-   "abn5": 3.06,
-   "last": "2026-11-30"
+   "abn5": 4.76,
+   "last": "2026-11-27"
   }
  },
  {
@@ -25118,8 +25146,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.36,
-   "abn5": 3.06,
-   "last": "2026-11-30"
+   "abn5": 4.76,
+   "last": "2026-11-27"
   }
  },
  {
@@ -25150,8 +25178,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.36,
-   "abn5": 3.06,
-   "last": "2026-11-30"
+   "abn5": 4.76,
+   "last": "2026-11-27"
   }
  },
  {
@@ -25184,8 +25212,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.36,
-   "abn5": 3.06,
-   "last": "2026-11-30"
+   "abn5": 4.76,
+   "last": "2026-11-27"
   }
  },
  {
@@ -25246,8 +25274,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -1.16,
-   "abn5": -1.17,
-   "last": "2026-11-30"
+   "abn5": 0.48,
+   "last": "2026-11-27"
   }
  },
  {
@@ -25278,8 +25306,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -1.16,
-   "abn5": -1.17,
-   "last": "2026-11-30"
+   "abn5": 0.48,
+   "last": "2026-11-27"
   }
  },
  {
@@ -25312,8 +25340,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -1.16,
-   "abn5": -1.17,
-   "last": "2026-11-30"
+   "abn5": 0.48,
+   "last": "2026-11-27"
   }
  },
  {
@@ -25344,8 +25372,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.36,
-   "abn5": 3.06,
-   "last": "2026-11-30"
+   "abn5": 4.76,
+   "last": "2026-11-27"
   }
  },
  {
@@ -25534,8 +25562,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.24,
-   "abn5": -3.42,
-   "last": "2026-11-30"
+   "abn5": -3.08,
+   "last": "2026-11-27"
   }
  },
  {
@@ -25942,8 +25970,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.36,
-   "abn5": 3.06,
-   "last": "2026-11-30"
+   "abn5": 4.76,
+   "last": "2026-11-27"
   }
  },
  {
@@ -26054,8 +26082,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -1.16,
-   "abn5": -1.17,
-   "last": "2026-11-30"
+   "abn5": 0.48,
+   "last": "2026-11-27"
   }
  },
  {
@@ -26256,8 +26284,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -1.16,
-   "abn5": -1.17,
-   "last": "2026-11-30"
+   "abn5": 0.48,
+   "last": "2026-11-27"
   }
  },
  {
@@ -26546,8 +26574,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -1.16,
-   "abn5": -1.17,
-   "last": "2026-11-30"
+   "abn5": 0.48,
+   "last": "2026-11-27"
   }
  },
  {
@@ -26578,8 +26606,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -1.16,
-   "abn5": -1.17,
-   "last": "2026-11-30"
+   "abn5": 0.48,
+   "last": "2026-11-27"
   }
  },
  {
@@ -27806,8 +27834,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -1.16,
-   "abn5": -1.17,
-   "last": "2026-11-30"
+   "abn5": 0.48,
+   "last": "2026-11-27"
   }
  },
  {
@@ -27888,12 +27916,12 @@
   "snippet": "PT Abadi Nusantara Hijau Investama Tbk (PACK) Salurkan Pinjaman Rp424,83 Miliar ke Anak Usaha.  PT Abadi Nusantara Hijau Investama Tbk (PACK) Salurkan Pinjaman Rp424,83 Miliar ke Anak Usaha &nbsp;&nbsp; PintarSaham",
   "corroboration": 1,
   "response": null,
-  "score": 27,
+  "score": 12,
   "outcome": null,
   "anomali": {
    "vol_z": -0.19,
-   "abn5": -8.13,
-   "last": "2026-11-30"
+   "abn5": 2.04,
+   "last": "2026-11-27"
   }
  },
  {
@@ -27954,8 +27982,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -1.16,
-   "abn5": -1.17,
-   "last": "2026-11-30"
+   "abn5": 0.48,
+   "last": "2026-11-27"
   }
  },
  {
@@ -28150,8 +28178,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -1.16,
-   "abn5": -1.17,
-   "last": "2026-11-30"
+   "abn5": 0.48,
+   "last": "2026-11-27"
   }
  },
  {
@@ -28568,8 +28596,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.05,
-   "abn5": 2.04,
-   "last": "2026-11-30"
+   "abn5": 4.37,
+   "last": "2026-11-27"
   }
  },
  {
@@ -29259,8 +29287,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -1.16,
-   "abn5": -1.17,
-   "last": "2026-11-30"
+   "abn5": 0.48,
+   "last": "2026-11-27"
   }
  },
  {
@@ -29531,8 +29559,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -1.16,
-   "abn5": -1.17,
-   "last": "2026-11-30"
+   "abn5": 0.48,
+   "last": "2026-11-27"
   }
  },
  {
@@ -29565,8 +29593,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.05,
-   "abn5": 2.04,
-   "last": "2026-11-30"
+   "abn5": 4.37,
+   "last": "2026-11-27"
   }
  },
  {
@@ -32092,8 +32120,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -1.16,
-   "abn5": -1.17,
-   "last": "2026-11-30"
+   "abn5": 0.48,
+   "last": "2026-11-27"
   }
  },
  {
@@ -35584,8 +35612,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.24,
-   "abn5": -3.42,
-   "last": "2026-11-30"
+   "abn5": -3.08,
+   "last": "2026-11-27"
   }
  },
  {
@@ -36304,8 +36332,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.24,
-   "abn5": -3.42,
-   "last": "2026-11-30"
+   "abn5": -3.08,
+   "last": "2026-11-27"
   }
  },
  {
@@ -36339,8 +36367,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.24,
-   "abn5": -3.42,
-   "last": "2026-11-30"
+   "abn5": -3.08,
+   "last": "2026-11-27"
   }
  },
  {
@@ -36568,8 +36596,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.24,
-   "abn5": -3.42,
-   "last": "2026-11-30"
+   "abn5": -3.08,
+   "last": "2026-11-27"
   }
  },
  {
@@ -36658,8 +36686,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.24,
-   "abn5": -3.42,
-   "last": "2026-11-30"
+   "abn5": -3.08,
+   "last": "2026-11-27"
   }
  },
  {
@@ -36810,8 +36838,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.24,
-   "abn5": -3.42,
-   "last": "2026-11-30"
+   "abn5": -3.08,
+   "last": "2026-11-27"
   }
  },
  {
@@ -37120,8 +37148,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -1.16,
-   "abn5": -1.17,
-   "last": "2026-11-30"
+   "abn5": 0.48,
+   "last": "2026-11-27"
   }
  },
  {
@@ -38318,8 +38346,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.05,
-   "abn5": 2.04,
-   "last": "2026-11-30"
+   "abn5": 4.37,
+   "last": "2026-11-27"
   }
  },
  {
@@ -41416,8 +41444,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.05,
-   "abn5": 2.04,
-   "last": "2026-11-30"
+   "abn5": 4.37,
+   "last": "2026-11-27"
   }
  },
  {
@@ -41532,8 +41560,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -1.16,
-   "abn5": -1.17,
-   "last": "2026-11-30"
+   "abn5": 0.48,
+   "last": "2026-11-27"
   }
  },
  {
@@ -45465,8 +45493,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.12,
-   "abn5": -1.75,
-   "last": "2026-11-30"
+   "abn5": -1.41,
+   "last": "2026-11-27"
   }
  },
  {
@@ -48248,8 +48276,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.12,
-   "abn5": -1.75,
-   "last": "2026-11-30"
+   "abn5": -1.41,
+   "last": "2026-11-27"
   }
  },
  {
@@ -49399,8 +49427,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -1.16,
-   "abn5": -1.17,
-   "last": "2026-11-30"
+   "abn5": 0.48,
+   "last": "2026-11-27"
   }
  },
  {
@@ -49681,8 +49709,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.12,
-   "abn5": -1.75,
-   "last": "2026-11-30"
+   "abn5": -1.41,
+   "last": "2026-11-27"
   }
  },
  {
@@ -49743,8 +49771,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.12,
-   "abn5": -1.75,
-   "last": "2026-11-30"
+   "abn5": -1.41,
+   "last": "2026-11-27"
   }
  },
  {
@@ -49999,8 +50027,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.05,
-   "abn5": 2.04,
-   "last": "2026-11-30"
+   "abn5": 4.37,
+   "last": "2026-11-27"
   }
  },
  {
@@ -50033,8 +50061,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.05,
-   "abn5": 2.04,
-   "last": "2026-11-30"
+   "abn5": 4.37,
+   "last": "2026-11-27"
   }
  },
  {
@@ -50594,8 +50622,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.05,
-   "abn5": 2.04,
-   "last": "2026-11-30"
+   "abn5": 4.37,
+   "last": "2026-11-27"
   }
  },
  {
@@ -50706,8 +50734,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.05,
-   "abn5": 2.04,
-   "last": "2026-11-30"
+   "abn5": 4.37,
+   "last": "2026-11-27"
   }
  },
  {
@@ -51194,8 +51222,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.09,
-   "abn5": 0.25,
-   "last": "2026-11-30"
+   "abn5": -2.33,
+   "last": "2026-11-27"
   }
  },
  {
@@ -51336,8 +51364,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.05,
-   "abn5": 2.04,
-   "last": "2026-11-30"
+   "abn5": 4.37,
+   "last": "2026-11-27"
   }
  },
  {
@@ -51717,8 +51745,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.05,
-   "abn5": 2.04,
-   "last": "2026-11-30"
+   "abn5": 4.37,
+   "last": "2026-11-27"
   }
  },
  {
@@ -51829,8 +51857,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.09,
-   "abn5": 0.25,
-   "last": "2026-11-30"
+   "abn5": -2.33,
+   "last": "2026-11-27"
   }
  },
  {
@@ -52141,8 +52169,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.09,
-   "abn5": 0.25,
-   "last": "2026-11-30"
+   "abn5": -2.33,
+   "last": "2026-11-27"
   }
  },
  {
@@ -52175,8 +52203,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.09,
-   "abn5": 0.25,
-   "last": "2026-11-30"
+   "abn5": -2.33,
+   "last": "2026-11-27"
   }
  },
  {
@@ -52209,8 +52237,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.84,
-   "abn5": 8.87,
-   "last": "2026-11-30"
+   "abn5": 5.81,
+   "last": "2026-11-27"
   }
  },
  {
