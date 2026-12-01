@@ -1,5 +1,31 @@
 [
  {
+  "id": "a28d71715be0",
+  "title": "Analisis teknikal Optimism: Kenaikan harga mengincar resistance $0,0767",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbnJJLUNqd24wb0R3bzZka3A0TmY2WkdQUWlwMUphRVptYUdQa0EzLUM3NHJJZ1lpaGZjUUJ1VnJpSnp3SW9WQmt1QjQxSG9sSWNZZUpjYlE0MlZDUWlKY1IyQlFRcmxIT0RwQ0RIVkRacFJkQ3hZTnEyaXNMVWd5Qm85VFdySmtLYk9Ea0xBQWEzTlVfd0Zkenc1Vno1d1dLTDNGVEZ5aHBPUQ?oc=5",
+  "media": "Traders Union",
+  "published": "2026-12-01T15:58:48+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-01T18:22:46.237834+00:00",
+  "anon": [
+   "mengincar"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Analisis teknikal Optimism: Kenaikan harga mengincar resistance $0,0767.  Analisis teknikal Optimism: Kenaikan harga mengincar resistance $0,0767 &nbsp;&nbsp; Traders Union",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
   "id": "1fc8addddb27",
   "title": "Merdeka Gold Resources (EMAS) Setujui Private Placement 1,47 Miliar Saham",
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQVIzUlpIWHAzNzBOQU1hTVVUOHRDZ1pNUUFjWHluQnM5SUtRR0E2dGRnX3paMUh3X1NBdTVtbE9mRm9oU3ZsNkNldmpud3hPbDMxY1pxcGIzN1Z4eWRqYW0zZmlzSjh0T191S3FCUGRCUVZBQkdiRENTdnFVTnZObF9MN2ZZbXh4S25NUlJMWU5mMXhGRDlEcm9WdFhxVElUbUZydG9lTnZJYXlBN3fSAbMBQVVfeXFMTmlKdEFzWmFvWnRuV2M3V2plcUw3QkVXTGZqZGF6T3FnSU1HM2huZmh6a083SV9oUzEyV21RaFRfNXU1d01iXy1INDRGTHNPS3pDQl9Gb0lpbndJQkx5Rzd1TUhtVFJtWkdSakZtYlNoRUFjSnFuckt5aTJXYzlYUHlQc1ZhdXFmbUIwNkY1SXN2cjFaWEU4VzloeXBMcW5tTUZSWW1oYnRZVEg2bzJnMmthV2s?oc=5",
@@ -119,8 +145,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.47,
-   "abn5": 3.78,
-   "last": "2026-12-01"
+   "abn5": 3.06,
+   "last": "2026-11-30"
   }
  },
  {
@@ -188,7 +214,7 @@
   "first_seen": "2026-12-01T16:02:41.824455+00:00",
   "anon": [],
   "corp": [
-   "rights issue"
+   "private placement"
   ],
   "stance": null,
   "value_bn": 0.0,
@@ -220,7 +246,7 @@
   "corp": [
    "go private",
    "delisting",
-   "rights issue"
+   "private placement"
   ],
   "stance": null,
   "value_bn": 0.0,
@@ -806,6 +832,34 @@
   "anomali": null
  },
  {
+  "id": "50e28ae5e29c",
+  "title": "MTEL Siap Buyback Saham, Maksimal Rp500 Miliar",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUlVrNDRNQm9pdk51RThudjRxd3pGcGhXV0VDNUJZWm04S3lhTVQ5R3Y0NlVwU0J0dGl5MzlFcnY1ajVEWkZVcGEwS1dvLUUyRXlTUFdrZ0xvYWliNldoTFE4UEJ4RkRQRkxVRUZ4NTNfVlVDN3JnN05HN1JQd294bEdfei1HNDVuX2I3bnZtNG1OYUVt0gGaAUFVX3lxTE9JZnphVnZHUHVDVzQyV2l5VXd5dUZBb3pNRDN4VXRoS3NMY3hIM0dtbGxEWW1vb3lPNjdKZWpDcUFjQVM4eWpjWnFoa1JmR1FQa0NQRzE1MXFtd3RZb2tibkdFRFhzeXQ4dDI0cDBONE05Tnh2N3ZqaWM4LWloMnM5R2I0blpyMGZ0bEUzLUhSX2JWTExIMjZ2amc?oc=5",
+  "media": "FORTUNE Indonesia",
+  "published": "2026-12-01T09:32:21+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [
+   "Pembelian/penjualan besar"
+  ],
+  "asal": [],
+  "first_seen": "2026-12-01T18:22:46.237834+00:00",
+  "anon": [],
+  "corp": [
+   "buyback"
+  ],
+  "stance": null,
+  "value_bn": 500.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "MTEL Siap Buyback Saham, Maksimal Rp500 Miliar.  MTEL Siap Buyback Saham, Maksimal Rp500 Miliar &nbsp;&nbsp; FORTUNE Indonesia",
+  "corroboration": 0,
+  "response": null,
+  "score": 12,
+  "outcome": null,
+  "anomali": null
+ },
+ {
   "id": "835b4dde8a44",
   "title": "Tsingshan Mau Jual 80% Sahamnya di Smelter Aluminium Indonesia - Energi",
   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcTc1X1I4cWwtaGw3UkZKSWdQSzlKS3hXV25rQV9Lemo0MmZGUEh1RktiTmFVbjBkRHBBMm9UdWR2dnJscGdWMWFva1FoZHdxd1NHS1lYT0dFTTZzUDRaN0llU3lsZ3oyZGtHU0xmdlVkR1FUSnFCOTc5WUJzdXN1NWd4UzY0VEFNOFRrV2Q4ZTNEZHpwdjNtU3k2VHcxWnJQRUZpWWgtYURiNlJRSkdnOWNCMA?oc=5",
@@ -1017,12 +1071,12 @@
   "snippet": "Kala Unilever (UNVR) Tulis Ulang Peta Bisnisnya Lewat Divestasi - Bisnis.com.  Kala Unilever (UNVR) Tulis Ulang Peta Bisnisnya Lewat Divestasi &nbsp;&nbsp; Bisnis.com - Market",
   "corroboration": 5,
   "response": null,
-  "score": 25,
+  "score": 40,
   "outcome": null,
   "anomali": {
    "vol_z": 0.85,
-   "abn5": 2.6,
-   "last": "2026-12-01"
+   "abn5": 8.87,
+   "last": "2026-11-30"
   }
  },
  {
@@ -1361,8 +1415,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.45,
-   "abn5": 5.2,
-   "last": "2026-12-01"
+   "abn5": -5.42,
+   "last": "2026-11-30"
   }
  },
  {
@@ -1481,7 +1535,7 @@
  {
   "id": "adeed957f086",
   "title": "Perkuat Benteng Pertahanan, Pakistan Resmi Kirim Pasukan Militer ke Arab Saudi Hadapi Ancaman Houthi",
-  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObEs0Wl91dVhfSTNnaHRXdFhIZ3pFVkVrcXpkMkNDVDM5elVMOHZaUXdVWHlZc3ZuN0ozR0NHYTM5UU5HV2NVUk4wYTBhOU5mT1JDMDB4RUhCNlJiOHg2TlpZRGxNY1dKdGNhWDllS29tN0hNYzhubHNtdF9vdExNYmZvVUZ4bGduMEJyekRYODNXbHdVSUZfdGxyb0N2aGFfdUVxTlZRQXlEX2JIVVdoV2QtdmQ4WFcxYlpDTE5TMTQyRWRwaFlRUUllZDl6OFZfb2UyMlU2V2o2Tmdvb1haU0JsbFA4U05GZnZ6OWp5a2c?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOWTNoTzJjeGZxLTlod0FIOHRuSENER1JBLWhhQngxVTNxT0dpd0kybEJlR0I5VTcwb3BQd3BtbmlQdThYajR6aWF2VjRRM3lUdEZFX3ZNUG14Q1AtWHZsblFhY2xCT0ZrYnRaVkUwQTYwQm1mYXZQb2RyVXQxaHNrYmYxamlhSVJSZzE5SHp3bXYwbEhyRXVWZU51REFXSGhFSTdOY3cySDBhQlBKcnRNZFNlYXQta0V6c25CekJNVzRVRTFwN3R6TzMxTE43ZTRVUWQtWHo2ZEVWQURhdXUtRGJzQ0ZMaFl4aFIySFl4R1R3djJKX0NrNzF3?oc=5",
   "media": "Potensi Bisnis",
   "published": "2026-12-01T04:10:19+00:00",
   "tickers": [],
@@ -1585,6 +1639,34 @@
   "corroboration": 0,
   "response": null,
   "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "9b2f7b85961a",
+  "title": "Mitratel Siapkan Rp 500 Miliar untuk Buyback Saham",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Qd2pCbWNuRVFKWnVZR0UtNk1jcWxxdXZRR01Mc0hWTGFfRk9PanZGT1NSNGF0eGE5NU9rRTZUUThZeUFSQXUtMU95alFXYm53ZVZqWUJ6Z0tWVEZVTlpwNHcySmJYUE0?oc=5",
+  "media": "cwibc.co.id",
+  "published": "2026-12-01T03:37:54+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [
+   "Pembelian/penjualan besar"
+  ],
+  "asal": [],
+  "first_seen": "2026-12-01T18:22:46.237834+00:00",
+  "anon": [],
+  "corp": [
+   "buyback"
+  ],
+  "stance": null,
+  "value_bn": 500.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Mitratel Siapkan Rp 500 Miliar untuk Buyback Saham.  Mitratel Siapkan Rp 500 Miliar untuk Buyback Saham &nbsp;&nbsp; cwibc.co.id",
+  "corroboration": 0,
+  "response": null,
+  "score": 12,
   "outcome": null,
   "anomali": null
  },
@@ -1702,8 +1784,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 4.55,
-   "abn5": -4.48,
-   "last": "2026-12-01"
+   "abn5": -1.73,
+   "last": "2026-11-30"
   }
  },
  {
@@ -2350,6 +2432,32 @@
   "anomali": null
  },
  {
+  "id": "3331e04020d6",
+  "title": "KAI Commuter Ubah Jadwal KRL Solo Jogja Mulai 1 Desember 2026",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5kUFpKdW5LMUZuTUVBQVViYnJvNHJ3UDlnOV9mN2dUeWhfc3BjT3pKN3dXN1Q1MWlmOVZyTVItVlpxd3RKS1B0WXNMb1dDR1FXVXRqRTQ2eEVJYW1feUhvYWVybkZOeDBSMEIyakJuMA?oc=5",
+  "media": "MediaKompeten",
+  "published": "2026-11-30T21:03:00+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-01T18:22:46.237834+00:00",
+  "anon": [
+   "informasi yang dihimpun"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "KAI Commuter Ubah Jadwal KRL Solo Jogja Mulai 1 Desember 2026.  KAI Commuter Ubah Jadwal KRL Solo Jogja Mulai 1 Desember 2026 &nbsp;&nbsp; MediaKompeten",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
   "id": "602823fb5541",
   "title": "Babak Baru UNVR Usai Divestasi Bisnis Makanan",
   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRUwxbWdSOF8tRkV2X3MwR3A1aDM0QXpQNm03WGI4dnJBUFFWbGhZcWRMRlhuTV8zT0tUd2czdEZqTnU4Y1RVNlhoNk9ncmFnSm95ZFZlRGJEQkJUUFRsZUg2T2pIN0ZiUEhDMmg5N2xVU1pBYXZVMENuY3poZUZ4UlZqSzdjWmZpNFJMb3l6TDlyLTkxNjlkMUpuTzQzSVZzTEdEcElxNklUUQ?oc=5",
@@ -2375,12 +2483,12 @@
   "snippet": "Babak Baru UNVR Usai Divestasi Bisnis Makanan.  Babak Baru UNVR Usai Divestasi Bisnis Makanan &nbsp;&nbsp; Bisnis Indonesia e-Paper",
   "corroboration": 5,
   "response": null,
-  "score": 25,
+  "score": 40,
   "outcome": null,
   "anomali": {
    "vol_z": 0.85,
-   "abn5": 2.6,
-   "last": "2026-12-01"
+   "abn5": 8.87,
+   "last": "2026-11-30"
   }
  },
  {
@@ -2437,12 +2545,12 @@
   "snippet": "Proyeksi UNVR Usai Divestasi Rp20,5 T, Peluang Dividen Rp421 per Saham.  Proyeksi UNVR Usai Divestasi Rp20,5 T, Peluang Dividen Rp421 per Saham &nbsp;&nbsp; Emitennews.com",
   "corroboration": 5,
   "response": null,
-  "score": 19,
+  "score": 34,
   "outcome": null,
   "anomali": {
    "vol_z": 0.85,
-   "abn5": 2.6,
-   "last": "2026-12-01"
+   "abn5": 8.87,
+   "last": "2026-11-30"
   }
  },
  {
@@ -3028,8 +3136,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 1.49,
-   "abn5": 4.62,
-   "last": "2026-12-01"
+   "abn5": 0.21,
+   "last": "2026-11-30"
   }
  },
  {
@@ -3192,12 +3300,12 @@
   "snippet": "Stockbit Sebut Divestasi Bisnis Makanan Unilever (UNVR) Tergolong Positif - Bisnis.com.  Stockbit Sebut Divestasi Bisnis Makanan Unilever (UNVR) Tergolong Positif &nbsp;&nbsp; Bisnis.com - Market",
   "corroboration": 5,
   "response": null,
-  "score": 25,
+  "score": 40,
   "outcome": null,
   "anomali": {
    "vol_z": 0.85,
-   "abn5": 2.6,
-   "last": "2026-12-01"
+   "abn5": 8.87,
+   "last": "2026-11-30"
   }
  },
  {
@@ -3280,12 +3388,12 @@
   "snippet": "Divestasi Rp 20,5 T, Unilever (UNVR) Berpotensi Guyur Dividen Jumbo di 2027?.  Divestasi Rp 20,5 T, Unilever (UNVR) Berpotensi Guyur Dividen Jumbo di 2027? &nbsp;&nbsp; Katadata.co.id",
   "corroboration": 5,
   "response": null,
-  "score": 22,
+  "score": 37,
   "outcome": null,
   "anomali": {
    "vol_z": 0.85,
-   "abn5": 2.6,
-   "last": "2026-12-01"
+   "abn5": 8.87,
+   "last": "2026-11-30"
   }
  },
  {
@@ -3560,12 +3668,12 @@
   "snippet": "UNVR Segera Divestasi Bisnis Makanan.  UNVR Segera Divestasi Bisnis Makanan &nbsp;&nbsp; KONTAN",
   "corroboration": 5,
   "response": null,
-  "score": 25,
+  "score": 40,
   "outcome": null,
   "anomali": {
    "vol_z": 0.85,
-   "abn5": 2.6,
-   "last": "2026-12-01"
+   "abn5": 8.87,
+   "last": "2026-11-30"
   }
  },
  {
@@ -3725,7 +3833,7 @@
  {
   "id": "61df57288f36",
   "title": "Rights Issue, Emiten KOTA Terbitkan 100 Miliar Saham",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcEExS1pZNjU4M1U5UmwyU0JNSWdfQnhZb0JiUUQ0d3g0TEhiWTFlQ2Ntek1nR1c3RUFaMlA5WkRpZ09lY2MzTEQya0FPN2pPQXV1bTJOVkJ1VnozOVU3bVY1M2ZQOHVDZDFJSjZJb3I4SEd4UVJzSGVDNDBCQVV1RTEyc2dpTFNaZ1FPLWdoZmRVNzZCSjd2SV9qM07SAZIBQVVfeXFMTUdyS0F2SHhPQjdYSk1yME1sSjhkWWtuZVVBZ1VsWHdablpxcEZvLWpMQUpBYVRjczFOUU1pMjZNY01fU1h2YnQ5YTVGYmVuek44YlhWOUdNUXF6ZnZidHdGa1V6WWVUcUZ4RGMwNTNVQk1kM1dnVExaYTF3azVpMU51dGhaOHBkTDdaMW9XaU1qRFE?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNeFNxVzJGMkh1MzdDZm9ONENSUTBJNEF2NnNaajdxRkRBSEdYZmtuOEFOWVhZUlRBbHJUUXJMSTFpNEV0bVNfUnJlc1ZDRlFIeFBuSFYzUjhpWml6dGNINTVHZFAwZXVuNlpBQ2oxNkIzVEltcm5vODNIaU9VY2VnM3JFQ1c1UEJUMTQ1d1FVWl9Ia0NPdlJqRVI1cFhZaUpYZlVBZlIwXzMxYmVjTHZ6Qlo2ZkFEX0MzWDlmVS1BX2xnRTZpcGU3OHFDWWNSY3BxS1Z3blRCb0czX0p1V21CWGUtWm5TLVNVS2ROVnV0RzdBc0xNcFFHRtIB-AFBVV95cUxNeFNxVzJGMkh1MzdDZm9ONENSUTBJNEF2NnNaajdxRkRBSEdYZmtuOEFOWVhZUlRBbHJUUXJMSTFpNEV0bVNfUnJlc1ZDRlFIeFBuSFYzUjhpWml6dGNINTVHZFAwZXVuNlpBQ2oxNkIzVEltcm5vODNIaU9VY2VnM3JFQ1c1UEJUMTQ1d1FVWl9Ia0NPdlJqRVI1cFhZaUpYZlVBZlIwXzMxYmVjTHZ6Qlo2ZkFEX0MzWDlmVS1BX2xnRTZpcGU3OHFDWWNSY3BxS1Z3blRCb0czX0p1V21CWGUtWm5TLVNVS2ROVnV0RzdBc0xNcFFHRg?oc=5",
   "media": "Liputan6.com",
   "published": "2026-11-29T11:00:49+00:00",
   "tickers": [],
@@ -3737,7 +3845,8 @@
   "first_seen": "2026-11-29T11:18:47.638949+00:00",
   "anon": [],
   "corp": [
-   "rights issue"
+   "rights issue",
+   "private placement"
   ],
   "stance": null,
   "value_bn": 0.0,
@@ -4633,8 +4742,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 1.49,
-   "abn5": 4.62,
-   "last": "2026-12-01"
+   "abn5": 0.21,
+   "last": "2026-11-30"
   }
  },
  {
@@ -4909,12 +5018,12 @@
   "snippet": "Emiten Grup Sinar Mas (KETR) Bidik Proyek Digital di KEK Batang - Bisnis.com.  Emiten Grup Sinar Mas (KETR) Bidik Proyek Digital di KEK Batang &nbsp;&nbsp; Bisnis.com - Market",
   "corroboration": 1,
   "response": null,
-  "score": 25,
+  "score": 40,
   "outcome": null,
   "anomali": {
    "vol_z": -0.68,
-   "abn5": -1.51,
-   "last": "2026-12-01"
+   "abn5": -8.28,
+   "last": "2026-11-30"
   }
  },
  {
@@ -5023,8 +5132,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.04,
-   "abn5": 0.88,
-   "last": "2026-12-01"
+   "abn5": 2.04,
+   "last": "2026-11-30"
   }
  },
  {
@@ -5559,12 +5668,12 @@
   "snippet": "Ini Alasan Unilever (UNVR) Divestasi Bisnis Makanan Rp20,5 Triliun ke McCormick - Bisnis.com.  Ini Alasan Unilever (UNVR) Divestasi Bisnis Makanan Rp20,5 Triliun ke McCormick &nbsp;&nbsp; Bisnis.com - Market",
   "corroboration": 5,
   "response": null,
-  "score": 35,
+  "score": 50,
   "outcome": null,
   "anomali": {
    "vol_z": 0.85,
-   "abn5": 2.6,
-   "last": "2026-12-01"
+   "abn5": 8.87,
+   "last": "2026-11-30"
   }
  },
  {
@@ -5810,7 +5919,7 @@
  {
   "id": "d769eb64dfbd",
   "title": "Kontangi Restu Rights Issu, KOTA Incar Land Bank Baru Lewat Akuisisi Senilai Rp4,4 Triliun",
-  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQ1NoamMwa3c3Zk1TS003cUQ1cGlqOXpqb2JwM3NDdkhIUW1Cb1dzaE9jUEhERjBMSTNLYjZYRnVObGEzQ3pSZ0tNSHJ6cXdDYlpTbHpJQVdjZHZEeVlhREVrLWF4MGc0ZmZVeUhtREtpeHRMRUZZMHpBYkJSaG1UREl2TGlXVmw5Z2ctMk93UzlQTVp4dGJmazJSU0p2U0JscXpLOGtrbWc0R3E0Q1B1MnR4QktsTVdQTlFLTmk4eDFqam12QVpEc2dMa9IBywFBVV95cUxQQ1NoamMwa3c3Zk1TS003cUQ1cGlqOXpqb2JwM3NDdkhIUW1Cb1dzaE9jUEhERjBMSTNLYjZYRnVObGEzQ3pSZ0tNSHJ6cXdDYlpTbHpJQVdjZHZEeVlhREVrLWF4MGc0ZmZVeUhtREtpeHRMRUZZMHpBYkJSaG1UREl2TGlXVmw5Z2ctMk93UzlQTVp4dGJmazJSU0p2U0JscXpLOGtrbWc0R3E0Q1B1MnR4QktsTVdQTlFLTmk4eDFqam12QVpEc2dMaw?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbGU4eC1LSmk2MTVVLU96OHNyUFQzRmI4WVM2Vmx2eXYyQV9oUF9IRDJ2WFA3X2dyX2Vodi1YM2s1ZXlockpNSC1oWWIwUW9OV2VIM05Ua1lsTzc0a1pmeFlyNXFGZll0YnRpdXVyQ2dKUVdodEhJYmNkNVJGX3NuSjlMR2U3WXZjRFV6SXRWaEFueVg1Q09HQkdia3RwbEdkdi1DZzdFNWpUQXRvMHNaYVhaTE9OLXhmYzhQUHJiTkM2NXl0MHRBQ9IBywFBVV95cUxQQ1NoamMwa3c3Zk1TS003cUQ1cGlqOXpqb2JwM3NDdkhIUW1Cb1dzaE9jUEhERjBMSTNLYjZYRnVObGEzQ3pSZ0tNSHJ6cXdDYlpTbHpJQVdjZHZEeVlhREVrLWF4MGc0ZmZVeUhtREtpeHRMRUZZMHpBYkJSaG1UREl2TGlXVmw5Z2ctMk93UzlQTVp4dGJmazJSU0p2U0JscXpLOGtrbWc0R3E0Q1B1MnR4QktsTVdQTlFLTmk4eDFqam12QVpEc2dMaw?oc=5",
   "media": "IDX Channel",
   "published": "2026-11-27T09:47:00+00:00",
   "tickers": [],
@@ -5887,12 +5996,12 @@
   "snippet": "IHSG Hari Ini Melonjak ke 5.338, Saham INCO Melambung 2,9%.  IHSG Hari Ini Melonjak ke 5.338, Saham INCO Melambung 2,9% &nbsp;&nbsp; Liputan6.com",
   "corroboration": 1,
   "response": null,
-  "score": 21,
+  "score": 6,
   "outcome": null,
   "anomali": {
    "vol_z": -0.06,
-   "abn5": 10.91,
-   "last": "2026-12-01"
+   "abn5": 4.45,
+   "last": "2026-11-30"
   }
  },
  {
@@ -6315,12 +6424,12 @@
   "snippet": "OJK Minta Klarifikasi, Emiten Haji ISAM (PACK) Tunda RUPSLB Bahas 2 Hal Ini.  OJK Minta Klarifikasi, Emiten Haji ISAM (PACK) Tunda RUPSLB Bahas 2 Hal Ini &nbsp;&nbsp; Warta Ekonomi",
   "corroboration": 1,
   "response": null,
-  "score": 6,
+  "score": 21,
   "outcome": null,
   "anomali": {
    "vol_z": -0.67,
-   "abn5": -3.29,
-   "last": "2026-12-01"
+   "abn5": -8.13,
+   "last": "2026-11-30"
   }
  },
  {
@@ -6336,7 +6445,7 @@
   "first_seen": "2026-11-27T07:14:50.198746+00:00",
   "anon": [],
   "corp": [
-   "private placement"
+   "buyback"
   ],
   "stance": null,
   "value_bn": 0.0,
@@ -6481,8 +6590,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.57,
-   "abn5": -6.84,
-   "last": "2026-12-01"
+   "abn5": -13.95,
+   "last": "2026-11-30"
   }
  },
  {
@@ -6916,8 +7025,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.31,
-   "abn5": -1.11,
-   "last": "2026-12-01"
+   "abn5": 0.25,
+   "last": "2026-11-30"
   }
  },
  {
@@ -7102,12 +7211,12 @@
   "snippet": "Vale Kembangkan Truk Tambang Listrik 100 Ton di Indonesia.  Vale Kembangkan Truk Tambang Listrik 100 Ton di Indonesia &nbsp;&nbsp; Demokratis.co.id",
   "corroboration": 1,
   "response": null,
-  "score": 31,
+  "score": 16,
   "outcome": null,
   "anomali": {
    "vol_z": -0.06,
-   "abn5": 10.91,
-   "last": "2026-12-01"
+   "abn5": 4.45,
+   "last": "2026-11-30"
   }
  },
  {
@@ -7802,6 +7911,32 @@
   "schedule": false,
   "party": false,
   "snippet": "META Jajaki Penawaran Tender Sukarela Tahap Keempat.  META Jajaki Penawaran Tender Sukarela Tahap Keempat &nbsp;&nbsp; ChatNews.id",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "dddce5ec04ed",
+  "title": "Bareskrim Polri Segel Toko Sparepart Motor di Jalan Cendrawasih Cengkareng, Diduga Jual Produk Palsu",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaWJHWnpkdXFCUlN6NVZIeFc3bmN5UHJ0QUtEV29HRzZsR3ZpZVMwN1BEeW5jYzk2X0NSaXFreUp3QnV4Z2ZLVE5PZzV3NnR5RjRUd1pkOGZCX0N2ZE9vOS1xUGkyNk9ZWnVpNGVrNld1UTZoLXo3TExKY0piVGtmSFJURUdwTm5fLTJXNlNTZGtNWDZiVk1SYllNazdDZXpWTmJzclpmRGZ4MUttdF9FYlhKNWtOVk94YmRrZmZLcHZrVmpzaUVUNlFqVDJYSWNmRGxNaTJHeVMxWnRqWlVWb19B?oc=5",
+  "media": "Metro Jakarta News",
+  "published": "2026-11-26T14:14:11+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-01T18:22:46.237834+00:00",
+  "anon": [
+   "informasi yang dihimpun"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Bareskrim Polri Segel Toko Sparepart Motor di Jalan Cendrawasih Cengkareng, Diduga Jual Produk Palsu.  Bareskrim Polri Segel Toko Sparepart Motor di Jalan Cendrawasih Cengkareng, Diduga Jual Produk Palsu &nbsp;&nbsp; Metro Jakarta News",
   "corroboration": 0,
   "response": null,
   "score": 16,
@@ -8646,8 +8781,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.04,
-   "abn5": 0.88,
-   "last": "2026-12-01"
+   "abn5": 2.04,
+   "last": "2026-11-30"
   }
  },
  {
@@ -10021,8 +10156,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.04,
-   "abn5": 0.88,
-   "last": "2026-12-01"
+   "abn5": 2.04,
+   "last": "2026-11-30"
   }
  },
  {
@@ -11509,12 +11644,12 @@
   "snippet": "Red Planet Indonesia (PSKT) Intip Kenaikan Okupansi Saat Nataru.  Red Planet Indonesia (PSKT) Intip Kenaikan Okupansi Saat Nataru &nbsp;&nbsp; TradingView",
   "corroboration": 1,
   "response": null,
-  "score": 16,
+  "score": 31,
   "outcome": null,
   "anomali": {
    "vol_z": -0.65,
-   "abn5": -1.77,
-   "last": "2026-12-01"
+   "abn5": -6.01,
+   "last": "2026-11-30"
   }
  },
  {
@@ -13417,8 +13552,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 1.49,
-   "abn5": 4.62,
-   "last": "2026-12-01"
+   "abn5": 0.21,
+   "last": "2026-11-30"
   }
  },
  {
@@ -14792,8 +14927,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 1.49,
-   "abn5": 4.62,
-   "last": "2026-12-01"
+   "abn5": 0.21,
+   "last": "2026-11-30"
   }
  },
  {
@@ -14898,12 +15033,12 @@
   "snippet": "Mirae Asset Pangkas Target Saham Vale Indonesia ke Rp 4.560.  Mirae Asset Pangkas Target Saham Vale Indonesia ke Rp 4.560 &nbsp;&nbsp; Demokratis.co.id",
   "corroboration": 0,
   "response": null,
-  "score": 56,
+  "score": 41,
   "outcome": null,
   "anomali": {
    "vol_z": -0.06,
-   "abn5": 10.91,
-   "last": "2026-12-01"
+   "abn5": 4.45,
+   "last": "2026-11-30"
   }
  },
  {
@@ -15771,8 +15906,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 1.49,
-   "abn5": 4.62,
-   "last": "2026-12-01"
+   "abn5": 0.21,
+   "last": "2026-11-30"
   }
  },
  {
@@ -16063,8 +16198,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.04,
-   "abn5": 0.88,
-   "last": "2026-12-01"
+   "abn5": 2.04,
+   "last": "2026-11-30"
   }
  },
  {
@@ -16370,8 +16505,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.47,
-   "abn5": 3.78,
-   "last": "2026-12-01"
+   "abn5": 3.06,
+   "last": "2026-11-30"
   }
  },
  {
@@ -17292,8 +17427,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.04,
-   "abn5": 0.88,
-   "last": "2026-12-01"
+   "abn5": 2.04,
+   "last": "2026-11-30"
   }
  },
  {
@@ -17840,8 +17975,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.04,
-   "abn5": 0.88,
-   "last": "2026-12-01"
+   "abn5": 2.04,
+   "last": "2026-11-30"
   }
  },
  {
@@ -17954,8 +18089,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.22,
-   "abn5": -3.83,
-   "last": "2026-12-01"
+   "abn5": -3.42,
+   "last": "2026-11-30"
   }
  },
  {
@@ -19396,12 +19531,12 @@
   "snippet": "VKTR (VKTR) Bantah Terlibat Konsorsium Pembelian Saham Weda Bay Milik Eramet, Ini Penjelasan kepada BEI.  VKTR (VKTR) Bantah Terlibat Konsorsium Pembelian Saham Weda Bay Milik Eramet, Ini Penjelasan kepada BEI &nbsp;&nbsp; TOPIK.ID",
   "corroboration": 0,
   "response": null,
-  "score": 56,
+  "score": 41,
   "outcome": null,
   "anomali": {
    "vol_z": 0.0,
-   "abn5": 6.48,
-   "last": "2026-12-01"
+   "abn5": -0.13,
+   "last": "2026-11-30"
   }
  },
  {
@@ -20568,12 +20703,12 @@
   "snippet": "Kenapa Saham Unilever (UL) Turun di September 2026? Ini Faktor dan Datanya.  Kenapa Saham Unilever (UL) Turun di September 2026? Ini Faktor dan Datanya &nbsp;&nbsp; Gotrade",
   "corroboration": 1,
   "response": null,
-  "score": 16,
+  "score": 31,
   "outcome": null,
   "anomali": {
    "vol_z": 0.85,
-   "abn5": 2.6,
-   "last": "2026-12-01"
+   "abn5": 8.87,
+   "last": "2026-11-30"
   }
  },
  {
@@ -20632,12 +20767,12 @@
   "snippet": "Astrindo Nusantara (BIPI) Mengincar Investasi Baru.  Astrindo Nusantara (BIPI) Mengincar Investasi Baru &nbsp;&nbsp; KONTAN",
   "corroboration": 1,
   "response": null,
-  "score": 40,
+  "score": 25,
   "outcome": null,
   "anomali": {
    "vol_z": -0.03,
-   "abn5": 5.4,
-   "last": "2026-12-01"
+   "abn5": -2.24,
+   "last": "2026-11-30"
   }
  },
  {
@@ -21475,13 +21610,39 @@
   "snippet": "Emiten Nikel Isam (PACK) Bantah Bidik Saham Eramet di Weda Bay Nickel.  Emiten Nikel Isam (PACK) Bantah Bidik Saham Eramet di Weda Bay Nickel &nbsp;&nbsp; Emitennews.com",
   "corroboration": 0,
   "response": null,
-  "score": 44,
+  "score": 59,
   "outcome": null,
   "anomali": {
    "vol_z": -0.67,
-   "abn5": -3.29,
-   "last": "2026-12-01"
+   "abn5": -8.13,
+   "last": "2026-11-30"
   }
+ },
+ {
+  "id": "0f350aa64624",
+  "title": "Saham BSML Bergejolak, Bintang Samudera Beri Penjelasan Begini ke BEI",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQU1CSWF0S3ByaWFZdm9qSWNDQkJxZWxuZmlBWjBKVHBDVHVCYnZsOFJ6QzdfdFNhaW4yTXloLWNfcjFCZkJnM1JPamdHa0tWd25qTDIybHp4WnJsRjVXeldQOXBTM2FKZTNLNm1PWjlqdnc4akRWeTlqVXp3UWh2N0ltTkcyVW9UVUZ4bVcxNzdyQWxLemc?oc=5",
+  "media": "StockWatch.id",
+  "published": "2026-11-19T08:00:00+00:00",
+  "tickers": [],
+  "uma": true,
+  "jenis": [],
+  "asal": [
+   "Regulator (OJK/BEI)"
+  ],
+  "first_seen": "2026-11-19T02:44:58.324539+00:00",
+  "anon": [],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Saham BSML Bergejolak, Bintang Samudera Beri Penjelasan Begini ke BEI.  Saham BSML Bergejolak, Bintang Samudera Beri Penjelasan Begini ke BEI &nbsp;&nbsp; StockWatch.id",
+  "corroboration": 0,
+  "response": null,
+  "score": 41,
+  "outcome": null,
+  "anomali": null
  },
  {
   "id": "7e2aa75f60cb",
@@ -21555,12 +21716,12 @@
   "snippet": "Emiten Nikel Isam (PACK) Bantah Bidik Saham Eramet di Weda Bay Nickel.  Emiten Nikel Isam (PACK) Bantah Bidik Saham Eramet di Weda Bay Nickel &nbsp;&nbsp; Lotus Andalan Sekuritas",
   "corroboration": 0,
   "response": null,
-  "score": 41,
+  "score": 56,
   "outcome": null,
   "anomali": {
    "vol_z": -0.67,
-   "abn5": -3.29,
-   "last": "2026-12-01"
+   "abn5": -8.13,
+   "last": "2026-11-30"
   }
  },
  {
@@ -22311,8 +22472,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.22,
-   "abn5": -3.83,
-   "last": "2026-12-01"
+   "abn5": -3.42,
+   "last": "2026-11-30"
   }
  },
  {
@@ -22642,32 +22803,6 @@
   "corroboration": 0,
   "response": null,
   "score": 16,
-  "outcome": null,
-  "anomali": null
- },
- {
-  "id": "0f350aa64624",
-  "title": "Saham BSML Bergejolak, Bintang Samudera Beri Penjelasan Begini ke BEI",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQU1CSWF0S3ByaWFZdm9qSWNDQkJxZWxuZmlBWjBKVHBDVHVCYnZsOFJ6QzdfdFNhaW4yTXloLWNfcjFCZkJnM1JPamdHa0tWd25qTDIybHp4WnJsRjVXeldQOXBTM2FKZTNLNm1PWjlqdnc4akRWeTlqVXp3UWh2N0ltTkcyVW9UVUZ4bVcxNzdyQWxLemc?oc=5",
-  "media": "StockWatch.id",
-  "published": "2026-11-19T02:04:07+00:00",
-  "tickers": [],
-  "uma": true,
-  "jenis": [],
-  "asal": [
-   "Regulator (OJK/BEI)"
-  ],
-  "first_seen": "2026-11-19T02:44:58.324539+00:00",
-  "anon": [],
-  "corp": [],
-  "stance": null,
-  "value_bn": 0.0,
-  "schedule": false,
-  "party": false,
-  "snippet": "Saham BSML Bergejolak, Bintang Samudera Beri Penjelasan Begini ke BEI.  Saham BSML Bergejolak, Bintang Samudera Beri Penjelasan Begini ke BEI &nbsp;&nbsp; StockWatch.id",
-  "corroboration": 0,
-  "response": null,
-  "score": 41,
   "outcome": null,
   "anomali": null
  },
@@ -23475,8 +23610,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.22,
-   "abn5": -3.83,
-   "last": "2026-12-01"
+   "abn5": -3.42,
+   "last": "2026-11-30"
   }
  },
  {
@@ -23507,8 +23642,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.22,
-   "abn5": -3.83,
-   "last": "2026-12-01"
+   "abn5": -3.42,
+   "last": "2026-11-30"
   }
  },
  {
@@ -23595,8 +23730,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.22,
-   "abn5": -3.83,
-   "last": "2026-12-01"
+   "abn5": -3.42,
+   "last": "2026-11-30"
   }
  },
  {
@@ -23801,8 +23936,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.22,
-   "abn5": -3.83,
-   "last": "2026-12-01"
+   "abn5": -3.42,
+   "last": "2026-11-30"
   }
  },
  {
@@ -24221,8 +24356,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.47,
-   "abn5": 3.78,
-   "last": "2026-12-01"
+   "abn5": 3.06,
+   "last": "2026-11-30"
   }
  },
  {
@@ -25730,12 +25865,12 @@
   "snippet": "Belum Kantongi Investor, Merdeka Battery (MBMA) Jelaskan Rencana PMTHMETD II ke BEI.  Belum Kantongi Investor, Merdeka Battery (MBMA) Jelaskan Rencana PMTHMETD II ke BEI &nbsp;&nbsp; StockWatch.id",
   "corroboration": 1,
   "response": null,
-  "score": 56,
+  "score": 41,
   "outcome": null,
   "anomali": {
    "vol_z": 0.28,
-   "abn5": 9.98,
-   "last": "2026-12-01"
+   "abn5": -1.75,
+   "last": "2026-11-30"
   }
  },
  {
@@ -27333,8 +27468,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.47,
-   "abn5": 3.78,
-   "last": "2026-12-01"
+   "abn5": 3.06,
+   "last": "2026-11-30"
   }
  },
  {
@@ -27365,8 +27500,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.47,
-   "abn5": 3.78,
-   "last": "2026-12-01"
+   "abn5": 3.06,
+   "last": "2026-11-30"
   }
  },
  {
@@ -27615,8 +27750,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.47,
-   "abn5": 3.78,
-   "last": "2026-12-01"
+   "abn5": 3.06,
+   "last": "2026-11-30"
   }
  },
  {
@@ -27647,8 +27782,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.47,
-   "abn5": 3.78,
-   "last": "2026-12-01"
+   "abn5": 3.06,
+   "last": "2026-11-30"
   }
  },
  {
@@ -27679,8 +27814,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.47,
-   "abn5": 3.78,
-   "last": "2026-12-01"
+   "abn5": 3.06,
+   "last": "2026-11-30"
   }
  },
  {
@@ -27711,8 +27846,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.47,
-   "abn5": 3.78,
-   "last": "2026-12-01"
+   "abn5": 3.06,
+   "last": "2026-11-30"
   }
  },
  {
@@ -27743,8 +27878,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.47,
-   "abn5": 3.78,
-   "last": "2026-12-01"
+   "abn5": 3.06,
+   "last": "2026-11-30"
   }
  },
  {
@@ -27775,8 +27910,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.47,
-   "abn5": 3.78,
-   "last": "2026-12-01"
+   "abn5": 3.06,
+   "last": "2026-11-30"
   }
  },
  {
@@ -27972,8 +28107,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.47,
-   "abn5": 3.78,
-   "last": "2026-12-01"
+   "abn5": 3.06,
+   "last": "2026-11-30"
   }
  },
  {
@@ -28004,8 +28139,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.47,
-   "abn5": 3.78,
-   "last": "2026-12-01"
+   "abn5": 3.06,
+   "last": "2026-11-30"
   }
  },
  {
@@ -28038,8 +28173,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.47,
-   "abn5": 3.78,
-   "last": "2026-12-01"
+   "abn5": 3.06,
+   "last": "2026-11-30"
   }
  },
  {
@@ -28186,8 +28321,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.47,
-   "abn5": 3.78,
-   "last": "2026-12-01"
+   "abn5": 3.06,
+   "last": "2026-11-30"
   }
  },
  {
@@ -28376,8 +28511,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.22,
-   "abn5": -3.83,
-   "last": "2026-12-01"
+   "abn5": -3.42,
+   "last": "2026-11-30"
   }
  },
  {
@@ -28784,8 +28919,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.47,
-   "abn5": 3.78,
-   "last": "2026-12-01"
+   "abn5": 3.06,
+   "last": "2026-11-30"
   }
  },
  {
@@ -30710,12 +30845,12 @@
   "snippet": "PT Abadi Nusantara Hijau Investama Tbk (PACK) Salurkan Pinjaman Rp424,83 Miliar ke Anak Usaha.  PT Abadi Nusantara Hijau Investama Tbk (PACK) Salurkan Pinjaman Rp424,83 Miliar ke Anak Usaha &nbsp;&nbsp; PintarSaham",
   "corroboration": 1,
   "response": null,
-  "score": 12,
+  "score": 27,
   "outcome": null,
   "anomali": {
    "vol_z": -0.67,
-   "abn5": -3.29,
-   "last": "2026-12-01"
+   "abn5": -8.13,
+   "last": "2026-11-30"
   }
  },
  {
@@ -31382,8 +31517,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.04,
-   "abn5": 0.88,
-   "last": "2026-12-01"
+   "abn5": 2.04,
+   "last": "2026-11-30"
   }
  },
  {
@@ -32371,8 +32506,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.04,
-   "abn5": 0.88,
-   "last": "2026-12-01"
+   "abn5": 2.04,
+   "last": "2026-11-30"
   }
  },
  {
@@ -38386,8 +38521,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.22,
-   "abn5": -3.83,
-   "last": "2026-12-01"
+   "abn5": -3.42,
+   "last": "2026-11-30"
   }
  },
  {
@@ -39106,8 +39241,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.22,
-   "abn5": -3.83,
-   "last": "2026-12-01"
+   "abn5": -3.42,
+   "last": "2026-11-30"
   }
  },
  {
@@ -39141,8 +39276,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.22,
-   "abn5": -3.83,
-   "last": "2026-12-01"
+   "abn5": -3.42,
+   "last": "2026-11-30"
   }
  },
  {
@@ -39370,8 +39505,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.22,
-   "abn5": -3.83,
-   "last": "2026-12-01"
+   "abn5": -3.42,
+   "last": "2026-11-30"
   }
  },
  {
@@ -39460,8 +39595,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.22,
-   "abn5": -3.83,
-   "last": "2026-12-01"
+   "abn5": -3.42,
+   "last": "2026-11-30"
   }
  },
  {
@@ -39612,8 +39747,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.22,
-   "abn5": -3.83,
-   "last": "2026-12-01"
+   "abn5": -3.42,
+   "last": "2026-11-30"
   }
  },
  {
@@ -41116,8 +41251,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.04,
-   "abn5": 0.88,
-   "last": "2026-12-01"
+   "abn5": 2.04,
+   "last": "2026-11-30"
   }
  },
  {
@@ -44214,8 +44349,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.04,
-   "abn5": 0.88,
-   "last": "2026-12-01"
+   "abn5": 2.04,
+   "last": "2026-11-30"
   }
  },
  {
@@ -48255,12 +48390,12 @@
   "snippet": "Merdeka Battery (MBMA) Gelar Private Placement, Siap Terbitkan 10,8 Miliar Saham.  Merdeka Battery (MBMA) Gelar Private Placement, Siap Terbitkan 10,8 Miliar Saham &nbsp;&nbsp; IDX Channel",
   "corroboration": 4,
   "response": null,
-  "score": 34,
+  "score": 19,
   "outcome": null,
   "anomali": {
    "vol_z": 0.28,
-   "abn5": 9.98,
-   "last": "2026-12-01"
+   "abn5": -1.75,
+   "last": "2026-11-30"
   }
  },
  {
@@ -51038,12 +51173,12 @@
   "snippet": "Merdeka Battery (MBMA) Meminta Restu untuk Gelar Private Placement.  Merdeka Battery (MBMA) Meminta Restu untuk Gelar Private Placement &nbsp;&nbsp; investor.id",
   "corroboration": 4,
   "response": null,
-  "score": 31,
+  "score": 16,
   "outcome": null,
   "anomali": {
    "vol_z": 0.28,
-   "abn5": 9.98,
-   "last": "2026-12-01"
+   "abn5": -1.75,
+   "last": "2026-11-30"
   }
  },
  {
@@ -52467,12 +52602,12 @@
   "snippet": "Merdeka Battery (MBMA) Gelar Private Placement, Bakal Terbitkan 10,8 Miliar Saham.  Merdeka Battery (MBMA) Gelar Private Placement, Bakal Terbitkan 10,8 Miliar Saham &nbsp;&nbsp; kontan.co.id",
   "corroboration": 4,
   "response": null,
-  "score": 40,
+  "score": 25,
   "outcome": null,
   "anomali": {
    "vol_z": 0.28,
-   "abn5": 9.98,
-   "last": "2026-12-01"
+   "abn5": -1.75,
+   "last": "2026-11-30"
   }
  },
  {
@@ -52529,12 +52664,12 @@
   "snippet": "Tambah Modal! Merdeka Battery (MBMA) Bakal Private Placement Lagi.  Tambah Modal! Merdeka Battery (MBMA) Bakal Private Placement Lagi &nbsp;&nbsp; Emitennews.com",
   "corroboration": 4,
   "response": null,
-  "score": 34,
+  "score": 19,
   "outcome": null,
   "anomali": {
    "vol_z": 0.28,
-   "abn5": 9.98,
-   "last": "2026-12-01"
+   "abn5": -1.75,
+   "last": "2026-11-30"
   }
  },
  {
@@ -52789,8 +52924,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.04,
-   "abn5": 0.88,
-   "last": "2026-12-01"
+   "abn5": 2.04,
+   "last": "2026-11-30"
   }
  },
  {
@@ -52823,8 +52958,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.04,
-   "abn5": 0.88,
-   "last": "2026-12-01"
+   "abn5": 2.04,
+   "last": "2026-11-30"
   }
  },
  {
@@ -53384,8 +53519,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.04,
-   "abn5": 0.88,
-   "last": "2026-12-01"
+   "abn5": 2.04,
+   "last": "2026-11-30"
   }
  },
  {
@@ -53496,8 +53631,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.04,
-   "abn5": 0.88,
-   "last": "2026-12-01"
+   "abn5": 2.04,
+   "last": "2026-11-30"
   }
  },
  {
@@ -53984,8 +54119,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.31,
-   "abn5": -1.11,
-   "last": "2026-12-01"
+   "abn5": 0.25,
+   "last": "2026-11-30"
   }
  },
  {
@@ -54126,8 +54261,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.04,
-   "abn5": 0.88,
-   "last": "2026-12-01"
+   "abn5": 2.04,
+   "last": "2026-11-30"
   }
  },
  {
@@ -54507,8 +54642,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.04,
-   "abn5": 0.88,
-   "last": "2026-12-01"
+   "abn5": 2.04,
+   "last": "2026-11-30"
   }
  },
  {
@@ -54619,8 +54754,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.31,
-   "abn5": -1.11,
-   "last": "2026-12-01"
+   "abn5": 0.25,
+   "last": "2026-11-30"
   }
  },
  {
@@ -54931,8 +55066,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.31,
-   "abn5": -1.11,
-   "last": "2026-12-01"
+   "abn5": 0.25,
+   "last": "2026-11-30"
   }
  },
  {
@@ -54965,8 +55100,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.31,
-   "abn5": -1.11,
-   "last": "2026-12-01"
+   "abn5": 0.25,
+   "last": "2026-11-30"
   }
  },
  {
@@ -54995,12 +55130,12 @@
   "snippet": "Divestasi Bisnis Menjadi Penopang Unilever Indonesia Tbk (UNVR).  Divestasi Bisnis Menjadi Penopang Unilever Indonesia Tbk (UNVR) &nbsp;&nbsp; KONTAN",
   "corroboration": 1,
   "response": null,
-  "score": 15,
+  "score": 30,
   "outcome": null,
   "anomali": {
    "vol_z": 0.85,
-   "abn5": 2.6,
-   "last": "2026-12-01"
+   "abn5": 8.87,
+   "last": "2026-11-30"
   }
  },
  {
