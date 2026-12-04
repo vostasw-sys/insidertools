@@ -1,5 +1,423 @@
 [
  {
+  "id": "4453068fd794",
+  "title": "BEI Pantau Enam Saham UMA pada 2 September 2026",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSGNEd3hTY0RZdE9MQzNPMmJCWUNIUUN2MU9TYllXbUlwelBHcFJlUEkyU0laWVZhdjRSYU9jWURaYTNaUEc0Y0pnTGhOUnF2cjY3SFBmRUhZN2hlbVJpMlRFUTlRc3BRYXlEMUNEZGdsVTBTSW9pNkxBZkM2RExESll6MUlvQQ?oc=5",
+  "media": "MediaKompeten",
+  "published": "2026-12-04T17:10:00+00:00",
+  "tickers": [],
+  "uma": true,
+  "jenis": [],
+  "asal": [
+   "Regulator (OJK/BEI)"
+  ],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "BEI Pantau Enam Saham UMA pada 2 September 2026.  BEI Pantau Enam Saham UMA pada 2 September 2026 &nbsp;&nbsp; MediaKompeten",
+  "corroboration": 0,
+  "response": null,
+  "score": 41,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "e86544912edb",
+  "title": "Saham NATO Melonjak 59,56 Persen dalam Sepekan",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10bFM0VkdOTUdRQWpSVzZKektKeWoxS29aR1o2M0lWcWMwMWZCMFRZMld5a0tpTC1rVW5iSlFvbl85NUdncUd1d01QVFFtcVZrT2FkU3RROS1ITHZ6Y3E2SWVZdkYwRVc1VUdz?oc=5",
+  "media": "MediaKompeten",
+  "published": "2026-12-04T17:09:00+00:00",
+  "tickers": [],
+  "uma": true,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Saham NATO Melonjak 59,56 Persen dalam Sepekan.  Saham NATO Melonjak 59,56 Persen dalam Sepekan &nbsp;&nbsp; MediaKompeten",
+  "corroboration": 0,
+  "response": null,
+  "score": 41,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "fff83410fdfe",
+  "title": "Wall Street Melemah Saat Saham Nvidia Anjlok 6,8 Persen",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01YWtWb0Qxd3VpYlRjWDlGYUlrZjZxbEZDbHhHTUFUVHpqZHZQU2dzc0doNE1lUEhOeGVydHNPQmdPbGFDNHlvVFpxazlpSE1Sc0d6ZURxRm9pd00?oc=5",
+  "media": "SuaraGarut.ID",
+  "published": "2026-12-04T15:07:32+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [
+   "sumber yang mengetahui"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Wall Street Melemah Saat Saham Nvidia Anjlok 6,8 Persen.  Wall Street Melemah Saat Saham Nvidia Anjlok 6,8 Persen &nbsp;&nbsp; SuaraGarut.ID",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "3621af061779",
+  "title": "Saham Nvidia Anjlok dan Tekan Indeks Wall Street",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zX0dlblVHSlpUSFA4NDNIWUJ0UW1kcjJQVTFqMjBWaUVLbzR5Q0lQaWs5RzhjQWN0QUY1NklHbUhvSkpRZE84bjFPbUg1QTduRTNMVTU3MVlYVU1NOFE?oc=5",
+  "media": "Demokratis.co.id",
+  "published": "2026-12-04T15:05:35+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [
+   "sumber yang mengetahui"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Saham Nvidia Anjlok dan Tekan Indeks Wall Street.  Saham Nvidia Anjlok dan Tekan Indeks Wall Street &nbsp;&nbsp; Demokratis.co.id",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "a82a459190ff",
+  "title": "Wall Street Melemah, Nasdaq dan S&P 500 Merosot Seiring Penurunan Saham Nvidia",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOa190bFgzazlZRzQ0SWJuQThEV3ZpUGlTb2l0RU5oVEtWQWlFZHZ0aUpZVjYwVGxUY05ZVEEyWXJzVk82LUEwLXVRb0J2UlJKOTZTdTJmd0UzcDBlZ3RqZHU3MUZRejRMTVUtWFBIWlVOekc2MndJSjlFRDM5QTE3VDRSXzhRb1JWd3g1M1RIa2l3b0NOM0JIOEhoaHlzZVFxaVotVGlGRlpTUmhGbVFqbUJB0gGqAUFVX3lxTE4zZU4tRjVZTFVxWEk1WTA0RF8tWG05bFd6eHNaSTZEYW0xTHJOb25XUlE0RGlLR0xMUVR1blFmLXZ0X2taTHRfLUU5NXZ4M0RDWjluZGNyMWl4eE9nLU1MeTdhbXEteEdmS3hCVVc4V0Nidkg5ZEI4M0ppYUI2V0pJV1JMLU9HS1I2c1NMV3JBQ3NDWVh1RGU1TGVEWkFHeU44N0dwbWpSY2xB?oc=5",
+  "media": "kontan.co.id",
+  "published": "2026-12-04T14:58:17+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [
+   "sumber yang mengetahui"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Wall Street Melemah, Nasdaq dan S&P 500 Merosot Seiring Penurunan Saham Nvidia.  Wall Street Melemah, Nasdaq dan S&amp;P 500 Merosot Seiring Penurunan Saham Nvidia &nbsp;&nbsp; kontan.co.id",
+  "corroboration": 0,
+  "response": null,
+  "score": 25,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "5ae5daecd4cd",
+  "title": "Klaim Temukan Cadangan Logam Tanah Jarang US$200 Miliar, Bahlil: Kejar Hilirisasi",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMVVnZFJBVFB4cjN5RExKdlY5SG5KdHNZakFTUVB2SnZjY09CamtTRC1vN1MxNk82OVY5Y0swTUxkZk9Pb0dsVEw2VWNncHRlY3dBdmpsV1V2QU4zeGlIVWNTNHhjTXBobmZUM1ZRQk9CUjkzYjhvOHZ1V1hBYmM3a0xoMGZtRzFNV2tSYTl2QXdoTHVkTnJLeHU3Z3ZISlF1eXpZNlJ30gGrAUFVX3lxTE5KSUlreDNpVUUteTJacG5weGxUdHpMZUdoWjlVSG1SRXc1NUg1TGk1TVlFMXJlcGFPTmhvaTRsVUVOamxJZGRzODZrZ1dVYy1Ib0Joc3ZfaGl1NzhSQmtoNlFBM1QtTEo0RGlnT3lQLS1aQjEtYVh1dDg1MnlkcjI0Y3p4UEIxUXNQdXczWkhRZndKOTRaWjROUWJBN18zNk4xT1JmcU5tODRtNA?oc=5",
+  "media": "FORTUNE Indonesia",
+  "published": "2026-12-04T14:33:27+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [],
+  "corp": [
+   "rights issue"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Klaim Temukan Cadangan Logam Tanah Jarang US$200 Miliar, Bahlil: Kejar Hilirisasi.  Klaim Temukan Cadangan Logam Tanah Jarang US$200 Miliar, Bahlil: Kejar Hilirisasi &nbsp;&nbsp; FORTUNE Indonesia",
+  "corroboration": 0,
+  "response": null,
+  "score": 6,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "b3a04ea4dbf7",
+  "title": "Emas Pulih di Atas US$3.700 setelah Data Nonfarm Payrolls AS yang Mengecewakan",
+  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSGNHRmFMcDBxUlVwNEZRa19IWEc2bUxidWZnMjduaDdxaGV0Vm9zY0xfb0xfUXJsRmNwS3c0ZGExcU9Ca3hoRXhOSWFEaWNoYS0tLWZtV1NoMG5mVVNQU182dHNhNDFLdnB0VlhXS040WHBNb3A5TEZHaHRMVlRKbkE2SUY3YmRyOWNSdGFVd3dwRUZOcHpRZ056MXBrSU5BSjg4cUtXQUZVNW1POFRFc19raE9iRWRwb2p4OGxXZUlvbk9rSEotTFM2OC1oNG5LSmVBSkxoYjR2ckhTRXVvaXhtTmNObjg2LXdR?oc=5",
+  "media": "FXStreet",
+  "published": "2026-12-04T14:11:47+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [
+   "mengincar"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Emas Pulih di Atas US$3.700 setelah Data Nonfarm Payrolls AS yang Mengecewakan.  Emas Pulih di Atas US$3.700 setelah Data Nonfarm Payrolls AS yang Mengecewakan &nbsp;&nbsp; FXStreet",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "48ce04f840a5",
+  "title": "Mengapa saham Farmland Partners melonjak hari ini?",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYkkzU3V4MW1uTk13aDdEN0dVcVNmM0RRa1Q3al9UUWpLQlNaRUxqZ054MEtodVluc1JNRWdFRC02NUxxd0cydWppOVlsV1BoclBoRGV3QTJ1ZndHaWRJWGs2ZGlpWjdGUjZLUnYxc0hIZDYwUUdLYWZXZC1DNVVieDc0RUU2dWRHMVhEVVByaGc0LUVxckpDYWJZN1NMVWlDaVBUdDNvbXh6VU5uQ2RV?oc=5",
+  "media": "Investing.com Indonesia",
+  "published": "2026-12-04T14:04:07+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [
+   "sedang menjajaki"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Mengapa saham Farmland Partners melonjak hari ini?.  Mengapa saham Farmland Partners melonjak hari ini? &nbsp;&nbsp; Investing.com Indonesia",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "aac03584d70f",
+  "title": "BEI Rilis Daftar Terbaru Saham HSC: AUTO, DGIK, NSSS Masuk",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV05lZXN3bmlVbEhLUlphb0Z6V1pNRUtpejRXMTRHZkI5STBJdW1NdlBvNU1PbTJzQVVvbmVweDBXQ1drZWdkQ1ZYaHEzMWswSS15QkdSR21xTkJyOGhEOEZRQzhORHBFbGFKbThpa0N2NUVzNkFKSGwwYjlHX3hWTE16TWxRamdJSGpVa0NOdTNabGQxdjMwWFYxUHotT18wLXZLZlhkajg?oc=5",
+  "media": "Validnews",
+  "published": "2026-12-04T13:56:00+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [
+   "Regulator (OJK/BEI)"
+  ],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [],
+  "corp": [
+   "tender offer"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "BEI Rilis Daftar Terbaru Saham HSC: AUTO, DGIK, NSSS Masuk.  BEI Rilis Daftar Terbaru Saham HSC: AUTO, DGIK, NSSS Masuk &nbsp;&nbsp; Validnews",
+  "corroboration": 0,
+  "response": null,
+  "score": 6,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "4ff257a6ceee",
+  "title": "Saham neocloud melemah di pra-pasar setelah lap...",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSGlEU2FDT21ISlpaRno3NDRhNU5QX255ZXNralR6b0JvRV9IRUJLOElCWmpLeGp6a2VYX1RGRm1wamhoMXF5dEZJbHdmZkpReDd3S2xHc1Zzb0pacmJrZzlKSVJnY0l2MGR4aWlrcjlWcV9ZYk1lbFRlYzNIYTM0SEt0QnV6VEJaQU5Jbm9JT0VnWHpUV0dNYWRoMnYwMUl2SmFJTkpjT1lYRC1n?oc=5",
+  "media": "Pluang",
+  "published": "2026-12-04T13:24:00+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [
+   "menurut sumber"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Saham neocloud melemah di pra-pasar setelah lap....  Saham neocloud melemah di pra-pasar setelah lap... &nbsp;&nbsp; Pluang",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "6a7bde8dcc35",
+  "title": "Saham IBM: Aksi ambil untung berpotensi memicu koreksi ke $265",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbnZsdmxqVjNJRHE4WDJEQzh0dzZhSUM3MVZOc3JxNzdtVXJQSm04WEE1TVNKS25XUERoMWdpeE95NmNaRnFHNThOMENpVmZUdERQZWRwMU1tbUVTUlRZc2VxVXo3MmJyd01nLXgzeWZZUF9KMVhCa09iUHpLQm9zOTRtdw?oc=5",
+  "media": "Traders Union",
+  "published": "2026-12-04T12:00:52+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [
+   "mengincar"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Saham IBM: Aksi ambil untung berpotensi memicu koreksi ke $265.  Saham IBM: Aksi ambil untung berpotensi memicu koreksi ke $265 &nbsp;&nbsp; Traders Union",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "c203fe458ad6",
+  "title": "Momentum bearish menghadapi zona support saat Chainlink mengincar peluang pemulihan: prediksi mingguan",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYmMwU0pURUxyUmFCbDRQZDZsRGNxMG1rWFZfdl92UUpMUzNjZm0teTViWjV2UWJnd3BsallWVFlWQ24tZ3Jya09pam5uQndTTkRPVFY0Zmo0cmZqSnBEajR6SjRtVV9WTXBzZ2JIU29COXRNUWRVT05tZ1NzWEJ6RmVFV0VscTlCeTA4WWFsVl93cEpsdm44M0ZCcVRHVXJBN1Eta1l6Ui0wS0E?oc=5",
+  "media": "Traders Union",
+  "published": "2026-12-04T11:56:44+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [
+   "mengincar"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Momentum bearish menghadapi zona support saat Chainlink mengincar peluang pemulihan: prediksi mingguan.  Momentum bearish menghadapi zona support saat Chainlink mengincar peluang pemulihan: prediksi mingguan &nbsp;&nbsp; Traders Union",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "a8d540653310",
+  "title": "Emiten Hotel dan Pariwisata Berpeluang Raup Momentum Nataru 2026",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxb0tua2h3RlI2TmxoRDItQnNaaFpnNGtPRUg3M2VuMm9yazB6OHNwV0tTM0JIcm1KNjRkMTJ3dnZJQnN3V05nUGpYdUNpMWh4dThjUjNVN2EwWlhzaDZyVVE3OFRNM3hwcWo2SzM4dldxVDdpaHc?oc=5",
+  "media": "MediaKompeten",
+  "published": "2026-12-04T11:34:01+00:00",
+  "tickers": [],
+  "uma": true,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Emiten Hotel dan Pariwisata Berpeluang Raup Momentum Nataru 2026.  Emiten Hotel dan Pariwisata Berpeluang Raup Momentum Nataru 2026 &nbsp;&nbsp; MediaKompeten",
+  "corroboration": 0,
+  "response": null,
+  "score": 41,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "0b75eee42007",
+  "title": "Membawa Cerita Indonesia ke Panggung Dunia, Visi Winston Utomo untuk Industri Kreatif",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU2RVdGpuMEoycHJJT2hXZFJaUGJfWFF0VzJEc2N1Y3d5dG9mLW1wUlNTY3RtbzBNSnZxNy1tUGl5OF9fWDRMZFpTaC1ZWVo2VXZYTEtGdEhMR1had01sMzJJUDJQRVhFdGJmY1hPcUNXRWRvQU1DOGhmdEs5U0NUN3p3eFJIR0NYM18zbmhoTGxiM2R5ZE10dnpUcWNWSEV0SlJTbFlBLTZCVGtIWXZTTXhzQWZJUExmWXfSAb8BQVVfeXFMTzBnYUtmbEQwT0c3WGZrUVA1NXdWX0xlaGF1RXZqVG81LXZzaE94bGh2UDRjN090M3ZYemd6QWM0V1JHek41YVctdDdkdE8zdUNfY0hhcFVtZEk0ejl0QmRfb05iOTNtaV90WjIzNGp2a2RxUHZYRFpaRll3UjVrQ2p3b3laUmx3TktfRVhVb2Q1TFNQOHpjV29XcXJhZTl4WFhhWHVQSENOcUgwUTY2VEJzajQ2RThYUGROY25IeUU?oc=5",
+  "media": "FORTUNE Indonesia",
+  "published": "2026-12-04T11:00:00+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [],
+  "corp": [
+   "private placement"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Membawa Cerita Indonesia ke Panggung Dunia, Visi Winston Utomo untuk Industri Kreatif.  Membawa Cerita Indonesia ke Panggung Dunia, Visi Winston Utomo untuk Industri Kreatif &nbsp;&nbsp; FORTUNE Indonesia",
+  "corroboration": 0,
+  "response": null,
+  "score": 6,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "e436b77c8ae8",
+  "title": "Emas Anjlok Menjelang Nonfarm Payrolls AS di Tengah Anjloknya Saham Teknologi dan Reli Dolar AS |",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BOFNJWDhsS2l6enNpWHBYbHhnUVYtOTZQOHJ2ZUhDdk45X1lYTVNKMFQzSi05VFJsNUJENXNjZWtxZkp2bm9vQ3hBTWE1TFBnU3dF?oc=5",
+  "media": "شبكة تواصل الإخبارية",
+  "published": "2026-12-04T10:52:45+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [
+   "mengincar"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Emas Anjlok Menjelang Nonfarm Payrolls AS di Tengah Anjloknya Saham Teknologi dan Reli Dolar AS |.  Emas Anjlok Menjelang Nonfarm Payrolls AS di Tengah Anjloknya Saham Teknologi dan Reli Dolar AS | &nbsp;&nbsp; شبكة تواصل الإخبارية",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "47712ce47252",
+  "title": "Tesla dan SpaceX Milik Elon Musk Dikabarkan Mau Merger, Apa Tujuannya?",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObVpOa0owMVN2RkVWNm1mTDROUHhXMEpGOWdtZ1JPTjFjbUhhUUtQU2hJOVZaODFRTHVvN01MdmR6aHNtSTRYYzhVR0d5VnAycnp3WHpkY3FIVHd2dktmcnZBU3FJeXdZX05SSkxuRzBENkpBSVcyekVTdUdVTEZqVDFCSzNiaGpqREdjbGVQLTBwSXhGbVBGYXB6NzBOekxwTllfT1JHOTd5elFaTDdxTGd3dw?oc=5",
+  "media": "Informasi.com",
+  "published": "2026-12-04T10:45:00+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [
+   "M&A"
+  ],
+  "asal": [],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [
+   "tengah menjajaki"
+  ],
+  "corp": [
+   "merger"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Tesla dan SpaceX Milik Elon Musk Dikabarkan Mau Merger, Apa Tujuannya?.  Tesla dan SpaceX Milik Elon Musk Dikabarkan Mau Merger, Apa Tujuannya? &nbsp;&nbsp; Informasi.com",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
   "id": "0660b4f40fac",
   "title": "OpenAI Meleset dari Target Pendapatan dan Guncang Saham AI",
   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85WnRPTjY2N0JMbWJMbGdZUGI2Nnl2ajV3QTZVc1QwdHA4OXQ3NEZReXQ2anl4VnY3d3VBTVJkN0NiaVp3VkxzdEpvd2ZEdW1GMzhGc2xjcTdCVUtlNDRRb3ZCQzNmN21NdEtnVUlFZDZ1QQ?oc=5",
@@ -125,6 +543,60 @@
   "schedule": false,
   "party": false,
   "snippet": "Dolar AS Menggila, Ini Strategi Menyerok Cuan dari Saham Tambang.  Dolar AS Menggila, Ini Strategi Menyerok Cuan dari Saham Tambang &nbsp;&nbsp; investor.id",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "4663c116c5f7",
+  "title": "Lima Emiten Bagikan Dividen Interim Lebih dari Rp 10 Triliun",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9jTzl3R2R2QXdka1d2WVhoVU05LW1PRmRiRW9WWGRkQU12NGkySlFqdXU2SWNLMTBmbWpmUnh1eEZnVFBNUEIxOWwzd2lDZ21vakNydk1tRW45Y2FoOU43aGxMZHBjUlNoeXJqR1pB?oc=5",
+  "media": "Demokratis.co.id",
+  "published": "2026-12-04T08:16:47+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [],
+  "corp": [
+   "buyback"
+  ],
+  "stance": null,
+  "value_bn": 10000.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Lima Emiten Bagikan Dividen Interim Lebih dari Rp 10 Triliun.  Lima Emiten Bagikan Dividen Interim Lebih dari Rp 10 Triliun &nbsp;&nbsp; Demokratis.co.id",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "3fcf4a8d36b1",
+  "title": "5 Emiten Prajogo Pangestu Buyback Saham Rp2 Triliun, Ini Rincian dan Perkembangannya",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUWNuVkhKM2IwSFRwQ09SUHZFQUZBc3VRWVJabGZrOUFFckVzckFhWnQ0MWFMRVZHWWg3REw2ZzVvLXZ1bFhaYnoydEt0MTJYMDRWTmc4RVVjdXExQS11VnBDdFpKZTF0dXVaSG03LWZ4UzI0VGJCZDlBNDFsXzlFTDdvQTVTbktvNm5nLXJNdzJKcXlfaXpvUTZSeXNYTVIxN0ViSGtrdw?oc=5",
+  "media": "Bewara",
+  "published": "2026-12-04T08:14:01+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [
+   "Pembelian/penjualan besar"
+  ],
+  "asal": [],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [],
+  "corp": [
+   "buyback"
+  ],
+  "stance": null,
+  "value_bn": 2000.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "5 Emiten Prajogo Pangestu Buyback Saham Rp2 Triliun, Ini Rincian dan Perkembangannya.  5 Emiten Prajogo Pangestu Buyback Saham Rp2 Triliun, Ini Rincian dan Perkembangannya &nbsp;&nbsp; Bewara",
   "corroboration": 0,
   "response": null,
   "score": 16,
@@ -297,14 +769,66 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.09,
-   "abn5": 11.9,
-   "last": "2026-12-04"
+   "abn5": 11.37,
+   "last": "2026-12-03"
   }
+ },
+ {
+  "id": "172bb2fa52b8",
+  "title": "Lima Emiten Siapkan Dividen Interim hingga Rp 6,44 Triliun",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90aERXcTlVeTlDdEhQSGFaVHFCZnNFRjdPZUxOVDZFYV9lbzJpYzc0Yy1VN2hsVFV4LVNSa0VjSk81aTVxZ2JkUVhRWVRHS3Y5VUhvbHNlU1hqWjBaQ0ZOSW1Od1B0cVE4?oc=5",
+  "media": "Lensa Hukum",
+  "published": "2026-12-04T06:30:07+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [],
+  "corp": [
+   "buyback"
+  ],
+  "stance": null,
+  "value_bn": 6440.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Lima Emiten Siapkan Dividen Interim hingga Rp 6,44 Triliun.  Lima Emiten Siapkan Dividen Interim hingga Rp 6,44 Triliun &nbsp;&nbsp; Lensa Hukum",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "da6caeb3cea0",
+  "title": "Lima Emiten Siapkan Dividen Interim hingga Rp 6,44 Triliun",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SUy1fVUNwRzdVYkZDTWZBbXFRc2kxVnAyeVJMaUVqQnNZRHk0Uk5OV19pRVcweG1wOGFYajhTY0JxeThYYmlLcXgyN2paRnNhdjhVUWtXM0Z1dmtqOXpPTWZB?oc=5",
+  "media": "cwibc.co.id",
+  "published": "2026-12-04T06:23:11+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [],
+  "corp": [
+   "buyback"
+  ],
+  "stance": null,
+  "value_bn": 6440.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Lima Emiten Siapkan Dividen Interim hingga Rp 6,44 Triliun.  Lima Emiten Siapkan Dividen Interim hingga Rp 6,44 Triliun &nbsp;&nbsp; cwibc.co.id",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
  },
  {
   "id": "5a9d217d78ac",
   "title": "Saham FUTR Terbang Terus, Performa Mingguan Tembus 89,52 Persen! Apa yang Dinantikan Investor? - Sinar Harapan",
-  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeS02M2JsSlZudV9ETkVfMF9oNVF0WHJJcjYycFdkUVFZT3Rvb3JyaTE1Wms2SWhhMldvbVFySk5pT3RjQzFLOHJWLTlCcExBWms1dmxORWRDZjdKQzNTUWtXN1RObm5sSUdRZUphMTV0OTRmZzkxNHdQYnRLLUlxak9LbWZPNW5UTE1FUTRNX2hlUTB3V3htUHhpR1JmVnNhOTkwTkRHMFdzYVJTeEZVQmJ5NXB4bE93VHl3d0xQd2d4OFhvLUdnR0VsQ2VwWUNsV3FKSdIB2gFBVV95cUxNZDNidF9ScWxfRWo3alFzLUdvSUdKSS1wWExsNW44bmZHUjB6U0VSS3A0U3FNMVI3Yml1VmU2Z3pVb0tWdDNXSHU0cnZfaHJaOUJtMUxrLVFoN2M5a3FMZUdhcHlaQVl5c0UxdTZVbUt3Zm9vU2VXVzZ1LTZhR0xBUUtPM1d5Z0hFeGl2LTBDNXBKMFJxQURKZFNjaW5qRkZVNXdzQlNUMVBUOXkzSzQtaktUTHhGRXIxTE16Q3JMRm5mTTR4RGlkWXF6YXI2NXZ1WGZXWmtaUXRfZw?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNd2pscTM5YW5haEdZS2owQkc2TDlURk42U1c3Uk1EMzgwWTFUQ19RMDk2V0pWbE1oSUtwaWFoTkUwUlV3X200QzNoaVRGUGJ3V0NLVUxCX1VpZXdfTW5VWlhibm83bUc1eDBRSW83Z3pHbG9KWlpHOGNIS2lGbE5FYTRVdC1TYUlGSzJLYVo2RDZHV0lUVU40UnNvMVpNcUhkN1dGQmFHU1NQcEM3Z1dLX2VDRDd1eUgtcUptZ05WaVJseTU0T2ZMWXhvUVZRbHV5dFpOT2wxR3pyQTNRNGfSAeMBQVVfeXFMT01XeDZhYUhPVVdtZ0ozdEdBZWg5dUQ3b0hLdFR6dFNmMEc3aktUS0prM2RDazBxWFV4YjkyQXoxX1YyR1dBNmNqNHJ5bVpkT1dGN2tfUEJ3ckZ5YTh6UlFNTjk2cWxSQ21PWUdUZDAydXRzWXZ0WHNpVE9ZeW1HenRRRG9jYmRubUtmM01kaFlNWGdyc0JGYUVBRGJUVFRpZ1U3UnJoVHkzWG1ZM3FIeXp3U0Y1N1lsdUpHN0NUdWN2ajR3LUV2VWdDQ2YwallYN1VmZDhzS3lNdDA5REJlRWRaY0k?oc=5",
   "media": "Sinar Harapan",
   "published": "2026-12-04T05:40:40+00:00",
   "tickers": [],
@@ -312,10 +836,10 @@
   "jenis": [],
   "asal": [],
   "first_seen": "2026-12-04T09:52:04.463077+00:00",
-  "anon": [
-   "tengah menjajaki"
+  "anon": [],
+  "corp": [
+   "buyback"
   ],
-  "corp": [],
   "stance": null,
   "value_bn": 0.0,
   "schedule": false,
@@ -323,7 +847,33 @@
   "snippet": "Saham FUTR Terbang Terus, Performa Mingguan Tembus 89,52 Persen! Apa yang Dinantikan Investor? - Sinar Harapan.  Saham FUTR Terbang Terus, Performa Mingguan Tembus 89,52 Persen! Apa yang Dinantikan Investor? - Sinar Harapan &nbsp;&nbsp; Sinar Harapan",
   "corroboration": 0,
   "response": null,
-  "score": 16,
+  "score": 6,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "8e8bf4ec8ed6",
+  "title": "KEK Pariwisata Catat Investasi Rp20,4 Triliun hingga Kuartal III 2026",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jUGRlUloySDRCYXNtRXI2Mm8wQ1YteE95c0tSZTFyQV9JcFJOczY3UGdZZjRKcWlSVjlqYzR0Zk1Sd09CNVNJal9EckR3VWkwUzQtVTE2WmM1d2JuazNtOWhmVkZocTY3VXhWSjFwaTZSZG9iajFWdEgwMjfSAYIBQVVfeXFMTkRxZFV6Ukp4Wm84LWV6aGxWUzhQYU83ek5OQV9tNTRuNm1PT3R6RFQ5ZHN3SWh4TEdxVk9EOVN1bEN6dF9nODNwVFFYa2tjZFVjeVk2RXpUcGlZeWkxSVg1b2l6SURZNVowTlFKc3pTZWlEb3N3RmZTbGtjRVNSdTdxQQ?oc=5",
+  "media": "FORTUNE Indonesia",
+  "published": "2026-12-04T05:37:59+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [],
+  "corp": [
+   "rights issue"
+  ],
+  "stance": null,
+  "value_bn": 20400.0,
+  "schedule": true,
+  "party": false,
+  "snippet": "KEK Pariwisata Catat Investasi Rp20,4 Triliun hingga Kuartal III 2026.  KEK Pariwisata Catat Investasi Rp20,4 Triliun hingga Kuartal III 2026 &nbsp;&nbsp; FORTUNE Indonesia",
+  "corroboration": 0,
+  "response": null,
+  "score": 21,
   "outcome": null,
   "anomali": null
  },
@@ -435,8 +985,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.1,
-   "abn5": -1.35,
-   "last": "2026-12-04"
+   "abn5": -3.59,
+   "last": "2026-12-03"
   }
  },
  {
@@ -466,6 +1016,32 @@
   "anomali": null
  },
  {
+  "id": "2981b2e50b4c",
+  "title": "Tarif Trump Digugat, Importir Tuntut Refund Rp570 Triliun",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQVJIaHJDcGRKV3o0MEp2OWoyVXo5OG5qN3BHX01HenJnSXNvOEdBenR3RTlEMWNoNHpFSWx0MWNFX0QtRjd6M2JoTFJaZFlmbjFHczgzZC1pVUNWZGg2T0pQX3JxOGxkZmFEbDI5QXZ6aW9UcVgwdlo2SzFmTnpodlRhaDM?oc=5",
+  "media": "Gotrade",
+  "published": "2026-12-04T04:18:00+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [
+   "menurut sumber"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 570000.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Tarif Trump Digugat, Importir Tuntut Refund Rp570 Triliun.  Tarif Trump Digugat, Importir Tuntut Refund Rp570 Triliun &nbsp;&nbsp; Gotrade",
+  "corroboration": 0,
+  "response": null,
+  "score": 26,
+  "outcome": null,
+  "anomali": null
+ },
+ {
   "id": "34a49eef7eb7",
   "title": "Merger Tesla SpaceX Belum Disepakati, Apa Dampaknya ke TSLA?",
   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41YlBlNmVLem1ZTkFONzJsS2ZJbURBU3Y4dW91WWZmeTl5U1VUcnc3WnEweUY0clF6eE1KVnNNT3I5WERWTWhRcVhOQjdHSGZsZ0xsSUpzSUZtUVZndmlwOUJBTVFoOFc1cGNHWW1KbUxoTW5XbDFHV2hNRWI?oc=5",
@@ -489,6 +1065,32 @@
   "schedule": false,
   "party": false,
   "snippet": "Merger Tesla SpaceX Belum Disepakati, Apa Dampaknya ke TSLA?.  Merger Tesla SpaceX Belum Disepakati, Apa Dampaknya ke TSLA? &nbsp;&nbsp; Gotrade",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "73a814f73b8c",
+  "title": "Lima Emiten Prajogo Pangestu Serap Saham Rp2,004 Triliun",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNmQ4LTRSeDJLanpZdlFUTloyb2szaWE1RUtSMmJNUHM4Mkh0cFpOTm54eV9vVjl2aVhwU2xkcGQwNUFwdjFseURmN2JSNk9NdXpvU3JRaVc2aGlqY0cwRUNURGRzVFhncHhSSk9OVjFMa2pvazhLeXRhSTVJdjJtZUE3MXUza2c?oc=5",
+  "media": "Demokratis.co.id",
+  "published": "2026-12-04T04:05:54+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [],
+  "corp": [
+   "buyback"
+  ],
+  "stance": null,
+  "value_bn": 2004.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Lima Emiten Prajogo Pangestu Serap Saham Rp2,004 Triliun.  Lima Emiten Prajogo Pangestu Serap Saham Rp2,004 Triliun &nbsp;&nbsp; Demokratis.co.id",
   "corroboration": 0,
   "response": null,
   "score": 16,
@@ -578,6 +1180,38 @@
   "anomali": null
  },
  {
+  "id": "c42c170fb542",
+  "title": "Pegang Saham UNVR? Siap-Siap Cum Date Dividen Pekan Depan - Sinar Harapan",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOTZtRXNIVTRwUkJ0dVVOaFlaVm9HTktQRlIxVnhNQTE0cUhDYndfLVl1RjdxU0F6dlA0LXVuUUNLRmY5Uk53YV9XYThkSXU2Wm5ELUZoaVUtTFdBb0t2RElnNFo2STZIWl9FaEtpcE8zNzR0c0V6dzJXaDVsclYtVGx5VDlycC0xY3RBU0RrdE5TZWVUVW5taXN0Q1BKTTRnRWFoSTRqc9IBrAFBVV95cUxQNG5XbkZ6MUFaQWN0eXdOVW9zQ2M1SkdkQlFJc3hOY29GanBkMkJPVFp5bHBrVmZnSXJqQkZHSENlREdiMk5aajJIMlBncWhGaWFyS19iMzQ1WFc1d3BHa1JKWkRkMno5cDVCTlJzcG90RzJUNjg4NHNuWWhtNFEzSkxKVGc0eS1XZzJhMVNoWjVOSVVET0lBZ3dnWXdjemFyY2hyM3EyRjZTYjd2?oc=5",
+  "media": "Sinar Harapan",
+  "published": "2026-12-04T03:59:38+00:00",
+  "tickers": [
+   "UNVR"
+  ],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [],
+  "corp": [
+   "buyback"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": true,
+  "party": false,
+  "snippet": "Pegang Saham UNVR? Siap-Siap Cum Date Dividen Pekan Depan - Sinar Harapan.  Pegang Saham UNVR? Siap-Siap Cum Date Dividen Pekan Depan - Sinar Harapan &nbsp;&nbsp; Sinar Harapan",
+  "corroboration": 1,
+  "response": null,
+  "score": 11,
+  "outcome": null,
+  "anomali": {
+   "vol_z": 0.17,
+   "abn5": -3.26,
+   "last": "2026-12-03"
+  }
+ },
+ {
   "id": "05d743f340a0",
   "title": "Solusi Bangun Indonesia Ajukan Go Private dan Delisting",
   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBraFNLb0l5UDFPQnltQzR0eXl5Y3lVRXUtaFF5N29aVW9Ld2R6RWZrUnVHaUhqVTFEZTBWZG5HRDltdTYyT1ZDbW9SNVVwYlk5MEQyd21XenJZMVR2WU1LRWxUdWNQVGxVYVVGTk9xNl9Vd3Jj?oc=5",
@@ -637,6 +1271,35 @@
   "anomali": null
  },
  {
+  "id": "6aa8eebaa105",
+  "title": "Ajukan Delisting dan Go Private, Saham SMCB Disuspensi Bursa",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQzNfZ1ZiemZtRFd4ZlRiV1NrMnVHYnBNdW0tclZ2dlhzSmR5R2JLVTNad1VlMWJCbURGaVl6VUR5Nm1qMEF3V2ZsYVJ0TjRLa05nSTJMQ3pzYVJaOW5wSW9MRjV1czVkeGdSU3MtVDJkTjZyNU1hd09qSk9sZVh1MDVWZ0FZbWpvNklCeHI2Z0NDaEhXR1JIVDJqcXg4MXPSAaQBQVVfeXFMUEk4RW14Qi1KWE03WDZkRTM0dVpvVGtwRmhsYURsMzRBb3laYTA4RUJiNWJ4eHEzc0RqWDBwUVRBUW1jaGR2SVFtT205T3ZWVFRneTZueDF0cjQyOE05MmNfSlpaeGJ5N3lwSk5EYUhaYUVEQ0phRC1FYUJ0QXpOd1g4ZmpmbnRJa1ZhQ2ppMHF3LTNlYTN4ajJ1WHgtWWVmTlcyVkU?oc=5",
+  "media": "IDX Channel",
+  "published": "2026-12-04T03:09:00+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [
+   "M&A"
+  ],
+  "asal": [],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [],
+  "corp": [
+   "go private",
+   "delisting"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Ajukan Delisting dan Go Private, Saham SMCB Disuspensi Bursa.  Ajukan Delisting dan Go Private, Saham SMCB Disuspensi Bursa &nbsp;&nbsp; IDX Channel",
+  "corroboration": 0,
+  "response": null,
+  "score": 9,
+  "outcome": null,
+  "anomali": null
+ },
+ {
   "id": "e88b7de8dc55",
   "title": "10 Orang Terkaya di Indonesia Desember 2026, Peringkat Berubah",
   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMnlMOWJaaWZTQUU5emIwMlVaQlR2NEdmcy1BQzduaHJHX2M0Q01yS0ZuTkc0U2Q0Vm5kZ1NpMjI4WjhQUThibGYzX3JZM2pzbXVZY3VxcmdlVThWQkMxWEZmS2gwdU5FUDk5UTFidlhGcjFOVVk0ODVGbWVReFpTeXVLUjZvc3FkNDJjbEw5endWb0s4ZXhFVm92T1VuOFE?oc=5",
@@ -663,9 +1326,39 @@
   "anomali": null
  },
  {
+  "id": "0b427a64d4f7",
+  "title": "Harga Buyback Emas Antam (ANTM) Logam Mulia Jumat Naik Tajam, Emas Dunia (XAUUSD) Melonjak Lebih dari 2 Persen! - Sinar Harapan",
+  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUFJSU0FIWEZ1RkRyN1lVeEp0LTVycVhWOVFpblJjNTRDWk5xallPRG9IRkdENjZlUDVuLXJzV1FoMC1xeDh3dEVHVGxISWRWUS1fNTlPSUVBNGZJSVc2NzZwbEV1RGhFSkxGX3FtcUNPYkxhU0Z2bVhPaEtCUWlDSzVlcU4tSHZSMGs4dklHM3pEb3U2YVNsQ1llbkNnSHBZR1ZsR1dhQ1JLLVFSQy1ZNkJtbkRWdTM3Umc3VWoyd2dtVnZJUDE4djh5Y2NxOEpSUjYxWU9oS3hKMndMbDFDYkN2b05MY3N30gHuAUFVX3lxTFB1SF84NlQ5QWhndU5qNVp1cjF3TXh4bXRTN2JheW5Tb2NZX3RKNDNoTjF6Z1JVSnVfX1J0RU9DTXIyR3VNUW1oZjZuUV90Y1FKRFdid1dfejhWczNydjd3QjBRMVJEMWRWWmlXOWlnZUtEWmsyVUxwbVJWY0dfOXFWQ1B2ZXFJWUZEak4zNFltbFJJVlJEcnNUYTdpbzR2aktnclJ0RHpGM1B5WXZESXYzdFdLejJ3a0ZhVVVrR1BSRUxSUlRlOVJZZV9LejFyMXNTWTl3VU9BWUh5a2FZYWIwWDJGdUg4VHN0THd4cmc?oc=5",
+  "media": "Sinar Harapan",
+  "published": "2026-12-04T02:33:37+00:00",
+  "tickers": [
+   "ANTM"
+  ],
+  "uma": false,
+  "jenis": [
+   "Pembelian/penjualan besar"
+  ],
+  "asal": [],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [],
+  "corp": [
+   "buyback"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Harga Buyback Emas Antam (ANTM) Logam Mulia Jumat Naik Tajam, Emas Dunia (XAUUSD) Melonjak Lebih dari 2 Persen! - Sinar Harapan.  Harga Buyback Emas Antam (ANTM) Logam Mulia Jumat Naik Tajam, Emas Dunia (XAUUSD) Melonjak Lebih dari 2 Persen! - Sinar Harapan &nbsp;&nbsp; Sinar Harapan",
+  "corroboration": 3,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
   "id": "56e3a12159bc",
   "title": "Divestasi Bisnis Makanan, UNVR Sodorkan ini",
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMVWhVVWVUbUhTLWN1YTRET245MF80dWlnS2E5VnlkdGRRRUIxZkZZalhuVjZHSjcxRW1WUl80UGRWWFBNMVE4XzY0cURHTlVUTk9FdmwzS3BsemNQZ2JkSTJGN3NnWnpJSXJMUEFNdENCUlNRdm16czZvMmdTcFk?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lWFp3ZVNxZVRuQkpUYUh2QTBMalkzUk1EVnR3em1wdjNiNmxNZTI2MzRLRVp3cmx3eXdoOXBzRy0yWXF4S2dHTkxobTZnbU8wY3Y0RHZMZEd1bVNBLTVpT3FNTy1ZNGtTWGg0NFE0c21VdGhDblFHRTVB?oc=5",
   "media": "Emitennews.com",
   "published": "2026-12-04T02:09:00+00:00",
   "tickers": [
@@ -692,9 +1385,35 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.17,
-   "abn5": -1.35,
-   "last": "2026-12-04"
+   "abn5": -3.26,
+   "last": "2026-12-03"
   }
+ },
+ {
+  "id": "97b37bb60246",
+  "title": "Cisco dan OpenAI Kembangkan Shirudo, Incar Pasar Keamanan Siber Berbasis AI",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV3VBYk5uLW5yRUs0TFpRZ2l0U1R3MHBTMU9JYlYtMDhTdW8wZlNISmtKSFlMNWg4WXViTkxKQTRxZTlEMERpMUJkVS0tSGZDSEpxOTViUnRXZVRPRl9GREF0MDNVMURiRGVPZHNieC12Z3ZKZERlbExScmNqelZudUJQOFhjRGxPUng2MWF3b0vSAZYBQVVfeXFMTUhlc1R1NnpyS3ZuMlVwSHFEVG9VbDdEQ193OTNSTktFeEMtMFAtNE9sQm1ObjhNLXFFRnlpOGVYMkktVHNycVFfdVMwOEEtbTdjZEllSDRBRHBiSnNqSnJ3SEpxRW1EaUxzb3NKS0todWU3UjZ6MTlBeDdsTUwzRWxmYndSLXZCX1BFd3c0NTFGOWtnRE1R?oc=5",
+  "media": "FORTUNE Indonesia",
+  "published": "2026-12-04T01:32:16+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [],
+  "corp": [
+   "rights issue"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Cisco dan OpenAI Kembangkan Shirudo, Incar Pasar Keamanan Siber Berbasis AI.  Cisco dan OpenAI Kembangkan Shirudo, Incar Pasar Keamanan Siber Berbasis AI &nbsp;&nbsp; FORTUNE Indonesia",
+  "corroboration": 0,
+  "response": null,
+  "score": 6,
+  "outcome": null,
+  "anomali": null
  },
  {
   "id": "4611aaa13659",
@@ -807,6 +1526,32 @@
   "corroboration": 0,
   "response": null,
   "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "f402d9b1643d",
+  "title": "BSI Punya Peluang Kembali ke Indeks Syariah? Ini Syarat yang Harus Dipenuhi! - Ruang Harian",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaWZVUThUVVU1SFNyMk9xQ05HcDd3TUV4bDh5UEFhdS15azdnT1JHTmdUbDB3UXhzNTNWalY5eXRhX00wWXBFdUdXb09rZWVtcmticUlLa2l1dXhsVWs2YndPQkVoQ1oxbGdPWUVBR2RLUWs2YzFUSVRFTWRTaFZtSVFLQ0R6c3lEYjRhSGxCMHZfRlB4bU9DOGJRc2hSSDVST3RjT3RFZ2ZTaEZ2elFZdUpoQXFMQ29sTGVKX3lCMnJieTZn0gHEAUFVX3lxTE5pZlVROFRVVTVIU3IyT3FDTkdwN3dNRXhsOHlQQWF1LXlrN2dPUkdOZ1RsMHdReHM1M1ZqVjl5dGFfTTBZcEV1R1dvT2tlZW1ya2JxSUtraXV1eGxVazZid09CRWhDWjFsZ09ZRUFHZEtRazZjMVRJVEVNZFNoVm1JUUtDRHpzeURiNGFIbEIwdl9GUHhtT0M4YlFzaFJINVJPdGNPdEVnZlNoRnZ6UVl1SmhBcUxDb2xMZUpfeUIycmJ5Nmc?oc=5",
+  "media": "Ruang Harian",
+  "published": "2026-12-04T00:44:00+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [],
+  "corp": [
+   "rights issue"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "BSI Punya Peluang Kembali ke Indeks Syariah? Ini Syarat yang Harus Dipenuhi! - Ruang Harian.  BSI Punya Peluang Kembali ke Indeks Syariah? Ini Syarat yang Harus Dipenuhi! - Ruang Harian &nbsp;&nbsp; Ruang Harian",
+  "corroboration": 0,
+  "response": null,
+  "score": 6,
   "outcome": null,
   "anomali": null
  },
@@ -1254,6 +1999,32 @@
   "anomali": null
  },
  {
+  "id": "6fdb625f4743",
+  "title": "Usai kesepakatan hingga US$460 juta dengan Hut 8, ABTC mencari lokasi baru untuk mesin penambangan Bitcoin.",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeDlab0FySndiUkhxemRTZlVLbWlWNXBOdENkejZEbmZjR2dvS1p1YVVDTVVEWjRzUkVDRzZkREpHNWdRZ01QRHRpbk41anp2Q3VTeFhLTm1MemdZM29JU2lkQlgxakhTV2ZaTTdpNlFUZlhLSGxnNTcxaVVPZWUzMERHa19jSmd2ZXE0YUV3?oc=5",
+  "media": "Pluang",
+  "published": "2026-12-03T15:08:00+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [
+   "tengah menjajaki"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Usai kesepakatan hingga US$460 juta dengan Hut 8, ABTC mencari lokasi baru untuk mesin penambangan Bitcoin..  Usai kesepakatan hingga US$460 juta dengan Hut 8, ABTC mencari lokasi baru untuk mesin penambangan Bitcoin. &nbsp;&nbsp; Pluang",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
   "id": "8eebe71668c5",
   "title": "Penangkapan Dua Warga Diikuti Serangan Massa ke Mapolres Bengkayang",
   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOEJxTFpyall4czRWSjYxNXBqWFdfVmFxU3NrZVFVUnRVX0dIU2JFLXBFSWYxc3E0Rm5HWm1JOHBpUHFmeWdRczBWY1VDeXdLdm1rLUEtWlAzcU5jWnM1U1ZmZ1RrSHF5bnZLdnRWZ1FTTDJVcXJDVTRXNXNUdERLUHVKVmhnQWdSTm5VNmlsUk1BR3pFSldYQURnYWxyQQ?oc=5",
@@ -1609,7 +2380,8 @@
   "first_seen": "2026-12-03T18:38:07.080932+00:00",
   "anon": [],
   "corp": [
-   "akuisisi"
+   "akuisisi",
+   "private placement"
   ],
   "stance": null,
   "value_bn": 0.0,
@@ -1762,8 +2534,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.0,
-   "abn5": 0.91,
-   "last": "2026-12-04"
+   "abn5": -1.82,
+   "last": "2026-12-03"
   }
  },
  {
@@ -1877,15 +2649,11 @@
   "schedule": false,
   "party": false,
   "snippet": "Astra Agro Lestari (AALI) Siapkan Buyback Saham Rp 400 Miliar hingga Februari 2027.  Astra Agro Lestari (AALI) Siapkan Buyback Saham Rp 400 Miliar hingga Februari 2027 &nbsp;&nbsp; kontan.co.id",
-  "corroboration": 8,
+  "corroboration": 10,
   "response": null,
   "score": 31,
   "outcome": null,
-  "anomali": {
-   "vol_z": -0.16,
-   "abn5": -2.22,
-   "last": "2026-12-04"
-  }
+  "anomali": null
  },
  {
   "id": "1ec382aa54ed",
@@ -1907,6 +2675,32 @@
   "schedule": false,
   "party": false,
   "snippet": "Jenius by SMBC Indonesia Dorong Literasi Keuangan di Tengah Kesenjangan Akses.  Jenius by SMBC Indonesia Dorong Literasi Keuangan di Tengah Kesenjangan Akses &nbsp;&nbsp; FORTUNE Indonesia",
+  "corroboration": 0,
+  "response": null,
+  "score": 6,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "a65c2ce9d876",
+  "title": "Kinerja Keuangan Tumbuh Solid! Saham SUPA Masih Catat Performa Negatif Sejak Awal Tahun - Sinar Harapan",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRVhiQVhldkVkN3lvNFFOUV9JYi1paFRTNWhBUzdNajNjT2liaHBHcmZ5ZExtWlNCTXp3RXFUV1RpcW9iVG5yQW5zTEZnM3hjanhEZ0wweEpsV3dPX1lXYnlQRUNMS09tZDNHY1RjQ25YTXJ3V01GUlJ2dm90Q3FBdWpaVjJod19tbEREWmY1alJDbXE5VDBMVy05dWpqMnlaM1FTSlpyLXhKSHJ5Q3lqWmtNQThvUkdTYVNwU3hqQzBSX01zeGNvR3FrRXU4akJxb2I4RXVMTTbSAd4BQVVfeXFMUHJ3MmZoOFpjcVdtMEl0ZzEtSUM3Q3d2M0RKRWpvd3FjeVN1Z0dpVVRtaG02S2NhTWRJLWJhNkVoOE1SVmpEQ0lrdXc3ZU92WWh0ckhfOWlPc1Z1dG9vTTlxd0xsT2tJX29uZ0tDU09XQmloVUpJNUJraXNUZGk2amJrZlNaYUt6RXZFQkxvTkl5azRfZTNRNWRJb3NRdVA4NURfODZxSWN2anN2a2V2ZkM1S3B6QmpGUkw3dldqTzg1Mmo1ODF2MWxFMlE0SGx4YlZrM2NHd0pxbktnQUhR?oc=5",
+  "media": "Sinar Harapan",
+  "published": "2026-12-03T05:17:08+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [],
+  "corp": [
+   "buyback"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Kinerja Keuangan Tumbuh Solid! Saham SUPA Masih Catat Performa Negatif Sejak Awal Tahun - Sinar Harapan.  Kinerja Keuangan Tumbuh Solid! Saham SUPA Masih Catat Performa Negatif Sejak Awal Tahun - Sinar Harapan &nbsp;&nbsp; Sinar Harapan",
   "corroboration": 0,
   "response": null,
   "score": 6,
@@ -2100,15 +2894,11 @@
   "schedule": false,
   "party": false,
   "snippet": "Astra Agro Hentikan Buyback Saham Senilai Rp353,25 Miliar.  Astra Agro Hentikan Buyback Saham Senilai Rp353,25 Miliar &nbsp;&nbsp; infotoday.id",
-  "corroboration": 8,
+  "corroboration": 10,
   "response": null,
   "score": 22,
   "outcome": null,
-  "anomali": {
-   "vol_z": -0.16,
-   "abn5": -2.22,
-   "last": "2026-12-04"
-  }
+  "anomali": null
  },
  {
   "id": "85a7818c6a87",
@@ -2137,6 +2927,65 @@
   "corroboration": 1,
   "response": null,
   "score": 15,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "23b082d50558",
+  "title": "Astra Agro (AALI) Hentikan Buyback Saham, Ini Dana yang Sudah Dikeluarkan",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVWJERHBuaXhmM2lWMllvd1FfSGU3M0NRMjVFcjEwMDJWUnJQcHVlSUF4U281LURFWWFzVGd6azNOZmp1NjBGU3FUdzBGNU0tQVlGdThXRUk2RVQwdnJGY2tQaXdORzN2OEI1SUh0cXU0eHZwc25DQk1ULURNZHdWMUpSNmtvaktQYXFUTk5JTEpaSE9kUkd1VERsRzVuZzlkVFpuQUFpeGhwUDdUMHE0T0ZSY3hRMXFELVNpbG9n?oc=5",
+  "media": "Kompas.com",
+  "published": "2026-12-03T04:44:00+00:00",
+  "tickers": [
+   "AALI",
+   "ASII"
+  ],
+  "uma": false,
+  "jenis": [
+   "Pembelian/penjualan besar"
+  ],
+  "asal": [],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [],
+  "corp": [
+   "buyback"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Astra Agro (AALI) Hentikan Buyback Saham, Ini Dana yang Sudah Dikeluarkan.  Astra Agro (AALI) Hentikan Buyback Saham, Ini Dana yang Sudah Dikeluarkan &nbsp;&nbsp; Kompas.com",
+  "corroboration": 10,
+  "response": null,
+  "score": 20,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "fdb23cb5336c",
+  "title": "Harga Emas Antam (ANTM) Logam Mulia Kamis Naik, Emas Dunia (XAUUSD) Menguat! - Sinar Harapan",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWk9TZVdOaVRsMlo2RzdfM2JGLUd1T0F4M2d5dFFCVGdLYjM4bUo5R1AzWFZKMURHSV9QUk9FeFpXcm9oSXlLYU5nU01aWHMzdXhZMVB1NjI5bTBoNnlWN2Y0Mjc3dGJyYTJkYXdsdmhVYWE2dUV6Mk90ZjIxZkE4YzJPQkFoZFNrNjI0SkxSTXVOWVRWdnBxb0wtRFRmODJvbUtoYkdzU2VNUS1jRGlKakU3am9NZFIzYmhtenNzaFdfRVnSAcgBQVVfeXFMTkcwRTd0S084emtmZXpUSmxsNkV6dUZ6TjZZOTJIMGR4Z25xdldvSzNxUkQxS3RiMzRfV0swWHZnMnoyNzdfNzZMR2ZnVTFsNTE5OHhUMjl6SGhkYklzUjdQWUdzYWtfeXo3VnV6bzBfZ2NxYWQwZzJ4ZGZNaGk3cnQ5WFZXdWxOVUZvR0VqUXJGdlVDODhjS1otY0JoX2RsYjFsR2dIbWdxUmIzTFFQTFhDd0Zyd1VTZHJ2ekFELTVTRUhfamQ5M1Q?oc=5",
+  "media": "Sinar Harapan",
+  "published": "2026-12-03T04:42:08+00:00",
+  "tickers": [
+   "ANTM"
+  ],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [],
+  "corp": [
+   "buyback"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Harga Emas Antam (ANTM) Logam Mulia Kamis Naik, Emas Dunia (XAUUSD) Menguat! - Sinar Harapan.  Harga Emas Antam (ANTM) Logam Mulia Kamis Naik, Emas Dunia (XAUUSD) Menguat! - Sinar Harapan &nbsp;&nbsp; Sinar Harapan",
+  "corroboration": 3,
+  "response": null,
+  "score": 16,
   "outcome": null,
   "anomali": null
  },
@@ -2369,9 +3218,9 @@
  {
   "id": "ca9034092c0c",
   "title": "Media Asing: Everton Menerima Lebih dari 50 Tawaran Akuisisi, Telah Mempersempit Daftar Pembeli",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVllkQkhKRm5RSkg0MDAwZlNfc3piVDVZN3NjWFhxaGZuQWxlZmQtNFB0TTlDa0VOV3dEdzh4YzVaMS1qMmh1U3diVVhBWHJIRHB2bUZyTkFnUDlydmdMU1ZWNjA2b21WT1lKTzNmYXllTFpwV1BCM2tyVUNSTmlYa2ZHTlFONWplNWxmZzktUnFzWkxy?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSm1SYTc4S1FWZFhaTk94OFFJWk1EM3BqallCZGNYa2E2cTJnbnptNWRKOW1uaGc5YTJKLS1Mdjd6SGxGcjhhZmYzMVFqMUhkT0VlaE9IWW9FSXdacmpzd0tZRG0za1BmNlJsMENBNjRxeEEyU1d5Y1NXcDlMWVM1aUw2ZFpicmRqaWk0Sm85dEI?oc=5",
   "media": "AllFootball",
-  "published": "2026-12-03T03:10:41+00:00",
+  "published": "2026-12-03T03:18:31+00:00",
   "tickers": [],
   "uma": false,
   "jenis": [
@@ -2393,6 +3242,34 @@
   "corroboration": 0,
   "response": null,
   "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "547e497b232e",
+  "title": "Harga Saham Emiten Prajogo (TPIA) Lanjut Bullish! Begini Kabar Terbaru Ekspansi Proyek WtE Dengan Danantara - Sinar Harapan",
+  "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV3N4RU11V2stWEYzbENXQ2dmajA3VVdBY1dCTGh5ckgwV2xZR204OW9mZU9BN0FtSTR6SWJVdUc0cHViSkg4U1dPdmlDd2xUMUNrT21Sb3diZVV3R1h4Q2NCUzAwM2hicGF2N1d4Q3RmMl9abnFEWTR6TUI0QjAzOGVhYTBoZEFhU3hOTGR1cF9WRG51N3VaMkFObkhHUVA3TTlDYnhIQzNORWNBZ0Fud29jRkNJYWFwaFItSHRxWUhIbXQxNUlONFNGb1ExWlJfTENPV1FIYklZYzYtTWs0bUs2dGl5Q1RtclNyRdIB7AFBVV95cUxQV3N4RU11V2stWEYzbENXQ2dmajA3VVdBY1dCTGh5ckgwV2xZR204OW9mZU9BN0FtSTR6SWJVdUc0cHViSkg4U1dPdmlDd2xUMUNrT21Sb3diZVV3R1h4Q2NCUzAwM2hicGF2N1d4Q3RmMl9abnFEWTR6TUI0QjAzOGVhYTBoZEFhU3hOTGR1cF9WRG51N3VaMkFObkhHUVA3TTlDYnhIQzNORWNBZ0Fud29jRkNJYWFwaFItSHRxWUhIbXQxNUlONFNGb1ExWlJfTENPV1FIYklZYzYtTWs0bUs2dGl5Q1RtclNyRQ?oc=5",
+  "media": "Sinar Harapan",
+  "published": "2026-12-03T03:18:00+00:00",
+  "tickers": [
+   "TPIA"
+  ],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [],
+  "corp": [
+   "buyback"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Harga Saham Emiten Prajogo (TPIA) Lanjut Bullish! Begini Kabar Terbaru Ekspansi Proyek WtE Dengan Danantara - Sinar Harapan.  Harga Saham Emiten Prajogo (TPIA) Lanjut Bullish! Begini Kabar Terbaru Ekspansi Proyek WtE Dengan Danantara - Sinar Harapan &nbsp;&nbsp; Sinar Harapan",
+  "corroboration": 1,
+  "response": null,
+  "score": 6,
   "outcome": null,
   "anomali": null
  },
@@ -2425,6 +3302,37 @@
   "anomali": null
  },
  {
+  "id": "23bec217a629",
+  "title": "Siapkan Kas Internal Rp400 Miliar, Astra Agro Lestari (AALI) Kembali Gelar Buyback Saham Mulai 3 Desember 2026 hingga 28 Februari 2027",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPczZON0w5eFlRektuWDhKYWRNMGpwY1loWnNpZElsbERVdzdManM0LWU5eHN6TVVoTXl6UVYzWW5xNU8xQXNNX3hGTWpfN2ZVUngzRkVpSXh1V3o1ajdqT0NJZ2E2T1hfZnBSQU51dU0wUTVzU19wckdWSVFqdXE0X3hxS3FmNzM2b3JNeTY0cWxYd1hHZ1l0a0lqRHdENjktT2xRWUJtekJBMXlwUm1ZeXBUR0M0WWdkTWtUclJsNTJhOW5Hd05aRlplbEJ5bzB0WndyZFltLVEzOFpHQjFZODhDTkt3a3VaRzFRNURTTQ?oc=5",
+  "media": "Sawit Indonesia",
+  "published": "2026-12-03T02:32:26+00:00",
+  "tickers": [
+   "AALI",
+   "ASII"
+  ],
+  "uma": false,
+  "jenis": [
+   "Pembelian/penjualan besar"
+  ],
+  "asal": [],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [],
+  "corp": [
+   "buyback"
+  ],
+  "stance": null,
+  "value_bn": 400.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Siapkan Kas Internal Rp400 Miliar, Astra Agro Lestari (AALI) Kembali Gelar Buyback Saham Mulai 3 Desember 2026 hingga 28 Februari 2027.  Siapkan Kas Internal Rp400 Miliar, Astra Agro Lestari (AALI) Kembali Gelar Buyback Saham Mulai 3 Desember 2026 hingga 28 Februari 2027 &nbsp;&nbsp; Sawit Indonesia",
+  "corroboration": 10,
+  "response": null,
+  "score": 22,
+  "outcome": null,
+  "anomali": null
+ },
+ {
   "id": "b537ede4dfb5",
   "title": "OCBC (NISP) Batalkan Rencana Akuisisi Saham Ekuator Swarna Investama",
   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTWNWTXR2YzNPY01TOFF3Si0wdDZrYk1rVjVYbUxSQmV4VXFNQ3dtclFlTkF0TlE1OGdWbWc3ajFBOTB6T1ktQXNmVmFGNGxfUUNYOVBQOFBMNDNPOThpYnlVU3VwNEJmMEg1SDd4cm9KT0JmRU5aR3ZNYTB1QXV6YWtYMHNHLTYzRlU1Y29ZOWZCOFFpUldiUW5xbDV5RVNLREdtYUtaRUw?oc=5",
@@ -2451,6 +3359,32 @@
   "corroboration": 3,
   "response": null,
   "score": 19,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "241008c435ca",
+  "title": "IHSG Dibuka Turun Tipis 0,22% pada Kamis Pagi Ini - Sinar Harapan",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcUs2eGlyTTZCWFZOUVlkdFhPMG9DN0JZR3VRb085RkpfQ19tSWN6NWY3bHFkUUVZZUpjc19TWkk2OEc4U3dRd3c5MnRsbEp0ZGF6bjFzQXdabGZtOVRLSzNvTzZCOUNFdTZjdGhBd3dZbW9GXzRYQUZBT0NUQWQzcGZ4ekhYQUc5VHNKWG5MRVVPb3JRN1lDRHY5cEF4VTFtQnIzatIBqgFBVV95cUxON2k4NDBkdXJWaGg4VExRR0pzRUhPNFBPc2lBbUJHUGlEcU9qRVRjdHp0UFFRWVJqakllVU5nVXhHUFFQNnZudmloRWpkT0VCMzRKY0YxdHNGMk9CUzZmRWZJc0pKbExYdTV5Wmd0c1FBdDFqQjRETk9oS0RJcW9qM2lMU3lGMjJPLXJIVHowX2NEdzkwNlZuNVJyYzlna0E3dm02VERiT1hxZw?oc=5",
+  "media": "Sinar Harapan",
+  "published": "2026-12-03T02:16:05+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [],
+  "corp": [
+   "buyback"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "IHSG Dibuka Turun Tipis 0,22% pada Kamis Pagi Ini - Sinar Harapan.  IHSG Dibuka Turun Tipis 0,22% pada Kamis Pagi Ini - Sinar Harapan &nbsp;&nbsp; Sinar Harapan",
+  "corroboration": 0,
+  "response": null,
+  "score": 6,
   "outcome": null,
   "anomali": null
  },
@@ -2641,15 +3575,11 @@
   "schedule": false,
   "party": false,
   "snippet": "Astra Agro (AALI) Guyur Rp400 Miliar Untuk Buyback Saham! Cek Jadwalnya - Sinar Harapan.  Astra Agro (AALI) Guyur Rp400 Miliar Untuk Buyback Saham! Cek Jadwalnya - Sinar Harapan &nbsp;&nbsp; Sinar Harapan",
-  "corroboration": 8,
+  "corroboration": 10,
   "response": null,
   "score": 22,
   "outcome": null,
-  "anomali": {
-   "vol_z": -0.16,
-   "abn5": -2.22,
-   "last": "2026-12-04"
-  }
+  "anomali": null
  },
  {
   "id": "228a22e9115f",
@@ -2729,15 +3659,11 @@
   "schedule": false,
   "party": false,
   "snippet": "Astra Agro Lanjutkan Buyback Saham dengan Dana Rp400 Miliar.  Astra Agro Lanjutkan Buyback Saham dengan Dana Rp400 Miliar &nbsp;&nbsp; Limapagi",
-  "corroboration": 8,
+  "corroboration": 10,
   "response": null,
   "score": 22,
   "outcome": null,
-  "anomali": {
-   "vol_z": -0.16,
-   "abn5": -2.22,
-   "last": "2026-12-04"
-  }
+  "anomali": null
  },
  {
   "id": "f575644f34b1",
@@ -2764,15 +3690,11 @@
   "schedule": false,
   "party": false,
   "snippet": "Astra Agro (AALI) Lanjutkan Aksi Buyback Saham, Siapkan Dana Rp400 Miliar.  Astra Agro (AALI) Lanjutkan Aksi Buyback Saham, Siapkan Dana Rp400 Miliar &nbsp;&nbsp; IDX Channel",
-  "corroboration": 8,
+  "corroboration": 10,
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": {
-   "vol_z": -0.16,
-   "abn5": -2.22,
-   "last": "2026-12-04"
-  }
+  "anomali": null
  },
  {
   "id": "7d3b32b7a320",
@@ -2931,6 +3853,34 @@
   "anomali": null
  },
  {
+  "id": "87fae8524916",
+  "title": "Kenapa Saham BSI Keluar dari Indeks Syariah? Ini Penjelasan BEI - Detik 60",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOampKYUVTbUhzWEZLMHRRUWhOdk8yUFJOam93THFhX2ZnWGdYcjY2UzRRVEVEeXVYWmNOcXBnbWUxcE1SLWU1bk9WZEY2N09fWW0zb2pPMXAySlV1SjZsblNJSDJsb2p5dU02bVpSNVBULWhPb2lTMlRKNUdRLVpkYlVQcG5tbXotaGV4S2d4OGhZWnlrQjNEMjNETmtFalFuYkVHZVR2d2RIbHRFZnZGV3c1VFRmUdIBtgFBVV95cUxOampKYUVTbUhzWEZLMHRRUWhOdk8yUFJOam93THFhX2ZnWGdYcjY2UzRRVEVEeXVYWmNOcXBnbWUxcE1SLWU1bk9WZEY2N09fWW0zb2pPMXAySlV1SjZsblNJSDJsb2p5dU02bVpSNVBULWhPb2lTMlRKNUdRLVpkYlVQcG5tbXotaGV4S2d4OGhZWnlrQjNEMjNETmtFalFuYkVHZVR2d2RIbHRFZnZGV3c1VFRmUQ?oc=5",
+  "media": "Detik 60",
+  "published": "2026-12-02T16:19:00+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [
+   "Regulator (OJK/BEI)"
+  ],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [],
+  "corp": [
+   "buyback"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Kenapa Saham BSI Keluar dari Indeks Syariah? Ini Penjelasan BEI - Detik 60.  Kenapa Saham BSI Keluar dari Indeks Syariah? Ini Penjelasan BEI - Detik 60 &nbsp;&nbsp; Detik 60",
+  "corroboration": 0,
+  "response": null,
+  "score": 9,
+  "outcome": null,
+  "anomali": null
+ },
+ {
   "id": "ea86b225e0a4",
   "title": "BLES Bagikan Dividen Interim Rp10,1 per Saham, Dibayar 23 Desember",
   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPME1KcWxZVldSQjQ0WVZjUHVvMktvNzJXbXVuSUVOT2YzaTJQZ1liTlRoekFneWpxYTF1X1M5WWRNVG43YXJPUFFCcjEySXVRMkx1YnFoalNpUTd0VWMwOGg4eFgwWUthYzRUS2RGalpmcXJRdEhSOGlmRm5VMHJBQWlWMUpONV9PRVIxTDlWd2JreTk4dWwzTUlUUnFsSnpTZTR6VkR4X0ZrUmtVMWV4S1Y5Z0ZkZ9IBuwFBVV95cUxQRVVFck5WaFpqeVczdHQ0aVI0VjhESFVoZF92YjFMcVJ3WlNJenBtbzdqZFFWV1o3TjZPbzNYNFp4Rm5OQjZQdWhLRUJDdmJSYnhaZG9YNER1X3VoeVdtS1VaVWhSUlhuLTJiSDBFV2J0aTFqd1dqbUx4ZmJHcG1jRnZsc2tCbFNHMnlrUV9WaWZxdzBUdVQ2b2FwNlpucHllXzY5ZzM5TkhSRGlrRzJTVnBBNUVmdXpnbzRn?oc=5",
@@ -2943,7 +3893,7 @@
   "first_seen": "2026-12-02T16:35:19.551697+00:00",
   "anon": [],
   "corp": [
-   "private placement"
+   "rights issue"
   ],
   "stance": null,
   "value_bn": 0.0,
@@ -3201,7 +4151,7 @@
   "first_seen": "2026-12-03T18:38:07.080932+00:00",
   "anon": [],
   "corp": [
-   "private placement"
+   "rights issue"
   ],
   "stance": null,
   "value_bn": 0.0,
@@ -3593,34 +4543,6 @@
   "anomali": null
  },
  {
-  "id": "8a65a2909beb",
-  "title": "RUPS KOTA Restui Rights Issue Jumbo, Terbitkan 100 Miliar Saham Seri B",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOTdPY3BOVWFOdWF5MFhEQWZ0UnU1b3M4X0lvWG95UWhhZ3R4ZWlxMUxGNjFkaE5ENXdYWVZkVjg2M3ZvckFVUENfSFViYWlEeHQtQXBmUkY3R0VDZi1tTTBWUm9PZjg0eFVmR1RENWxQV1YyRFlDa3Y1VjNoa0xKa3kzY2hfRUNaQ0txWXZTMXhkZUxTRUdMLUUycHcwdw?oc=5",
-  "media": "Emitennews.com",
-  "published": "2026-12-02T06:45:00+00:00",
-  "tickers": [],
-  "uma": false,
-  "jenis": [
-   "Penerbitan saham"
-  ],
-  "asal": [],
-  "first_seen": "2026-12-02T16:35:19.551697+00:00",
-  "anon": [],
-  "corp": [
-   "rights issue"
-  ],
-  "stance": null,
-  "value_bn": 0.0,
-  "schedule": false,
-  "party": false,
-  "snippet": "RUPS KOTA Restui Rights Issue Jumbo, Terbitkan 100 Miliar Saham Seri B.  RUPS KOTA Restui Rights Issue Jumbo, Terbitkan 100 Miliar Saham Seri B &nbsp;&nbsp; Emitennews.com",
-  "corroboration": 0,
-  "response": null,
-  "score": 9,
-  "outcome": null,
-  "anomali": null
- },
- {
   "id": "e0dab0f50354",
   "title": "Deretan Emiten yang Divestasi Bisnis Sepanjang 2026: UNVR, AADI, hingga TLKM - Bisnis.com",
   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOU1uNWVhdWZleWFwZnpJNWFDMTU1SzBIa0FuWkFjOGFyNy1rblZFWFk3cU5DZE1YTXZqVTVyQVlnOVgydTZFTUhxeVVFdmZTVV9uc2JscGF1MWozZ1lkY1JRWXdSYUZ4Tmhod1hxSzdkMDdZTmdyQXllRVVyam9lbU8xR3MtUjdWUEZKeldySEpZRmk5UlVHLUl2RUE1TjZLbHpkV3pHajYwZW9kWUMxbnVEZTkyR2Y2cWtJREk0aFJkZ00?oc=5",
@@ -3651,8 +4573,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.17,
-   "abn5": -1.35,
-   "last": "2026-12-04"
+   "abn5": -3.26,
+   "last": "2026-12-03"
   }
  },
  {
@@ -3708,8 +4630,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.0,
-   "abn5": 0.91,
-   "last": "2026-12-04"
+   "abn5": -1.82,
+   "last": "2026-12-03"
   }
  },
  {
@@ -3763,6 +4685,54 @@
   "corroboration": 0,
   "response": null,
   "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "d8cf90721e36",
+  "title": "Kemenhub Prediksi Puncak Perjalanan Nataru pada 18 Desember",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SbFdMWDRKWW5DY21qcnZzMEJ2c3o4RmVSWk5CWnZucDdjX09hMkx5Nkd5QVkzVjM5NWRaZDZOVXpiOVVETlpSbHJKX0V0VW4wNzNpZG1xa1ZPQ1NjaTA4OWpuZjdtb3E2X016SW9HRW9weTA?oc=5",
+  "media": "MediaKompeten",
+  "published": "2026-12-02T05:03:06+00:00",
+  "tickers": [],
+  "uma": true,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Kemenhub Prediksi Puncak Perjalanan Nataru pada 18 Desember.  Kemenhub Prediksi Puncak Perjalanan Nataru pada 18 Desember &nbsp;&nbsp; MediaKompeten",
+  "corroboration": 0,
+  "response": null,
+  "score": 41,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "d4d712ef7277",
+  "title": "Persib Hadapi Viettel FC untuk Sempurnakan Fase Grup ACL 2",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ETThlckNaS0FNa2xlUnM3dU5mM1QtU3NxX2tYTEtORm1HYUd4YkFqbkRySEFSeWJKTlBnQVkyUUpPUzA1QU41TmdtWkYzeGpUcDFCTDdSanRTaXVXT1VmYkdTY2ZBYWRnNlA1NGlEaG8?oc=5",
+  "media": "MediaKompeten",
+  "published": "2026-12-02T05:02:56+00:00",
+  "tickers": [],
+  "uma": true,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Persib Hadapi Viettel FC untuk Sempurnakan Fase Grup ACL 2.  Persib Hadapi Viettel FC untuk Sempurnakan Fase Grup ACL 2 &nbsp;&nbsp; MediaKompeten",
+  "corroboration": 0,
+  "response": null,
+  "score": 41,
   "outcome": null,
   "anomali": null
  },
@@ -4049,15 +5019,11 @@
   "schedule": false,
   "party": false,
   "snippet": "Astra Agro Hentikan Buyback Saham Senilai Rp353,25 Miliar.  Astra Agro Hentikan Buyback Saham Senilai Rp353,25 Miliar &nbsp;&nbsp; cwibc.co.id",
-  "corroboration": 8,
+  "corroboration": 10,
   "response": null,
   "score": 22,
   "outcome": null,
-  "anomali": {
-   "vol_z": -0.16,
-   "abn5": -2.22,
-   "last": "2026-12-04"
-  }
+  "anomali": null
  },
  {
   "id": "c200ea29fe9c",
@@ -4321,8 +5287,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.17,
-   "abn5": -1.35,
-   "last": "2026-12-04"
+   "abn5": -3.26,
+   "last": "2026-12-03"
   }
  },
  {
@@ -4354,7 +5320,7 @@
  {
   "id": "b8c40c000b8b",
   "title": "PTPP Kebut Divestasi Aset Rp 5,1 Triliun dan Target Kontrak Baru",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU01zdXprejNJQmxpZGRwR2k5MGFiNVVYV3pNWFNqMm1jbk5JYWNldXhVMXl1WXFNcGI5dXNocURHbXhTYXlpOFZNSk5NTnFVbDNaLXhCTGJWU0puang4anNvTDFEN2tNbHEtbDNkN09GVXh3VVFfU2tGanQ2Y2ZlckxRSElidlZfMjJOeGhoNHRVeVlSNERXdm1VaWUtZw?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWWhBSlh3azg2SGZJTDl4ZVNrN1ByZG91U3VtOUVncTkyUlQzUGZqOWJadnRCZkdFd1VtcUFTS0hydVEtOU93Z0dhM1d5LWxKSEp1R2J2OVpfbV9pSVkyQk1fRTdhZm1FSkNKZHVkNTFLSVNwUUo1cTBOUUItZW1pU3VWQk55S1o0WEYzOG1pSV85ekItMjJUVjQ1ci02XzdERkdJSkhBVlpkdVU4SC02al90dzdsNDJD?oc=5",
   "media": "KONTAN",
   "published": "2026-12-02T01:30:40+00:00",
   "tickers": [],
@@ -4487,15 +5453,11 @@
   "schedule": false,
   "party": false,
   "snippet": "Grup Astra Hentikan Buyback Rp400 Miliar, Telisik Sebabnya.  Grup Astra Hentikan Buyback Rp400 Miliar, Telisik Sebabnya &nbsp;&nbsp; Emitennews.com",
-  "corroboration": 8,
+  "corroboration": 10,
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": {
-   "vol_z": -0.16,
-   "abn5": -2.22,
-   "last": "2026-12-04"
-  }
+  "anomali": null
  },
  {
   "id": "afcff895d074",
@@ -4945,15 +5907,11 @@
   "schedule": false,
   "party": false,
   "snippet": "Astra Agro (AALI) Hentikan Buyback Saham.  Astra Agro (AALI) Hentikan Buyback Saham &nbsp;&nbsp; investor.id",
-  "corroboration": 8,
+  "corroboration": 10,
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": {
-   "vol_z": -0.16,
-   "abn5": -2.22,
-   "last": "2026-12-04"
-  }
+  "anomali": null
  },
  {
   "id": "2c0beeea936b",
@@ -5860,7 +6818,7 @@
  {
   "id": "b076b292d6bb",
   "title": "1 Tahun Diakuisisi, Bank Nobu Perkuat Sinergi Bisnis dengan Hanwha Life",
-  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUmJ3ajRwZHJGb0dLQXRzazBFaXBNX2RRcEg1R2RLbV9HTllYSTZtMWJOR2tua21Lb2ltSnNvX3hGdFRUOUlBcXFad1JiUV9OYnhvUkNRSnJJZ1pIQXgtVlhfQ2xLMnhpX2M2VW9UVzZ2TDBDdWNGdFBQNVp5NndmQnc5TjZkQ3NLaDBHZ05zQW1kZGVrbmZYUVVfQllEUTJvT012U2liTkhJX2FzYWZfWkxzTnYtRjNkbFFKQmNkcW9LajjSAaIBQVVfeXFMUDMtV3MxUWxVNER4Q2dHdG5XWEhjUzJVcnlwYzlTVTJUTTdxeXhnZG9JLWE3bjVnMUNvRmhacFpoWm5tMU8yblFnWE50eHhuMDlHWlJZUHIyYnJkRlpWREhGVHRLc1pkcGJUR3B6aS1EeVUwbWt2QmJ0LUY2ekd6NFFPeWRVRDRTZEpvZWc5U3lLWkZiOTBvNHd3YlhNNjF0SzRB?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZGhwRWxrb2E4SkZfTy1HelBsV25nSjNFZnBFWFZQYzdIRVhtRFByVU5LNEota1I3YVpnQnBpMDg0N1Y5eGlWZnRMaHItOWJDYUljZ0V3SFR4RjVLVXA5MTQxZFhEc2t4RUtNaHd6dlFWQTBxbmYwQzJrQjJNRFoxZlpxZVQ2cXl3TTJUeEs0bHJobmt1SFpMa2F2cXc2M203VHFtbVBlc0nSAaIBQVVfeXFMUDMtV3MxUWxVNER4Q2dHdG5XWEhjUzJVcnlwYzlTVTJUTTdxeXhnZG9JLWE3bjVnMUNvRmhacFpoWm5tMU8yblFnWE50eHhuMDlHWlJZUHIyYnJkRlpWREhGVHRLc1pkcGJUR3B6aS1EeVUwbWt2QmJ0LUY2ekd6NFFPeWRVRDRTZEpvZWc5U3lLWkZiOTBvNHd3YlhNNjF0SzRB?oc=5",
   "media": "kontan.co.id",
   "published": "2026-12-01T07:27:53+00:00",
   "tickers": [],
@@ -5913,8 +6871,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.17,
-   "abn5": -1.35,
-   "last": "2026-12-04"
+   "abn5": -3.26,
+   "last": "2026-12-03"
   }
  },
  {
@@ -6088,7 +7046,7 @@
  {
   "id": "dd11c04bd86b",
   "title": "Bank SMBC (BTPN) Tawarkan Tender Offer Rp 4.500 per Saham, Delisting Kian Dekat?",
-  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeWtoT2pTTWVWUV9EUXZ5eTJyb1IwU1RETEMxbWlYS1FNaTdPOTB6ZWl6aU52Q1hyMUZyVi1SQVNzblhBU0MtYjE0aGduUXFRUDdJWWgwNmpzSC1QUXRUVlZIZl8zWTdKd3B0ZmZ1RE5DYnplX1dqMDdFNVhhQmt1anZhRzV4Y3QwWGlRZDZ4VW1kbUdwelBGSFVNRVF6dzhwd0hEMEVlMkhKMkFWZVNoY2hHWldqeUZPVENmZnYtM3lQQmR3WkJoTGZJZVbSAcwBQVVfeXFMTnlraE9qU01lVlFfRFF2eXkycm9SMFNURExDMW1pWEtRTWk3TzkwemVpemlOdkNYcjFGclYtUkFTc25YQVNDLWIxNGhnblFxUVA3SVloMDZqc0gtUFF0VFZWSGZfM1k3SndwdGZmdUROQ2J6ZV9XajA3RTVYYUJrdWp2YUc1eGN0MFhpUWQ2eFVtZG1HcHpQRkhVTUVRenc4cHdIRDBFZTJISjJBVmVTaGNoR1pXanlGT1RDZmZ2LTN5UEJkd1pCaExmSWVW?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWmJxby1QcWJWNmVnWGFwUXZfdjFEbVVTQWJjWlFISmVBTDN0dnZYN051eHVTOTRmaDhyUE14bXVVRXkxWjBpRHExSm85LU1uQUdtdzY0Qi16LXU3N3Y2SGhGZjFyLVpxeXUycWdhMjJNN2o1Z2RKcklWWExrdE5CejZ0bkY2NERvZmVSY2U3S2lIVTd3TnprNlJGVEtWS0RzTWhwQmFaQWluSlVNT1lGN0stZlVCS1NneWRYeWJ5UmFIQkNuSGh30gHMAUFVX3lxTE55a2hPalNNZVZRX0RRdnl5MnJvUjBTVERMQzFtaVhLUU1pN085MHplaXppTnZDWHIxRnJWLVJBU3NuWEFTQy1iMTRoZ25RcVFQN0lZaDA2anNILVBRdFRWVkhmXzNZN0p3cHRmZnVETkNiemVfV2owN0U1WGFCa3VqdmFHNXhjdDBYaVFkNnhVbWRtR3B6UEZIVU1FUXp3OHB3SEQwRWUySEoyQVZlU2hjaEdaV2p5Rk9UQ2Zmdi0zeVBCZHdaQmhMZkllVg?oc=5",
   "media": "Katadata.co.id",
   "published": "2026-12-01T05:42:00+00:00",
   "tickers": [
@@ -6248,12 +7206,12 @@
   "snippet": "Saham Petrindo (CUAN) Bergejolak, Ini Penjelasan Manajemen.  Saham Petrindo (CUAN) Bergejolak, Ini Penjelasan Manajemen &nbsp;&nbsp; StockWatch.id",
   "corroboration": 0,
   "response": null,
-  "score": 41,
+  "score": 56,
   "outcome": null,
   "anomali": {
    "vol_z": -0.29,
-   "abn5": 2.45,
-   "last": "2026-12-04"
+   "abn5": 5.07,
+   "last": "2026-12-03"
   }
  },
  {
@@ -6645,12 +7603,12 @@
   "snippet": "Duta Anggada (DART) Buka Suara soal Volatilitas Saham, Ini Penjelasan Manajemen.  Duta Anggada (DART) Buka Suara soal Volatilitas Saham, Ini Penjelasan Manajemen &nbsp;&nbsp; StockWatch.id",
   "corroboration": 0,
   "response": null,
-  "score": 41,
+  "score": 56,
   "outcome": null,
   "anomali": {
    "vol_z": -0.17,
-   "abn5": -2.19,
-   "last": "2026-12-04"
+   "abn5": -7.39,
+   "last": "2026-12-03"
   }
  },
  {
@@ -7239,7 +8197,7 @@
  {
   "id": "a8fab5f02c00",
   "title": "Emiten Data Center Indointernet (EDGE) Delisting di BEI Mulai Hari Ini, Ada Apa?",
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN2g4Rk1QN3liSFU1WkdFVi1STldla19nejFIQXoxSGg5eTZpVjFiR3o4RU5Lc2N3dE5jSmI1ZEstMmdwWlBCQW95VWFTVFFEbkJsTGUwaFdCZ21PbmZleG54QmxxQks0MWlrYUZjMmljSGE1eTFDTTV6VzI4SWIxa21qYmM4NmZQc0plTVE2b3RBMGxkYW4yVktCbnZ4TFhBczI4ajZjQkdXbGpjaVNDRDZHRmh1YmxrVEpSRUJTc19TREJUVFNha9IBzgFBVV95cUxPOXl5OHdOcHVaOW5QbEQtSTQ5ZGZsdFpGVlNyZmpPT3ROWXh6MlpfbDVBUmllbnBtbWp1N2NsRkdsTzNYd2o1Y0FaTFZNUXJLZWJSYXA4WFNkS1JaSlBCNFdyalRjTHU5ZndUYTNibHpsN3o0Rl9jVVR4cjZ6WW9GUlhOODBrbU1HTnVReHRZUElJOWFXdFJiS0tqcENfV1FWWV9iYmM2cGxKa2tNWllLT3dLR1pnSlU0Nzk3OVg5WFpzUm5oMlVCbXVESWJ0Zw?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOXl5OHdOcHVaOW5QbEQtSTQ5ZGZsdFpGVlNyZmpPT3ROWXh6MlpfbDVBUmllbnBtbWp1N2NsRkdsTzNYd2o1Y0FaTFZNUXJLZWJSYXA4WFNkS1JaSlBCNFdyalRjTHU5ZndUYTNibHpsN3o0Rl9jVVR4cjZ6WW9GUlhOODBrbU1HTnVReHRZUElJOWFXdFJiS0tqcENfV1FWWV9iYmM2cGxKa2tNWllLT3dLR1pnSlU0Nzk3OVg5WFpzUm5oMlVCbXVESWJ0Z9IBzgFBVV95cUxPOXl5OHdOcHVaOW5QbEQtSTQ5ZGZsdFpGVlNyZmpPT3ROWXh6MlpfbDVBUmllbnBtbWp1N2NsRkdsTzNYd2o1Y0FaTFZNUXJLZWJSYXA4WFNkS1JaSlBCNFdyalRjTHU5ZndUYTNibHpsN3o0Rl9jVVR4cjZ6WW9GUlhOODBrbU1HTnVReHRZUElJOWFXdFJiS0tqcENfV1FWWV9iYmM2cGxKa2tNWllLT3dLR1pnSlU0Nzk3OVg5WFpzUm5oMlVCbXVESWJ0Zw?oc=5",
   "media": "Katadata.co.id",
   "published": "2026-11-30T23:32:00+00:00",
   "tickers": [
@@ -7406,8 +8364,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.17,
-   "abn5": -1.35,
-   "last": "2026-12-04"
+   "abn5": -3.26,
+   "last": "2026-12-03"
   }
  },
  {
@@ -7468,8 +8426,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.17,
-   "abn5": -1.35,
-   "last": "2026-12-04"
+   "abn5": -3.26,
+   "last": "2026-12-03"
   }
  },
  {
@@ -7605,6 +8563,34 @@
   "anomali": null
  },
  {
+  "id": "8a65a2909beb",
+  "title": "RUPS KOTA Restui Rights Issue Jumbo, Terbitkan 100 Miliar Saham Seri B",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOajBkU2oyVm5MLUxLa0lGM2V2SWcxWHpCRHF2dEFzb0Ytb3lKeldTS1hEMnFyc0lubHZ2SnJCU1EwQjJ3ZEdJSkZ2RXJKelBNN0FhNmpsUUkzSTFTcXB0aFpRTEs1aFFEdWxTeHV2Y0c2YUFuZUdvbDlINVFKYTZBMTBjRUVReTNtOWV1SlhEajRBakFTdGRWRkRoX1lUQU51SUE4?oc=5",
+  "media": "Emitennews.com",
+  "published": "2026-11-30T12:52:00+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [
+   "Penerbitan saham"
+  ],
+  "asal": [],
+  "first_seen": "2026-12-02T16:35:19.551697+00:00",
+  "anon": [],
+  "corp": [
+   "rights issue"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "RUPS KOTA Restui Rights Issue Jumbo, Terbitkan 100 Miliar Saham Seri B.  RUPS KOTA Restui Rights Issue Jumbo, Terbitkan 100 Miliar Saham Seri B &nbsp;&nbsp; Emitennews.com",
+  "corroboration": 0,
+  "response": null,
+  "score": 9,
+  "outcome": null,
+  "anomali": null
+ },
+ {
   "id": "e7b9326ff5f7",
   "title": "UNVR Tebar Dividen Interim Rp60 per Saham, Imbal Hasil Capai 3,64%",
   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWnBkTHNHb3RvWUsxeWp2dWRJSkxaNHlWb3NJaVBNT0RkeG4zMTBCNnFFVVhRNUxUZ3AyWmVOYWJhSGVjMENNV1NjS0Z4LUZ0b1ZydGFKMWNGNVVYcHJBZkhrRUt6WjYwVW9CaWwxZkE4ZFR6czRWckxyd0JOWER3bUxQTlNjVkpTWGVjRGM3VkRsR1d2OGc?oc=5",
@@ -7632,8 +8618,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.17,
-   "abn5": -1.35,
-   "last": "2026-12-04"
+   "abn5": -3.26,
+   "last": "2026-12-03"
   }
  },
  {
@@ -8063,6 +9049,36 @@
   "anomali": null
  },
  {
+  "id": "0e46d710da9c",
+  "title": "Mitratel Jajaki Rencana Merger Strategis dengan Emiten Saratoga TBIG",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPc0l4NTktR01TQkpqMGI5akpGbjZqM0VQTGtqYmN3azBLMU8zOHdUbGRUOThDVTdmLW9hbnEycUJCLW82Q3d6V3djX3ZQdjZGdTZxYXM5cDlIUThDdC1rdGhrelY2empkdU9VbXloODZKZjgyZTlFQWEzeUF6TnU4ajMxZGhTRmFBRWI1YzFvTjhfaFnSAZgBQVVfeXFMUDFDUTZfUW1NMS1JcXRYV3B6eFQtdUJSMFZCaEp5cFhwSE1tZVNRdXNaN2pUaU8zZ21vX3NDaWNXTUdEVDliNGhLX21ObFowV2I4NTRBYzF1YVQ3SjdsU0RFMlh1QUxTQXZVSHRoUWF4eEZVRjRXS2pPYmpQUGVOcV9KdUQyaUp1LTlJaVJ2Y0JDMnp0bFBmYzI?oc=5",
+  "media": "Fenesia Media Digital",
+  "published": "2026-11-30T08:09:12+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [
+   "M&A"
+  ],
+  "asal": [],
+  "first_seen": "2026-12-04T18:44:53.985432+00:00",
+  "anon": [
+   "tengah menjajaki"
+  ],
+  "corp": [
+   "merger"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Mitratel Jajaki Rencana Merger Strategis dengan Emiten Saratoga TBIG.  Mitratel Jajaki Rencana Merger Strategis dengan Emiten Saratoga TBIG &nbsp;&nbsp; Fenesia Media Digital",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
   "id": "6526b0aa06be",
   "title": "Buyback Lima Emiten Grup Barito Tembus Rp 2 Triliun hingga November 2026",
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZExNaWVlcVBGcVFHcmR1aWhuOTVXb09PeFRBR1FsQlE4bkFiZW92N0VUTzRCQnY3ZVpqeU80OVVfVk5GbTd2SzY4OW5EdnlPM05TSF9MWEJLSS1yMzl0b2dHNlJ3N2YzWTloeEtKTjktOEg2bEVYLXZqZ2JxT1JUZXVNZnREY3gtYWIyZXBSTWNUZVljRWpsT3ZjS3JjS0Q0Smpoam1ZRzZMbDFlN1E?oc=5",
@@ -8145,8 +9161,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.18,
-   "abn5": -4.82,
-   "last": "2026-12-04"
+   "abn5": -3.76,
+   "last": "2026-12-03"
   }
  },
  {
@@ -8314,8 +9330,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.18,
-   "abn5": -4.82,
-   "last": "2026-12-04"
+   "abn5": -3.76,
+   "last": "2026-12-03"
   }
  },
  {
@@ -8376,8 +9392,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.17,
-   "abn5": -1.35,
-   "last": "2026-12-04"
+   "abn5": -3.26,
+   "last": "2026-12-03"
   }
  },
  {
@@ -8411,7 +9427,7 @@
  {
   "id": "6258fdf6a20e",
   "title": "CBDK Siapkan Buyback Rp150 Miliar, Saham Anjlok 73,79% YTD",
-  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSmthb3NENjBoWVBMMzVUODYtRXFSV3psa1hOZnNaWkhyZkx6X2czRms1c1NKRjV2R3E2ZFBUZ1FNM2ZhVjNkX3pWZ1dDVGNhaF9PN0FZcjgzWHZfQzNmbjNjdkhWWnZhU1RoWGl4aVZkWUlzYm16UzFSWmhUTXZyUTJIUWNZemtaZGtMeUlZUDM?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV09sZ0lpRG9IQTZaS1lqZ2xQLUF2cm5US2ZMdlRfakRZNTlvUWw1LUZiMGdHdzNSNGJ4TGw1SVd5S0ZsLTROQ3RNVlF1M0didjlPUDBPa3JjTzkzbkprSHN0WnBvR2dPMl8tRlByQWZvSTRIZEFXVGthNWtPd21iZE12UTZzRXlpX0FR?oc=5",
   "media": "Emitennews.com",
   "published": "2026-11-30T04:57:00+00:00",
   "tickers": [],
@@ -8492,8 +9508,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.17,
-   "abn5": -1.35,
-   "last": "2026-12-04"
+   "abn5": -3.26,
+   "last": "2026-12-03"
   }
  },
  {
@@ -8798,8 +9814,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.17,
-   "abn5": -1.35,
-   "last": "2026-12-04"
+   "abn5": -3.26,
+   "last": "2026-12-03"
   }
  },
  {
@@ -8890,7 +9906,7 @@
   "asal": [],
   "first_seen": "2026-11-29T17:38:26.710970+00:00",
   "anon": [
-   "menurut sumber"
+   "sumber yang mengetahui"
   ],
   "corp": [],
   "stance": null,
@@ -9687,10 +10703,10 @@
    "Regulator (OJK/BEI)"
   ],
   "first_seen": "2026-11-28T13:57:24.194837+00:00",
-  "anon": [
-   "informasi yang dihimpun"
+  "anon": [],
+  "corp": [
+   "buyback"
   ],
-  "corp": [],
   "stance": null,
   "value_bn": 0.0,
   "schedule": false,
@@ -9698,7 +10714,7 @@
   "snippet": "OJK Luncurkan Portal Terpadu untuk Buka Informasi Pasar Modal.  OJK Luncurkan Portal Terpadu untuk Buka Informasi Pasar Modal &nbsp;&nbsp; cwibc.co.id",
   "corroboration": 0,
   "response": null,
-  "score": 16,
+  "score": 6,
   "outcome": null,
   "anomali": null
  },
@@ -9977,8 +10993,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.18,
-   "abn5": -4.82,
-   "last": "2026-12-04"
+   "abn5": -3.76,
+   "last": "2026-12-03"
   }
  },
  {
@@ -10253,12 +11269,12 @@
   "snippet": "Emiten Grup Sinar Mas (KETR) Bidik Proyek Digital di KEK Batang - Bisnis.com.  Emiten Grup Sinar Mas (KETR) Bidik Proyek Digital di KEK Batang &nbsp;&nbsp; Bisnis.com - Market",
   "corroboration": 1,
   "response": null,
-  "score": 40,
+  "score": 25,
   "outcome": null,
   "anomali": {
    "vol_z": -0.99,
-   "abn5": 7.82,
-   "last": "2026-12-04"
+   "abn5": -1.22,
+   "last": "2026-12-03"
   }
  },
  {
@@ -10367,8 +11383,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.0,
-   "abn5": 0.91,
-   "last": "2026-12-04"
+   "abn5": -1.82,
+   "last": "2026-12-03"
   }
  },
  {
@@ -10935,8 +11951,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.17,
-   "abn5": -1.35,
-   "last": "2026-12-04"
+   "abn5": -3.26,
+   "last": "2026-12-03"
   }
  },
  {
@@ -11259,12 +12275,12 @@
   "snippet": "IHSG Hari Ini Melonjak ke 5.338, Saham INCO Melambung 2,9%.  IHSG Hari Ini Melonjak ke 5.338, Saham INCO Melambung 2,9% &nbsp;&nbsp; Liputan6.com",
   "corroboration": 1,
   "response": null,
-  "score": 6,
+  "score": 21,
   "outcome": null,
   "anomali": {
    "vol_z": 0.16,
-   "abn5": 3.5,
-   "last": "2026-12-04"
+   "abn5": 7.62,
+   "last": "2026-12-03"
   }
  },
  {
@@ -11875,8 +12891,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.68,
-   "abn5": 4.84,
-   "last": "2026-12-04"
+   "abn5": -0.74,
+   "last": "2026-12-03"
   }
  },
  {
@@ -12310,8 +13326,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.08,
-   "abn5": -0.52,
-   "last": "2026-12-04"
+   "abn5": -2.14,
+   "last": "2026-12-03"
   }
  },
  {
@@ -12496,12 +13512,12 @@
   "snippet": "Vale Kembangkan Truk Tambang Listrik 100 Ton di Indonesia.  Vale Kembangkan Truk Tambang Listrik 100 Ton di Indonesia &nbsp;&nbsp; Demokratis.co.id",
   "corroboration": 1,
   "response": null,
-  "score": 16,
+  "score": 31,
   "outcome": null,
   "anomali": {
    "vol_z": 0.16,
-   "abn5": 3.5,
-   "last": "2026-12-04"
+   "abn5": 7.62,
+   "last": "2026-12-03"
   }
  },
  {
@@ -14124,8 +15140,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.0,
-   "abn5": 0.91,
-   "last": "2026-12-04"
+   "abn5": -1.82,
+   "last": "2026-12-03"
   }
  },
  {
@@ -15443,8 +16459,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.0,
-   "abn5": 0.91,
-   "last": "2026-12-04"
+   "abn5": -1.82,
+   "last": "2026-12-03"
   }
  },
  {
@@ -16936,8 +17952,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.35,
-   "abn5": 0.42,
-   "last": "2026-12-04"
+   "abn5": 4.08,
+   "last": "2026-12-03"
   }
  },
  {
@@ -18840,8 +19856,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.18,
-   "abn5": -4.82,
-   "last": "2026-12-04"
+   "abn5": -3.76,
+   "last": "2026-12-03"
   }
  },
  {
@@ -20215,8 +21231,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.18,
-   "abn5": -4.82,
-   "last": "2026-12-04"
+   "abn5": -3.76,
+   "last": "2026-12-03"
   }
  },
  {
@@ -20321,12 +21337,12 @@
   "snippet": "Mirae Asset Pangkas Target Saham Vale Indonesia ke Rp 4.560.  Mirae Asset Pangkas Target Saham Vale Indonesia ke Rp 4.560 &nbsp;&nbsp; Demokratis.co.id",
   "corroboration": 0,
   "response": null,
-  "score": 41,
+  "score": 56,
   "outcome": null,
   "anomali": {
    "vol_z": 0.16,
-   "abn5": 3.5,
-   "last": "2026-12-04"
+   "abn5": 7.62,
+   "last": "2026-12-03"
   }
  },
  {
@@ -21194,8 +22210,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.18,
-   "abn5": -4.82,
-   "last": "2026-12-04"
+   "abn5": -3.76,
+   "last": "2026-12-03"
   }
  },
  {
@@ -21486,8 +22502,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.0,
-   "abn5": 0.91,
-   "last": "2026-12-04"
+   "abn5": -1.82,
+   "last": "2026-12-03"
   }
  },
  {
@@ -21791,11 +22807,7 @@
   "response": null,
   "score": 26,
   "outcome": null,
-  "anomali": {
-   "vol_z": -0.16,
-   "abn5": -2.22,
-   "last": "2026-12-04"
-  }
+  "anomali": null
  },
  {
   "id": "ccd1472dd4e0",
@@ -22715,8 +23727,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.0,
-   "abn5": 0.91,
-   "last": "2026-12-04"
+   "abn5": -1.82,
+   "last": "2026-12-03"
   }
  },
  {
@@ -23263,8 +24275,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.0,
-   "abn5": 0.91,
-   "last": "2026-12-04"
+   "abn5": -1.82,
+   "last": "2026-12-03"
   }
  },
  {
@@ -23377,8 +24389,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.1,
-   "abn5": -1.35,
-   "last": "2026-12-04"
+   "abn5": -3.59,
+   "last": "2026-12-03"
   }
  },
  {
@@ -24823,8 +25835,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.04,
-   "abn5": 0.65,
-   "last": "2026-12-04"
+   "abn5": 1.37,
+   "last": "2026-12-03"
   }
  },
  {
@@ -26019,8 +27031,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.17,
-   "abn5": -1.35,
-   "last": "2026-12-04"
+   "abn5": -3.26,
+   "last": "2026-12-03"
   }
  },
  {
@@ -27772,8 +28784,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.1,
-   "abn5": -1.35,
-   "last": "2026-12-04"
+   "abn5": -3.59,
+   "last": "2026-12-03"
   }
  },
  {
@@ -28910,8 +29922,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.1,
-   "abn5": -1.35,
-   "last": "2026-12-04"
+   "abn5": -3.59,
+   "last": "2026-12-03"
   }
  },
  {
@@ -28942,8 +29954,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.1,
-   "abn5": -1.35,
-   "last": "2026-12-04"
+   "abn5": -3.59,
+   "last": "2026-12-03"
   }
  },
  {
@@ -29030,8 +30042,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.1,
-   "abn5": -1.35,
-   "last": "2026-12-04"
+   "abn5": -3.59,
+   "last": "2026-12-03"
   }
  },
  {
@@ -29236,8 +30248,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.1,
-   "abn5": -1.35,
-   "last": "2026-12-04"
+   "abn5": -3.59,
+   "last": "2026-12-03"
   }
  },
  {
@@ -29654,11 +30666,7 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": {
-   "vol_z": -0.16,
-   "abn5": -2.22,
-   "last": "2026-12-04"
-  }
+  "anomali": null
  },
  {
   "id": "4cc6e9acf8f1",
@@ -32762,11 +33770,7 @@
   "response": null,
   "score": 26,
   "outcome": null,
-  "anomali": {
-   "vol_z": -0.16,
-   "abn5": -2.22,
-   "last": "2026-12-04"
-  }
+  "anomali": null
  },
  {
   "id": "c2bcd2ebeacb",
@@ -32794,11 +33798,7 @@
   "response": null,
   "score": 26,
   "outcome": null,
-  "anomali": {
-   "vol_z": -0.16,
-   "abn5": -2.22,
-   "last": "2026-12-04"
-  }
+  "anomali": null
  },
  {
   "id": "87efdf7405d8",
@@ -33044,11 +34044,7 @@
   "response": null,
   "score": 26,
   "outcome": null,
-  "anomali": {
-   "vol_z": -0.16,
-   "abn5": -2.22,
-   "last": "2026-12-04"
-  }
+  "anomali": null
  },
  {
   "id": "48c9e9e088f4",
@@ -33076,11 +34072,7 @@
   "response": null,
   "score": 26,
   "outcome": null,
-  "anomali": {
-   "vol_z": -0.16,
-   "abn5": -2.22,
-   "last": "2026-12-04"
-  }
+  "anomali": null
  },
  {
   "id": "4c78c26abc54",
@@ -33108,11 +34100,7 @@
   "response": null,
   "score": 30,
   "outcome": null,
-  "anomali": {
-   "vol_z": -0.16,
-   "abn5": -2.22,
-   "last": "2026-12-04"
-  }
+  "anomali": null
  },
  {
   "id": "d9b2d1218c48",
@@ -33140,11 +34128,7 @@
   "response": null,
   "score": 30,
   "outcome": null,
-  "anomali": {
-   "vol_z": -0.16,
-   "abn5": -2.22,
-   "last": "2026-12-04"
-  }
+  "anomali": null
  },
  {
   "id": "d1c6f9d5142a",
@@ -33172,11 +34156,7 @@
   "response": null,
   "score": 26,
   "outcome": null,
-  "anomali": {
-   "vol_z": -0.16,
-   "abn5": -2.22,
-   "last": "2026-12-04"
-  }
+  "anomali": null
  },
  {
   "id": "a8396dc6b0be",
@@ -33204,11 +34184,7 @@
   "response": null,
   "score": 26,
   "outcome": null,
-  "anomali": {
-   "vol_z": -0.16,
-   "abn5": -2.22,
-   "last": "2026-12-04"
-  }
+  "anomali": null
  },
  {
   "id": "399c94714157",
@@ -33401,11 +34377,7 @@
   "response": null,
   "score": 26,
   "outcome": null,
-  "anomali": {
-   "vol_z": -0.16,
-   "abn5": -2.22,
-   "last": "2026-12-04"
-  }
+  "anomali": null
  },
  {
   "id": "7f372fe9aece",
@@ -33433,11 +34405,7 @@
   "response": null,
   "score": 26,
   "outcome": null,
-  "anomali": {
-   "vol_z": -0.16,
-   "abn5": -2.22,
-   "last": "2026-12-04"
-  }
+  "anomali": null
  },
  {
   "id": "ce130e438e49",
@@ -33467,11 +34435,7 @@
   "response": null,
   "score": 35,
   "outcome": null,
-  "anomali": {
-   "vol_z": -0.16,
-   "abn5": -2.22,
-   "last": "2026-12-04"
-  }
+  "anomali": null
  },
  {
   "id": "14679968840f",
@@ -33615,11 +34579,7 @@
   "response": null,
   "score": 29,
   "outcome": null,
-  "anomali": {
-   "vol_z": -0.16,
-   "abn5": -2.22,
-   "last": "2026-12-04"
-  }
+  "anomali": null
  },
  {
   "id": "c1b25a6fafbc",
@@ -33807,8 +34767,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.1,
-   "abn5": -1.35,
-   "last": "2026-12-04"
+   "abn5": -3.59,
+   "last": "2026-12-03"
   }
  },
  {
@@ -34213,11 +35173,7 @@
   "response": null,
   "score": 6,
   "outcome": null,
-  "anomali": {
-   "vol_z": -0.16,
-   "abn5": -2.22,
-   "last": "2026-12-04"
-  }
+  "anomali": null
  },
  {
   "id": "66575d40437d",
@@ -36783,8 +37739,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.0,
-   "abn5": 0.91,
-   "last": "2026-12-04"
+   "abn5": -1.82,
+   "last": "2026-12-03"
   }
  },
  {
@@ -37772,8 +38728,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.0,
-   "abn5": 0.91,
-   "last": "2026-12-04"
+   "abn5": -1.82,
+   "last": "2026-12-03"
   }
  },
  {
@@ -43787,8 +44743,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.1,
-   "abn5": -1.35,
-   "last": "2026-12-04"
+   "abn5": -3.59,
+   "last": "2026-12-03"
   }
  },
  {
@@ -44507,8 +45463,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.1,
-   "abn5": -1.35,
-   "last": "2026-12-04"
+   "abn5": -3.59,
+   "last": "2026-12-03"
   }
  },
  {
@@ -44542,8 +45498,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.1,
-   "abn5": -1.35,
-   "last": "2026-12-04"
+   "abn5": -3.59,
+   "last": "2026-12-03"
   }
  },
  {
@@ -44771,8 +45727,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.1,
-   "abn5": -1.35,
-   "last": "2026-12-04"
+   "abn5": -3.59,
+   "last": "2026-12-03"
   }
  },
  {
@@ -44861,8 +45817,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.1,
-   "abn5": -1.35,
-   "last": "2026-12-04"
+   "abn5": -3.59,
+   "last": "2026-12-03"
   }
  },
  {
@@ -45013,8 +45969,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.1,
-   "abn5": -1.35,
-   "last": "2026-12-04"
+   "abn5": -3.59,
+   "last": "2026-12-03"
   }
  },
  {
@@ -46517,8 +47473,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.0,
-   "abn5": 0.91,
-   "last": "2026-12-04"
+   "abn5": -1.82,
+   "last": "2026-12-03"
   }
  },
  {
@@ -49615,8 +50571,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.0,
-   "abn5": 0.91,
-   "last": "2026-12-04"
+   "abn5": -1.82,
+   "last": "2026-12-03"
   }
  },
  {
@@ -58174,8 +59130,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.0,
-   "abn5": 0.91,
-   "last": "2026-12-04"
+   "abn5": -1.82,
+   "last": "2026-12-03"
   }
  },
  {
@@ -58208,8 +59164,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.0,
-   "abn5": 0.91,
-   "last": "2026-12-04"
+   "abn5": -1.82,
+   "last": "2026-12-03"
   }
  },
  {
@@ -58769,8 +59725,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.0,
-   "abn5": 0.91,
-   "last": "2026-12-04"
+   "abn5": -1.82,
+   "last": "2026-12-03"
   }
  },
  {
@@ -58881,8 +59837,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.0,
-   "abn5": 0.91,
-   "last": "2026-12-04"
+   "abn5": -1.82,
+   "last": "2026-12-03"
   }
  },
  {
@@ -59369,8 +60325,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.08,
-   "abn5": -0.52,
-   "last": "2026-12-04"
+   "abn5": -2.14,
+   "last": "2026-12-03"
   }
  },
  {
@@ -59511,8 +60467,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.0,
-   "abn5": 0.91,
-   "last": "2026-12-04"
+   "abn5": -1.82,
+   "last": "2026-12-03"
   }
  },
  {
@@ -59892,8 +60848,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.0,
-   "abn5": 0.91,
-   "last": "2026-12-04"
+   "abn5": -1.82,
+   "last": "2026-12-03"
   }
  },
  {
@@ -60004,8 +60960,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.08,
-   "abn5": -0.52,
-   "last": "2026-12-04"
+   "abn5": -2.14,
+   "last": "2026-12-03"
   }
  },
  {
@@ -60316,8 +61272,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.08,
-   "abn5": -0.52,
-   "last": "2026-12-04"
+   "abn5": -2.14,
+   "last": "2026-12-03"
   }
  },
  {
@@ -60350,8 +61306,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.08,
-   "abn5": -0.52,
-   "last": "2026-12-04"
+   "abn5": -2.14,
+   "last": "2026-12-03"
   }
  },
  {
@@ -60384,8 +61340,8 @@
   "outcome": null,
   "anomali": {
    "vol_z": 0.17,
-   "abn5": -1.35,
-   "last": "2026-12-04"
+   "abn5": -3.26,
+   "last": "2026-12-03"
   }
  },
  {
