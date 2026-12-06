@@ -1,5 +1,150 @@
 [
  {
+  "id": "466f6345a4a6",
+  "title": "Wall Street Ditutup Anjlok, Nvidia Amblas 7,8% Imbas Penundaan Laporan Keuangan",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOHFWTUNfVzdrUzlRS1pIa2VWMXk1NF84Y1VQUXNDSWNZMnAtNENvaU1kcktzQ01vRVppcnVmX09fNWNFVW4wTTZaenBrRXJFOWNKMWNhZWxIejlRYXFpVmZnZFhDUlI5NWEtLVVKaFdXTlJhUnhDQzhNUUpuUm9iRE01S1JDa0tHU3hTZnQ1NEFVXzRMTlo0WGZlOXFBd2RDUF9kbjRrYThWT3d0TjVPQ2lja2tkRzA?oc=5",
+  "media": "tvbangsa.id",
+  "published": "2026-12-06T23:41:00+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [
+   "Laporan keuangan"
+  ],
+  "asal": [],
+  "first_seen": "2026-12-06T23:56:07.346351+00:00",
+  "anon": [
+   "sumber yang mengetahui"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Wall Street Ditutup Anjlok, Nvidia Amblas 7,8% Imbas Penundaan Laporan Keuangan.  Wall Street Ditutup Anjlok, Nvidia Amblas 7,8% Imbas Penundaan Laporan Keuangan &nbsp;&nbsp; tvbangsa.id",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "630db354a889",
+  "title": "ADRO Masuki Periode Cum Date Dividen Interim US$ 350 Juta",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tLVdOVm1HZWktc2JFMl9rX0NPMFY1bjJULXJKNEFXY3RHSzBmLVRmZ3BKcHBUVXM5NmxPZTdzd1IxLU95VGZjQWNLRUQxTUNGZHpVX20zSHJVdHAxS3h2VENDWXFlVEJnYUxiZTBn?oc=5",
+  "media": "MediaKompeten",
+  "published": "2026-12-06T23:39:00+00:00",
+  "tickers": [
+   "ADRO"
+  ],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-06T23:56:07.346351+00:00",
+  "anon": [
+   "mengincar"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "ADRO Masuki Periode Cum Date Dividen Interim US$ 350 Juta.  ADRO Masuki Periode Cum Date Dividen Interim US$ 350 Juta &nbsp;&nbsp; MediaKompeten",
+  "corroboration": 2,
+  "response": null,
+  "score": 36,
+  "outcome": null,
+  "anomali": {
+   "vol_z": 0.34,
+   "abn5": 5.64,
+   "last": "2026-12-04"
+  }
+ },
+ {
+  "id": "d06c25f29766",
+  "title": "8 Saham ADRO BNGA UNVR DVLA Cum Dividen 8–15 Desember 2026, Yield Tertinggi 11,3%",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOektyM1pFRzJtdWJZb1Q0bnBKMDhMU1p6dmN3RUYyOHlNQkR1VW5NRkxTcWNueHNBcG1sWmlKYm9jZ0VBMjRKV1ZfY0g2MWxIZ3RPQnc4a1N2R1B1UUlEZ0I2blJ4clpMOGk0QkRZQkFMc3Y0QXh3RWlIZjRLdVEtRncxRVZDVWdlUVFjSHJYMzJSdlh3dnFoc1JKUmJvNkpxT0Z1MHBKcjNDWkFxeEJnNTBFc9IBqwFBVV95cUxObXRTdGd6ckRnYVhkT1JsbXUwdzFibHQwNHd6SGpPODZIVkc2T0pRb0pHdG9fQkFNSTdUeUFhdmtIQndzRFVFckUwOXVxYTZUanQ5ZUFkN2VKOXJjV0QtZzNDRjRTUzRmQ3ctU1llOG1vWnFHWXVRY2FMV2c1ZllpMHFsczRKWHlrM29BZFpyd3N1ckdJVjl4TGxrZlBHejVBbWF0U1lhNDdYbGM?oc=5",
+  "media": "kontan.co.id",
+  "published": "2026-12-06T22:50:04+00:00",
+  "tickers": [
+   "ADRO",
+   "UNVR"
+  ],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-06T23:56:07.346351+00:00",
+  "anon": [
+   "mengincar"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "8 Saham ADRO BNGA UNVR DVLA Cum Dividen 8–15 Desember 2026, Yield Tertinggi 11,3%.  8 Saham ADRO BNGA UNVR DVLA Cum Dividen 8–15 Desember 2026, Yield Tertinggi 11,3% &nbsp;&nbsp; kontan.co.id",
+  "corroboration": 3,
+  "response": null,
+  "score": 50,
+  "outcome": null,
+  "anomali": {
+   "vol_z": 0.34,
+   "abn5": 5.64,
+   "last": "2026-12-04"
+  }
+ },
+ {
+  "id": "d835fe848d5f",
+  "title": "Arbitrum naik lebih dari 10% saat pembeli mengincar penembusan di atas resistensi kunci",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTDV2SGtBZ25oV04wV09nRzdock9rdGhidHkxSDFOU0xSdWVBOWQ2YzkxM0pqY0c3ZnNYb2dIZkhSaXZFYVNxXzNpaTVKVmEtc2FsRUhySkdtZUdNcnRDcUpQeHVjX0lldi1wUTdGaXMtTXVlY1JBb0ZRSkgzXzlhN0c0eUdjOUFjT2pXTFVJRHhpd1hUbjg5UGJ5eWlWVE1fYXJtZA?oc=5",
+  "media": "Traders Union",
+  "published": "2026-12-06T21:09:39+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-06T23:56:07.346351+00:00",
+  "anon": [
+   "mengincar"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Arbitrum naik lebih dari 10% saat pembeli mengincar penembusan di atas resistensi kunci.  Arbitrum naik lebih dari 10% saat pembeli mengincar penembusan di atas resistensi kunci &nbsp;&nbsp; Traders Union",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "7bf0524e6203",
+  "title": "Analisis teknikal Walrus: Tren naik mengincar resistance $0,0215 saat pembeli mendominasi",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbThPSGEzNk5zZFRBbjMzS0lQeXpTUFBQT2VzZjBQRC1HdDVSRno1WDJNakNiNmQ3b0lmdm5WV3dLZnNod1Q5bVFJWkFvOUZFUURvb3gzWi1nTXJRVUdrd09ja2ZMRV95QTRueW1KMExQVVNQR1ZUaGtPenNneWpBdGtkSklkcHpDU2lrZ0k3TE1QQ3E0WHdVVElGR3NPWkdfVG9aVV9zWUE?oc=5",
+  "media": "Traders Union",
+  "published": "2026-12-06T17:14:15+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-06T23:56:07.346351+00:00",
+  "anon": [
+   "mengincar"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Analisis teknikal Walrus: Tren naik mengincar resistance $0,0215 saat pembeli mendominasi.  Analisis teknikal Walrus: Tren naik mengincar resistance $0,0215 saat pembeli mendominasi &nbsp;&nbsp; Traders Union",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
   "id": "f416dbb3164c",
   "title": "Zak Brown Kritik Rencana Penjualan Saham Tim Cadillac di F1",
   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxQW92THJobmFEUHJwUzJWMG5UdmFLWnE5ZVpaQUUtMDE1b3RURWFfVmQyM0czLUU2TFdtWjNkU1FPYTRIUnpDRXBkdVFEOHhtZ25yOUQ5NVQ2NkY5RmU2NUpCZ2N2M1ItUE5ocg?oc=5",
@@ -3238,7 +3383,7 @@
  {
   "id": "4611aaa13659",
   "title": "PKPU Kepung Adhi Karya (ADHI)",
-  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UYklsWEdLaFEtVlQ4a0dPLUNrRTdySUNSZGo4eFBURUM5Zi1rUVowQUxYdkJVWGN0eVhtcDN0Mzd1Rk9ubmhGUEtjYnhzNk9vYUxyUjlUaVEwcHQyOGtpMi1PdVFhZw?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KUDhBQ050QlFpQVUtUWI2TjFEckl3ODRKMGJsUkFVTjFLb3ZhSWpjVGlvU0tEd0hjV0pXY09Ld0ZfdWxuaHVFTmtaQWEwbFBvRW44SC1zTzZONGhYMmkyOThraXFsU0JIREZJ?oc=5",
   "media": "Emitennews.com",
   "published": "2026-12-04T01:25:00+00:00",
   "tickers": [
@@ -3947,9 +4092,9 @@
   "schedule": false,
   "party": false,
   "snippet": "UNVR Tebar Dividen Interim Rp60 per Saham, Imbal Hasil Capai 3,64%.  UNVR Tebar Dividen Interim Rp60 per Saham, Imbal Hasil Capai 3,64% &nbsp;&nbsp; Emitennews.com",
-  "corroboration": 1,
+  "corroboration": 2,
   "response": null,
-  "score": 19,
+  "score": 24,
   "outcome": null,
   "anomali": {
    "vol_z": 0.17,
@@ -4026,7 +4171,7 @@
   "first_seen": "2026-12-03T18:38:07.080932+00:00",
   "anon": [],
   "corp": [
-   "rights issue"
+   "private placement"
   ],
   "stance": null,
   "value_bn": 0.0,
@@ -4224,7 +4369,7 @@
   "first_seen": "2026-12-03T18:38:07.080932+00:00",
   "anon": [],
   "corp": [
-   "rights issue"
+   "private placement"
   ],
   "stance": null,
   "value_bn": 800000.0,
@@ -5293,7 +5438,7 @@
  {
   "id": "fb38fb53b75e",
   "title": "Harga Saham Emiten Prajogo (TPIA) Lanjut Bullish! Ekspansi Proyek WtE Dengan Danantara dan Aksi Buyback Saham Masih Bergulir - Sinar Harapan",
-  "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZnJRblF2RlBMNDJ6XzZhSXNlWUNiYnBuX0NlZkJzcVVZQi1wV0hQaGYzWXg0YTZmaDkyQlJzdW11OWdXRDVlRjB0Wmg2akhsT1FlRFpWRkV1bXNNWF9taWI1Zzg5dmgtUDQ2aTB4UDF1UWllNlVhbXl0TDJmQ2pzenFZZEo3dFY1UnZEMENvODR4aE9fclZrWFhJRU5pNGZWd0ZBUnFzaXlfMXlRZkIxN19oOVJFeTNxQklXanZmRWVKZ3lPcHoxMG02bXZnZHBfNFBldE93RktuOXRsUVVkSUc5RGROQ2UzYUZMQngwNUZlVEtFQ3NTbnc3aU51Z9IBgwJBVV95cUxOUndlSlBkaXBXQXdVbEwzTmVLUF9CcXVkcWQ1ZWIxMEZTeFN3NE1sYVNGV3FqVGtKRkNUcHhCOE1wdnR5VkJMcVRzc3JkOC01RGhJTW9KUW9MSXZianAwcnQya0pxbUQyREx0Zy1mb1BraEFWRFozNlRrdFJvUWE4eEozb3VxZFJ1WkhnWkVVUERBZnZmTF8xZldMREVxMjVBblJlenlKckpnUVFNX2doMGtlY3Q1bHp0al9zSnZTVVhtMVJEZC1qckFiaGhIREwySlgwaE10NUlWRmJyQkNKQjg5ank3NGVpZHhmNWlNMmpjZUlVLWxVTVZyNm9TVVpqbTJB?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOWEs3RjRZYjZsNW0wajRCUnNKSVRDSUpPcmRYZUp2WEhmckhtR3JLV0dvb3B2a0lhbklxQ25DYy03d3E3OGtMM19DdnVnRmtka3RQMGJoTndiUjJGSWt2bFpwNnFFRnczaElaU3BNZjdoOVVWOGN4Y1lDTmIydFRHcGFidXBwNldkYllUTk52OEszYzBoN1dKcHJTZmhMa2FuQmFzc0xsbFNpaFRHV3BveGVvR2hfZURsWXBmRWpKREx5T1kyTXZuUE05RHB4N0NQSTBDUVRCUDh6QU5qbnBZV2VCT0pOYzlrMlczdXZwNzJqZG0wQWt3TkhZMG1mTWdrWG1ORno1c9IBjAJBVV95cUxOOVRseFFQYkphajUtYm5JSE54VnpoemRTWDVhcjBZY1VTMVE3V1pYaXZneDBBa1FPdWNxZUdpQzZYTUEtU2hXVjRTR1kta09wSkRxY3NoejQ3azFONi1lUUlfX0l5Q3o3T0ZjU05CWXJ0QnhNdGpEVU1sVV8tRDYwQ1FoRFhoSHFXaWRnZmdBdE9yQWtZaVNRQlI0ZXptQXRXVlBUVGZia2ZTQVp2QXdCaURxWmVOaHpFZzR1bXBfdENIR1dZQnU4ME9BdzVEejVpSWFsQi04aDdiMVFHTWd3Z3VZUGVRbklMVTg5NGxMU1JMcFBodHl5aG00TkhUMUt2c1cxY2RmQzV1OE5K?oc=5",
   "media": "Sinar Harapan",
   "published": "2026-12-03T03:18:51+00:00",
   "tickers": [
@@ -5608,7 +5753,7 @@
  {
   "id": "82cad55a71f7",
   "title": "Kantongi Keuntungan dari Akuisisi, Rugi SINI Menjadi Laba",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcHBVeVd6X2ljd3FKbWFHT3JEdkhLZF9zZmZyRHFzM2hqRHdTMW05cERPUDNrQjlTUHplNE1xVVM0VUJhV1NwQUl4alBTVDhxVVNpamZ3czdKaW12b21YOWo5V2Nfc1Z0bUZzcFdHYWY0bHVleFlMVGhXR1h4X0djeHk1YTJqVmZfdUhCUXA3cDRiSHB1?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQk1sNEtZdXlCODk1VXd4LWF3a2N6Zi1pVVBhMkR2S0tPNmpFLThBcTNnNUpMSjJrR2JYbWdGazVNVzRXa0FMMkhnejRTNlJvU2tvZ240RHE2LUl3UzVtUklEUVczTm5fMmNCWllXdkl6dk5kZ0FSUUJrcU9SVVFMVVFSZzdBa3VCWkxkeC1UV1FhbFk?oc=5",
   "media": "KONTAN",
   "published": "2026-12-03T00:05:02+00:00",
   "tickers": [],
@@ -6077,6 +6222,34 @@
   "schedule": false,
   "party": false,
   "snippet": "FORU Beri Pinjaman Rp 555 Miliar ke Anak Usaha dari Hasil Rights Issue.  FORU Beri Pinjaman Rp 555 Miliar ke Anak Usaha dari Hasil Rights Issue &nbsp;&nbsp; investor.id",
+  "corroboration": 0,
+  "response": null,
+  "score": 12,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "6bf1bdc1f280",
+  "title": "SINI Cetak Laba Rp 670,79 Miliar Berkat Akuisisi Tambang",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxRlJueTZzLXVicEpUZUNoOFROR2ZrNXhwOHlrMWs4RDB2c2ZMZVpMdllWd1cxbEFCSGVIWHJOaEp2MlB0MWYxNXpxVTJZYkpZa3ZpMFY2Mzk0bUdraFdqZDVpWDR2dnY0?oc=5",
+  "media": "Demokratis.co.id",
+  "published": "2026-12-02T12:20:07+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [
+   "M&A"
+  ],
+  "asal": [],
+  "first_seen": "2026-12-06T23:56:07.346351+00:00",
+  "anon": [],
+  "corp": [
+   "akuisisi"
+  ],
+  "stance": null,
+  "value_bn": 670.79,
+  "schedule": false,
+  "party": false,
+  "snippet": "SINI Cetak Laba Rp 670,79 Miliar Berkat Akuisisi Tambang.  SINI Cetak Laba Rp 670,79 Miliar Berkat Akuisisi Tambang &nbsp;&nbsp; Demokratis.co.id",
   "corroboration": 0,
   "response": null,
   "score": 12,
@@ -18254,9 +18427,13 @@
   "snippet": "IHSG Hari Ini Melompat 1% ke 5.251, Saham ADRO hingga GOTO Menguat.  IHSG Hari Ini Melompat 1% ke 5.251, Saham ADRO hingga GOTO Menguat &nbsp;&nbsp; Liputan6.com",
   "corroboration": 1,
   "response": null,
-  "score": 6,
+  "score": 21,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": 0.34,
+   "abn5": 5.64,
+   "last": "2026-12-04"
+  }
  },
  {
   "id": "2e05360c4839",
@@ -42373,9 +42550,13 @@
   "snippet": "Aplikasi Makmur: Mengulas Transformasi Bisnis dan Kinerja Saham NINE, ADRO, dan CUAN.  Aplikasi Makmur: Mengulas Transformasi Bisnis dan Kinerja Saham NINE, ADRO, dan CUAN &nbsp;&nbsp; Semartara.news",
   "corroboration": 1,
   "response": null,
-  "score": 6,
+  "score": 21,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": 0.34,
+   "abn5": 5.64,
+   "last": "2026-12-04"
+  }
  },
  {
   "id": "6b691b104a0a",
@@ -45485,9 +45666,13 @@
   "snippet": "ADRO dan AADI Catat Transaksi Saham Rp66 Triliun.  ADRO dan AADI Catat Transaksi Saham Rp66 Triliun &nbsp;&nbsp; Koridor.co.id",
   "corroboration": 1,
   "response": null,
-  "score": 26,
+  "score": 41,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": 0.34,
+   "abn5": 5.64,
+   "last": "2026-12-04"
+  }
  },
  {
   "id": "1145c2f50a3d",
