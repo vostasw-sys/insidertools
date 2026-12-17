@@ -884,8 +884,8 @@
   "score": 6,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.63,
-   "abn5": -1.3,
+   "vol_z": -0.58,
+   "abn5": -2.33,
    "last": "2026-12-17"
   }
  },
@@ -2300,8 +2300,8 @@
   "score": 19,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.24,
-   "abn5": -0.47,
+   "vol_z": -0.18,
+   "abn5": -0.26,
    "last": "2026-12-17"
   }
  },
@@ -4627,8 +4627,8 @@
   "score": 31,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.63,
-   "abn5": -1.3,
+   "vol_z": -0.58,
+   "abn5": -2.33,
    "last": "2026-12-17"
   }
  },
@@ -4683,8 +4683,8 @@
   "score": 41,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.24,
-   "abn5": -0.47,
+   "vol_z": -0.18,
+   "abn5": -0.26,
    "last": "2026-12-17"
   }
  },
@@ -5128,8 +5128,8 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.01,
-   "abn5": 2.34,
+   "vol_z": -0.87,
+   "abn5": 2.96,
    "last": "2026-12-17"
   }
  },
@@ -5213,8 +5213,8 @@
   "score": 47,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.5,
-   "abn5": 4.06,
+   "vol_z": -0.44,
+   "abn5": 4.73,
    "last": "2026-12-17"
   }
  },
@@ -5580,8 +5580,8 @@
   "score": 9,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.01,
-   "abn5": 2.34,
+   "vol_z": -0.87,
+   "abn5": 2.96,
    "last": "2026-12-17"
   }
  },
@@ -8736,11 +8736,11 @@
   "snippet": "Trimegah Bangun Persada (NCKL) Tebar Dividen Interim Rp1,85 Triliun, Cek Jadwalnya.  Trimegah Bangun Persada (NCKL) Tebar Dividen Interim Rp1,85 Triliun, Cek Jadwalnya &nbsp;&nbsp; StockWatch.id",
   "corroboration": 1,
   "response": null,
-  "score": 41,
+  "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.52,
-   "abn5": 5.26,
+   "vol_z": -0.46,
+   "abn5": 4.73,
    "last": "2026-12-17"
   }
  },
@@ -8959,8 +8959,8 @@
   "score": 19,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.5,
-   "abn5": 4.06,
+   "vol_z": -0.44,
+   "abn5": 4.73,
    "last": "2026-12-17"
   }
  },
@@ -10365,8 +10365,8 @@
   "score": 15,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.01,
-   "abn5": 2.34,
+   "vol_z": -0.87,
+   "abn5": 2.96,
    "last": "2026-12-17"
   }
  },
@@ -10561,8 +10561,8 @@
   "score": 6,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.71,
-   "abn5": 2.85,
+   "vol_z": -0.58,
+   "abn5": 3.46,
    "last": "2026-12-17"
   }
  },
@@ -11476,8 +11476,8 @@
   "score": 36,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.63,
-   "abn5": -1.3,
+   "vol_z": -0.58,
+   "abn5": -2.33,
    "last": "2026-12-17"
   }
  },
@@ -13006,8 +13006,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.97,
-   "abn5": -0.67,
+   "vol_z": -0.95,
+   "abn5": -0.79,
    "last": "2026-12-17"
   }
  },
@@ -13850,11 +13850,11 @@
   "snippet": "Respons Permintaan Penjelasan BEI, MNC Bank (BABP) Pastikan Proses Pemulihan Layanan Terus Berjalan.  Respons Permintaan Penjelasan BEI, MNC Bank (BABP) Pastikan Proses Pemulihan Layanan Terus Berjalan &nbsp;&nbsp; InvestorTrust",
   "corroboration": 0,
   "response": null,
-  "score": 56,
+  "score": 41,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.29,
-   "abn5": -5.01,
+   "vol_z": -0.28,
+   "abn5": -0.04,
    "last": "2026-12-17"
   }
  },
@@ -13971,8 +13971,8 @@
   "score": 6,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.71,
-   "abn5": 2.85,
+   "vol_z": -0.58,
+   "abn5": 3.46,
    "last": "2026-12-17"
   }
  },
@@ -14285,8 +14285,8 @@
   "score": 11,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.5,
-   "abn5": 4.06,
+   "vol_z": -0.44,
+   "abn5": 4.73,
    "last": "2026-12-17"
   }
  },
@@ -16168,8 +16168,8 @@
   "score": 35,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.51,
-   "abn5": 0.1,
+   "vol_z": -0.41,
+   "abn5": -0.36,
    "last": "2026-12-17"
   }
  },
@@ -16200,8 +16200,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.51,
-   "abn5": 0.1,
+   "vol_z": -0.41,
+   "abn5": -0.36,
    "last": "2026-12-17"
   }
  },
@@ -16286,8 +16286,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.63,
-   "abn5": -1.3,
+   "vol_z": -0.58,
+   "abn5": -2.33,
    "last": "2026-12-17"
   }
  },
@@ -16686,8 +16686,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.63,
-   "abn5": -1.3,
+   "vol_z": -0.58,
+   "abn5": -2.33,
    "last": "2026-12-17"
   }
  },
@@ -16746,8 +16746,8 @@
   "score": 30,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.63,
-   "abn5": -1.3,
+   "vol_z": -0.58,
+   "abn5": -2.33,
    "last": "2026-12-17"
   }
  },
@@ -16779,7 +16779,7 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.35,
-   "abn5": 0.51,
+   "abn5": 2.06,
    "last": "2026-12-17"
   }
  },
@@ -16838,8 +16838,8 @@
   "score": 40,
   "outcome": null,
   "anomali": {
-   "vol_z": 0.97,
-   "abn5": -8.58,
+   "vol_z": 1.0,
+   "abn5": -8.09,
    "last": "2026-12-17"
   }
  },
@@ -16870,8 +16870,8 @@
   "score": 40,
   "outcome": null,
   "anomali": {
-   "vol_z": 0.97,
-   "abn5": -8.58,
+   "vol_z": 1.0,
+   "abn5": -8.09,
    "last": "2026-12-17"
   }
  },
@@ -16931,7 +16931,7 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.29,
-   "abn5": 3.15,
+   "abn5": 4.73,
    "last": "2026-12-17"
   }
  },
@@ -17212,8 +17212,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.51,
-   "abn5": 0.1,
+   "vol_z": -0.41,
+   "abn5": -0.36,
    "last": "2026-12-17"
   }
  },
@@ -17246,8 +17246,8 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.51,
-   "abn5": 0.1,
+   "vol_z": -0.41,
+   "abn5": -0.36,
    "last": "2026-12-17"
   }
  },
@@ -17361,8 +17361,8 @@
   "score": 21,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.71,
-   "abn5": 2.85,
+   "vol_z": -0.58,
+   "abn5": 3.46,
    "last": "2026-12-17"
   }
  },
@@ -17450,8 +17450,8 @@
   "score": 35,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.51,
-   "abn5": 0.1,
+   "vol_z": -0.41,
+   "abn5": -0.36,
    "last": "2026-12-17"
   }
  },
@@ -17913,8 +17913,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.51,
-   "abn5": 0.1,
+   "vol_z": -0.41,
+   "abn5": -0.36,
    "last": "2026-12-17"
   }
  },
@@ -18253,8 +18253,8 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.5,
-   "abn5": 4.06,
+   "vol_z": -0.44,
+   "abn5": 4.73,
    "last": "2026-12-17"
   }
  },
@@ -18282,11 +18282,11 @@
   "snippet": "BEI Minta Penjelasan MNC Bank (BABP) Soal Limit Rp2 Juta dan Likuiditas.  BEI Minta Penjelasan MNC Bank (BABP) Soal Limit Rp2 Juta dan Likuiditas &nbsp;&nbsp; KalderaNews",
   "corroboration": 0,
   "response": null,
-  "score": 59,
+  "score": 44,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.29,
-   "abn5": -5.01,
+   "vol_z": -0.28,
+   "abn5": -0.04,
    "last": "2026-12-17"
   }
  },
@@ -18593,8 +18593,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.24,
-   "abn5": -0.47,
+   "vol_z": -0.18,
+   "abn5": -0.26,
    "last": "2026-12-17"
   }
  },
@@ -19782,8 +19782,8 @@
   "score": 41,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.16,
-   "abn5": -3.26,
+   "vol_z": -1.09,
+   "abn5": -3.07,
    "last": "2026-12-17"
   }
  },
@@ -19924,8 +19924,8 @@
   "score": 41,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.24,
-   "abn5": -0.47,
+   "vol_z": -0.18,
+   "abn5": -0.26,
    "last": "2026-12-17"
   }
  },
@@ -20416,7 +20416,7 @@
   "outcome": null,
   "anomali": {
    "vol_z": -0.56,
-   "abn5": -6.45,
+   "abn5": -9.56,
    "last": "2026-12-17"
   }
  },
@@ -20631,8 +20631,8 @@
   "score": 32,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.24,
-   "abn5": -0.47,
+   "vol_z": -0.18,
+   "abn5": -0.26,
    "last": "2026-12-17"
   }
  },
@@ -20909,8 +20909,8 @@
   "score": 11,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.51,
-   "abn5": 0.1,
+   "vol_z": -0.41,
+   "abn5": -0.36,
    "last": "2026-12-17"
   }
  },
@@ -21113,8 +21113,8 @@
   "score": 19,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.51,
-   "abn5": 0.1,
+   "vol_z": -0.41,
+   "abn5": -0.36,
    "last": "2026-12-17"
   }
  },
@@ -21973,8 +21973,8 @@
   "score": 29,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.51,
-   "abn5": 0.1,
+   "vol_z": -0.41,
+   "abn5": -0.36,
    "last": "2026-12-17"
   }
  },
@@ -22617,8 +22617,8 @@
   "score": 30,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.63,
-   "abn5": -1.3,
+   "vol_z": -0.58,
+   "abn5": -2.33,
    "last": "2026-12-17"
   }
  },
@@ -22766,8 +22766,8 @@
   "score": 31,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.01,
-   "abn5": 2.34,
+   "vol_z": -0.87,
+   "abn5": 2.96,
    "last": "2026-12-17"
   }
  },
@@ -23043,8 +23043,8 @@
   "score": 22,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.01,
-   "abn5": 2.34,
+   "vol_z": -0.87,
+   "abn5": 2.96,
    "last": "2026-12-17"
   }
  },
@@ -23108,8 +23108,8 @@
   "score": 20,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.01,
-   "abn5": 2.34,
+   "vol_z": -0.87,
+   "abn5": 2.96,
    "last": "2026-12-17"
   }
  },
@@ -23535,8 +23535,8 @@
   "score": 22,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.01,
-   "abn5": 2.34,
+   "vol_z": -0.87,
+   "abn5": 2.96,
    "last": "2026-12-17"
   }
  },
@@ -23762,8 +23762,8 @@
   "score": 22,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.01,
-   "abn5": 2.34,
+   "vol_z": -0.87,
+   "abn5": 2.96,
    "last": "2026-12-17"
   }
  },
@@ -23878,8 +23878,8 @@
   "score": 22,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.01,
-   "abn5": 2.34,
+   "vol_z": -0.87,
+   "abn5": 2.96,
    "last": "2026-12-17"
   }
  },
@@ -23913,8 +23913,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.01,
-   "abn5": 2.34,
+   "vol_z": -0.87,
+   "abn5": 2.96,
    "last": "2026-12-17"
   }
  },
@@ -24876,8 +24876,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.5,
-   "abn5": 4.06,
+   "vol_z": -0.41,
+   "abn5": -0.36,
    "last": "2026-12-17"
   }
  },
@@ -24933,8 +24933,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.24,
-   "abn5": -0.47,
+   "vol_z": -0.18,
+   "abn5": -0.26,
    "last": "2026-12-17"
   }
  },
@@ -24966,8 +24966,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.24,
-   "abn5": -0.47,
+   "vol_z": -0.18,
+   "abn5": -0.26,
    "last": "2026-12-17"
   }
  },
@@ -24998,8 +24998,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.24,
-   "abn5": -0.47,
+   "vol_z": -0.18,
+   "abn5": -0.26,
    "last": "2026-12-17"
   }
  },
@@ -25160,8 +25160,8 @@
   "score": 19,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.01,
-   "abn5": 2.34,
+   "vol_z": -0.87,
+   "abn5": 2.96,
    "last": "2026-12-17"
   }
  },
@@ -25427,8 +25427,8 @@
   "score": 22,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.01,
-   "abn5": 2.34,
+   "vol_z": -0.87,
+   "abn5": 2.96,
    "last": "2026-12-17"
   }
  },
@@ -25693,8 +25693,8 @@
   "score": 35,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.51,
-   "abn5": 0.1,
+   "vol_z": -0.41,
+   "abn5": -0.36,
    "last": "2026-12-17"
   }
  },
@@ -25865,8 +25865,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.01,
-   "abn5": 2.34,
+   "vol_z": -0.87,
+   "abn5": 2.96,
    "last": "2026-12-17"
   }
  },
@@ -26351,8 +26351,8 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.01,
-   "abn5": 2.34,
+   "vol_z": -0.87,
+   "abn5": 2.96,
    "last": "2026-12-17"
   }
  },
@@ -27285,8 +27285,8 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.51,
-   "abn5": 0.1,
+   "vol_z": -0.41,
+   "abn5": -0.36,
    "last": "2026-12-17"
   }
  },
@@ -27373,8 +27373,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.51,
-   "abn5": 0.1,
+   "vol_z": -0.41,
+   "abn5": -0.36,
    "last": "2026-12-17"
   }
  },
@@ -29042,8 +29042,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.51,
-   "abn5": 0.1,
+   "vol_z": -0.41,
+   "abn5": -0.36,
    "last": "2026-12-17"
   }
  },
@@ -29130,8 +29130,8 @@
   "score": 19,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.51,
-   "abn5": 0.1,
+   "vol_z": -0.41,
+   "abn5": -0.36,
    "last": "2026-12-17"
   }
  },
@@ -30108,8 +30108,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.51,
-   "abn5": 0.1,
+   "vol_z": -0.41,
+   "abn5": -0.36,
    "last": "2026-12-17"
   }
  },
@@ -30224,8 +30224,8 @@
   "score": 22,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.51,
-   "abn5": 0.1,
+   "vol_z": -0.41,
+   "abn5": -0.36,
    "last": "2026-12-17"
   }
  },
@@ -30560,8 +30560,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.51,
-   "abn5": 0.1,
+   "vol_z": -0.41,
+   "abn5": -0.36,
    "last": "2026-12-17"
   }
  },
@@ -32195,8 +32195,8 @@
   "score": 6,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.63,
-   "abn5": -1.3,
+   "vol_z": -0.58,
+   "abn5": -2.33,
    "last": "2026-12-17"
   }
  },
@@ -32763,8 +32763,8 @@
   "score": 35,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.51,
-   "abn5": 0.1,
+   "vol_z": -0.41,
+   "abn5": -0.36,
    "last": "2026-12-17"
   }
  },
@@ -35179,8 +35179,8 @@
   "score": 11,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.5,
-   "abn5": 4.06,
+   "vol_z": -0.44,
+   "abn5": 4.73,
    "last": "2026-12-17"
   }
  },
@@ -36018,8 +36018,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.63,
-   "abn5": -1.3,
+   "vol_z": -0.58,
+   "abn5": -2.33,
    "last": "2026-12-17"
   }
  },
@@ -36463,8 +36463,8 @@
   "score": 6,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.71,
-   "abn5": 2.85,
+   "vol_z": -0.58,
+   "abn5": 3.46,
    "last": "2026-12-17"
   }
  },
@@ -37341,8 +37341,8 @@
   "score": 12,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.63,
-   "abn5": -1.3,
+   "vol_z": -0.58,
+   "abn5": -2.33,
    "last": "2026-12-17"
   }
  },
@@ -43364,8 +43364,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.63,
-   "abn5": -1.3,
+   "vol_z": -0.58,
+   "abn5": -2.33,
    "last": "2026-12-17"
   }
  },
@@ -43397,8 +43397,8 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.5,
-   "abn5": 4.06,
+   "vol_z": -0.44,
+   "abn5": 4.73,
    "last": "2026-12-17"
   }
  },
@@ -43675,8 +43675,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.01,
-   "abn5": 2.34,
+   "vol_z": -0.87,
+   "abn5": 2.96,
    "last": "2026-12-17"
   }
  },
@@ -44270,8 +44270,8 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.16,
-   "abn5": -3.26,
+   "vol_z": -1.09,
+   "abn5": -3.07,
    "last": "2026-12-17"
   }
  },
@@ -44305,8 +44305,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.16,
-   "abn5": -3.26,
+   "vol_z": -1.09,
+   "abn5": -3.07,
    "last": "2026-12-17"
   }
  },
@@ -44605,8 +44605,8 @@
   "score": 36,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.63,
-   "abn5": -1.3,
+   "vol_z": -0.58,
+   "abn5": -2.33,
    "last": "2026-12-17"
   }
  },
@@ -44695,8 +44695,8 @@
   "score": 22,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.16,
-   "abn5": -3.26,
+   "vol_z": -1.09,
+   "abn5": -3.07,
    "last": "2026-12-17"
   }
  },
@@ -44889,8 +44889,8 @@
   "score": 19,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.16,
-   "abn5": -3.26,
+   "vol_z": -1.09,
+   "abn5": -3.07,
    "last": "2026-12-17"
   }
  },
@@ -45161,8 +45161,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.63,
-   "abn5": -1.3,
+   "vol_z": -0.58,
+   "abn5": -2.33,
    "last": "2026-12-17"
   }
  },
@@ -45195,8 +45195,8 @@
   "score": 22,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.16,
-   "abn5": -3.26,
+   "vol_z": -1.09,
+   "abn5": -3.07,
    "last": "2026-12-17"
   }
  },
@@ -45279,8 +45279,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.24,
-   "abn5": -0.47,
+   "vol_z": -0.18,
+   "abn5": -0.26,
    "last": "2026-12-17"
   }
  },
@@ -45369,8 +45369,8 @@
   "score": 9,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.16,
-   "abn5": -3.26,
+   "vol_z": -1.09,
+   "abn5": -3.07,
    "last": "2026-12-17"
   }
  },
@@ -46129,8 +46129,8 @@
   "score": 22,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.16,
-   "abn5": -3.26,
+   "vol_z": -1.09,
+   "abn5": -3.07,
    "last": "2026-12-17"
   }
  },
@@ -46477,8 +46477,8 @@
   "score": 22,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.16,
-   "abn5": -3.26,
+   "vol_z": -1.09,
+   "abn5": -3.07,
    "last": "2026-12-17"
   }
  },
@@ -46567,8 +46567,8 @@
   "score": 31,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.16,
-   "abn5": -3.26,
+   "vol_z": -1.09,
+   "abn5": -3.07,
    "last": "2026-12-17"
   }
  },
@@ -47905,8 +47905,8 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.51,
-   "abn5": 0.1,
+   "vol_z": -0.41,
+   "abn5": -0.36,
    "last": "2026-12-17"
   }
  },
@@ -49658,8 +49658,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.24,
-   "abn5": -0.47,
+   "vol_z": -0.18,
+   "abn5": -0.26,
    "last": "2026-12-17"
   }
  },
@@ -50796,8 +50796,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.24,
-   "abn5": -0.47,
+   "vol_z": -0.18,
+   "abn5": -0.26,
    "last": "2026-12-17"
   }
  },
@@ -50828,8 +50828,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.24,
-   "abn5": -0.47,
+   "vol_z": -0.18,
+   "abn5": -0.26,
    "last": "2026-12-17"
   }
  },
@@ -50916,8 +50916,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.24,
-   "abn5": -0.47,
+   "vol_z": -0.18,
+   "abn5": -0.26,
    "last": "2026-12-17"
   }
  },
@@ -51122,8 +51122,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.24,
-   "abn5": -0.47,
+   "vol_z": -0.18,
+   "abn5": -0.26,
    "last": "2026-12-17"
   }
  },
@@ -51542,8 +51542,8 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.01,
-   "abn5": 2.34,
+   "vol_z": -0.87,
+   "abn5": 2.96,
    "last": "2026-12-17"
   }
  },
@@ -54650,8 +54650,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.01,
-   "abn5": 2.34,
+   "vol_z": -0.87,
+   "abn5": 2.96,
    "last": "2026-12-17"
   }
  },
@@ -54682,8 +54682,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.01,
-   "abn5": 2.34,
+   "vol_z": -0.87,
+   "abn5": 2.96,
    "last": "2026-12-17"
   }
  },
@@ -54932,8 +54932,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.01,
-   "abn5": 2.34,
+   "vol_z": -0.87,
+   "abn5": 2.96,
    "last": "2026-12-17"
   }
  },
@@ -54964,8 +54964,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.01,
-   "abn5": 2.34,
+   "vol_z": -0.87,
+   "abn5": 2.96,
    "last": "2026-12-17"
   }
  },
@@ -54996,8 +54996,8 @@
   "score": 30,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.01,
-   "abn5": 2.34,
+   "vol_z": -0.87,
+   "abn5": 2.96,
    "last": "2026-12-17"
   }
  },
@@ -55028,8 +55028,8 @@
   "score": 30,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.01,
-   "abn5": 2.34,
+   "vol_z": -0.87,
+   "abn5": 2.96,
    "last": "2026-12-17"
   }
  },
@@ -55060,8 +55060,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.01,
-   "abn5": 2.34,
+   "vol_z": -0.87,
+   "abn5": 2.96,
    "last": "2026-12-17"
   }
  },
@@ -55092,8 +55092,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.01,
-   "abn5": 2.34,
+   "vol_z": -0.87,
+   "abn5": 2.96,
    "last": "2026-12-17"
   }
  },
@@ -55289,8 +55289,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.01,
-   "abn5": 2.34,
+   "vol_z": -0.87,
+   "abn5": 2.96,
    "last": "2026-12-17"
   }
  },
@@ -55321,8 +55321,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.01,
-   "abn5": 2.34,
+   "vol_z": -0.87,
+   "abn5": 2.96,
    "last": "2026-12-17"
   }
  },
@@ -55355,8 +55355,8 @@
   "score": 35,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.01,
-   "abn5": 2.34,
+   "vol_z": -0.87,
+   "abn5": 2.96,
    "last": "2026-12-17"
   }
  },
@@ -55503,8 +55503,8 @@
   "score": 29,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.01,
-   "abn5": 2.34,
+   "vol_z": -0.87,
+   "abn5": 2.96,
    "last": "2026-12-17"
   }
  },
@@ -55693,8 +55693,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.24,
-   "abn5": -0.47,
+   "vol_z": -0.18,
+   "abn5": -0.26,
    "last": "2026-12-17"
   }
  },
@@ -56101,8 +56101,8 @@
   "score": 6,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.01,
-   "abn5": 2.34,
+   "vol_z": -0.87,
+   "abn5": 2.96,
    "last": "2026-12-17"
   }
  },
@@ -58669,8 +58669,8 @@
   "score": 21,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.63,
-   "abn5": -1.3,
+   "vol_z": -0.58,
+   "abn5": -2.33,
    "last": "2026-12-17"
   }
  },
@@ -59629,8 +59629,8 @@
   "score": 11,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.63,
-   "abn5": -1.3,
+   "vol_z": -0.58,
+   "abn5": -2.33,
    "last": "2026-12-17"
   }
  },
@@ -60485,8 +60485,8 @@
   "score": 6,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.71,
-   "abn5": 2.85,
+   "vol_z": -0.58,
+   "abn5": 3.46,
    "last": "2026-12-17"
   }
  },
@@ -63513,8 +63513,8 @@
   "score": 15,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.5,
-   "abn5": 4.06,
+   "vol_z": -0.44,
+   "abn5": 4.73,
    "last": "2026-12-17"
   }
  },
@@ -63576,8 +63576,8 @@
   "score": 26,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.71,
-   "abn5": 2.85,
+   "vol_z": -0.58,
+   "abn5": 3.46,
    "last": "2026-12-17"
   }
  },
@@ -63962,8 +63962,8 @@
   "score": 15,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.5,
-   "abn5": 4.06,
+   "vol_z": -0.44,
+   "abn5": 4.73,
    "last": "2026-12-17"
   }
  },
@@ -65603,8 +65603,8 @@
   "score": 11,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.24,
-   "abn5": -0.47,
+   "vol_z": -0.18,
+   "abn5": -0.26,
    "last": "2026-12-17"
   }
  },
@@ -66323,8 +66323,8 @@
   "score": 25,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.24,
-   "abn5": -0.47,
+   "vol_z": -0.18,
+   "abn5": -0.26,
    "last": "2026-12-17"
   }
  },
@@ -66358,8 +66358,8 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.24,
-   "abn5": -0.47,
+   "vol_z": -0.18,
+   "abn5": -0.26,
    "last": "2026-12-17"
   }
  },
@@ -66587,8 +66587,8 @@
   "score": 21,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.24,
-   "abn5": -0.47,
+   "vol_z": -0.18,
+   "abn5": -0.26,
    "last": "2026-12-17"
   }
  },
@@ -66677,8 +66677,8 @@
   "score": 22,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.24,
-   "abn5": -0.47,
+   "vol_z": -0.18,
+   "abn5": -0.26,
    "last": "2026-12-17"
   }
  },
@@ -66829,8 +66829,8 @@
   "score": 19,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.24,
-   "abn5": -0.47,
+   "vol_z": -0.18,
+   "abn5": -0.26,
    "last": "2026-12-17"
   }
  },
@@ -68333,8 +68333,8 @@
   "score": 21,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.63,
-   "abn5": -1.3,
+   "vol_z": -0.58,
+   "abn5": -2.33,
    "last": "2026-12-17"
   }
  },
@@ -68493,8 +68493,8 @@
   "score": 41,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.5,
-   "abn5": 4.06,
+   "vol_z": -0.44,
+   "abn5": 4.73,
    "last": "2026-12-17"
   }
  },
@@ -71435,8 +71435,8 @@
   "score": 14,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.63,
-   "abn5": -1.3,
+   "vol_z": -0.58,
+   "abn5": -2.33,
    "last": "2026-12-17"
   }
  },
@@ -77784,8 +77784,8 @@
   "score": 19,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.5,
-   "abn5": 4.06,
+   "vol_z": -0.44,
+   "abn5": 4.73,
    "last": "2026-12-17"
   }
  },
@@ -78233,8 +78233,8 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.16,
-   "abn5": -3.26,
+   "vol_z": -1.09,
+   "abn5": -3.07,
    "last": "2026-12-17"
   }
  },
@@ -78567,8 +78567,8 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.16,
-   "abn5": -3.26,
+   "vol_z": -1.09,
+   "abn5": -3.07,
    "last": "2026-12-17"
   }
  },
@@ -80006,8 +80006,8 @@
   "score": 14,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.63,
-   "abn5": -1.3,
+   "vol_z": -0.58,
+   "abn5": -2.33,
    "last": "2026-12-17"
   }
  },
@@ -80040,8 +80040,8 @@
   "score": 4,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.63,
-   "abn5": -1.3,
+   "vol_z": -0.58,
+   "abn5": -2.33,
    "last": "2026-12-17"
   }
  },
@@ -80601,8 +80601,8 @@
   "score": 4,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.63,
-   "abn5": -1.3,
+   "vol_z": -0.58,
+   "abn5": -2.33,
    "last": "2026-12-17"
   }
  },
@@ -80713,8 +80713,8 @@
   "score": 0,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.63,
-   "abn5": -1.3,
+   "vol_z": -0.58,
+   "abn5": -2.33,
    "last": "2026-12-17"
   }
  },
@@ -81021,8 +81021,8 @@
   "score": 19,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.16,
-   "abn5": -3.26,
+   "vol_z": -1.09,
+   "abn5": -3.07,
    "last": "2026-12-17"
   }
  },
@@ -81115,8 +81115,8 @@
   "score": 16,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.16,
-   "abn5": -3.26,
+   "vol_z": -1.09,
+   "abn5": -3.07,
    "last": "2026-12-17"
   }
  },
@@ -81179,8 +81179,8 @@
   "score": 19,
   "outcome": null,
   "anomali": {
-   "vol_z": -1.16,
-   "abn5": -3.26,
+   "vol_z": -1.09,
+   "abn5": -3.07,
    "last": "2026-12-17"
   }
  },
@@ -81351,8 +81351,8 @@
   "score": 4,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.63,
-   "abn5": -1.3,
+   "vol_z": -0.58,
+   "abn5": -2.33,
    "last": "2026-12-17"
   }
  },
@@ -81732,8 +81732,8 @@
   "score": 4,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.63,
-   "abn5": -1.3,
+   "vol_z": -0.58,
+   "abn5": -2.33,
    "last": "2026-12-17"
   }
  },
@@ -82212,8 +82212,8 @@
   "score": 15,
   "outcome": null,
   "anomali": {
-   "vol_z": -0.51,
-   "abn5": 0.1,
+   "vol_z": -0.41,
+   "abn5": -0.36,
    "last": "2026-12-17"
   }
  },
