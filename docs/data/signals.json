@@ -1,5 +1,31 @@
 [
  {
+  "id": "a1951fd27bb2",
+  "title": "Hampir Sebulan Jalan Dilubangi Belum Diaspal, Pengendara Terjungkal di Lintas Timur dan Barat Panyabungan",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZlFfX2FXUHRFd0RmLS0tRzRueUtwMFo2NXRPNm1vYWwydGIzdHdvVWFyMlh0VnE4QUFwaTl4ZGZoa2ZvTmd4QW5qZi1IYTRNUVpjeVBjUHNqMHNYSmJfZkxHZmxEcjZUemI2MGZDZzRjbTlJUVdZYVQtejFJVm0wUWZDUEZ1RV80Z1djU29iVGZGRGFVUHdfUGlIMm9iQlIxWnMtOHdkMGUweXp0NEhxTXNaNjFDZEc0SUNPSm0xRVp2UDM5WVRUVEVVVHhVVVk?oc=5",
+  "media": "Waspada.id",
+  "published": "2026-12-19T02:22:38+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-19T02:27:16.021718+00:00",
+  "anon": [
+   "informasi yang dihimpun"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Hampir Sebulan Jalan Dilubangi Belum Diaspal, Pengendara Terjungkal di Lintas Timur dan Barat Panyabungan.  Hampir Sebulan Jalan Dilubangi Belum Diaspal, Pengendara Terjungkal di Lintas Timur dan Barat Panyabungan &nbsp;&nbsp; Waspada.id",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
   "id": "8ed5bd2f9df9",
   "title": "Emiten Melakukan Buyback untuk Tingkatkan Nilai Saham",
   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ud2hZS2ZieUVkdWdZVGpJbXdFLUdONEl0VG90eVZ1OXdMMG1IRkRzU0Z2VkxDRERObGEzQ2hpbmEyeUl2RGtidzd6Z0tic1BpUUxUSklnb0xhM0tjMGNHMmZHWHpQSzNLa3NHemRKWQ?oc=5",
@@ -21,6 +47,37 @@
   "schedule": false,
   "party": false,
   "snippet": "Emiten Melakukan Buyback untuk Tingkatkan Nilai Saham.  Emiten Melakukan Buyback untuk Tingkatkan Nilai Saham &nbsp;&nbsp; MediaKompeten",
+  "corroboration": 0,
+  "response": null,
+  "score": 6,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "16b89d6146de",
+  "title": "Rights Issue (HMETD) Adalah: Aturan OJK & Dampak Dilusi",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Cb3dWenBVZjJyRjhQNDNGUXYyMGNLTUJqTll2X19PcDRvOXpTSGF3aVFNU29yNmM5N0M0X0NuaUw0aE9rSURqc3ZMYXN4cWFKT0JVeE5EVzBybXNhNy1rZmlORWNuZ0Q1aG8zejMxblZ0eFpfd2c?oc=5",
+  "media": "Pluang",
+  "published": "2026-12-18T19:46:09+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [
+   "Penerbitan saham"
+  ],
+  "asal": [
+   "Regulator (OJK/BEI)"
+  ],
+  "first_seen": "2026-12-18T07:52:16.148992+00:00",
+  "anon": [],
+  "corp": [
+   "rights issue",
+   "hmetd"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Rights Issue (HMETD) Adalah: Aturan OJK & Dampak Dilusi.  Rights Issue (HMETD) Adalah: Aturan OJK & Dampak Dilusi &nbsp;&nbsp; Pluang",
   "corroboration": 0,
   "response": null,
   "score": 6,
@@ -1015,37 +1072,6 @@
   "schedule": false,
   "party": false,
   "snippet": "ADFS Bidik 56,77 Persen Saham WIDI Lewat Akuisisi.  ADFS Bidik 56,77 Persen Saham WIDI Lewat Akuisisi &nbsp;&nbsp; BeritaJejaring.co.id",
-  "corroboration": 0,
-  "response": null,
-  "score": 6,
-  "outcome": null,
-  "anomali": null
- },
- {
-  "id": "16b89d6146de",
-  "title": "Rights Issue (HMETD) Adalah: Aturan OJK & Dampak Dilusi",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Cb3dWenBVZjJyRjhQNDNGUXYyMGNLTUJqTll2X19PcDRvOXpTSGF3aVFNU29yNmM5N0M0X0NuaUw0aE9rSURqc3ZMYXN4cWFKT0JVeE5EVzBybXNhNy1rZmlORWNuZ0Q1aG8zejMxblZ0eFpfd2c?oc=5",
-  "media": "Pluang",
-  "published": "2026-12-18T03:54:41+00:00",
-  "tickers": [],
-  "uma": false,
-  "jenis": [
-   "Penerbitan saham"
-  ],
-  "asal": [
-   "Regulator (OJK/BEI)"
-  ],
-  "first_seen": "2026-12-18T07:52:16.148992+00:00",
-  "anon": [],
-  "corp": [
-   "rights issue",
-   "hmetd"
-  ],
-  "stance": null,
-  "value_bn": 0.0,
-  "schedule": false,
-  "party": false,
-  "snippet": "Rights Issue (HMETD) Adalah: Aturan OJK & Dampak Dilusi.  Rights Issue (HMETD) Adalah: Aturan OJK & Dampak Dilusi &nbsp;&nbsp; Pluang",
   "corroboration": 0,
   "response": null,
   "score": 6,
@@ -8951,6 +8977,32 @@
   "anomali": null
  },
  {
+  "id": "6e667a86a681",
+  "title": "Taipan properti Vietnam mana yang akan berpartisipasi dalam proyek Trump Tower Hanoi?",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeWdRSm9SZXdCd2dGakdPeXNVNi1wR0FYZEhBTndrVW1KX2FicWU2bG01SGpZQkhXeWFETkEzQ3hQTGNVUmd4WEdUR2RmZGVqSUNhaW1McFpSQWFXbVgwbjlpUkdTbHk0eUhxakZIbU9SQmdQSjlVMGpSMWtXM2libTVMUGZDck55bFZ2R3VHY1gxbXNoMVA4?oc=5",
+  "media": "Vietnam.vn",
+  "published": "2026-12-14T07:56:38+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-19T02:27:16.021718+00:00",
+  "anon": [
+   "menurut sumber"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Taipan properti Vietnam mana yang akan berpartisipasi dalam proyek Trump Tower Hanoi?.  Taipan properti Vietnam mana yang akan berpartisipasi dalam proyek Trump Tower Hanoi? &nbsp;&nbsp; Vietnam.vn",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
   "id": "cdb2747b7fb9",
   "title": "Jusuf Hamka Kembali Borong Saham CMNP Jelang Akhir 2026",
   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbl95MVBlMnJhOW5qN1hRU2l6T09OMDE1X1lHd1pGNnQyNDBSVU1mZFAwY3BkZzhCM2pobWZ3NV9ES2lwTmV1NC0wQlJmQVAyVzRLbUFtOEItRkZfS29XbHZ3MkR6aHpuLVJqM0x2SW5yLTZLQmZYODFZb3JFQ1FSTmFiQUZKZnhFck5TcTdhWTZnWU5MRlRxejdhOU82bWZ6dG1kWUo0S0pPampi?oc=5",
@@ -8998,6 +9050,32 @@
   "schedule": false,
   "party": false,
   "snippet": "Analisis teknikal Zcash: Setup bearish mengincar support $660,42.  Analisis teknikal Zcash: Setup bearish mengincar support $660,42 &nbsp;&nbsp; Traders Union",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "09e30aa43569",
+  "title": "PLN Jadwalkan Pemadaman Listrik di Serang hingga Sore",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MM04zSzdnN01DemdsQnk5V0IzM1Y5WUlYY1V1WV9MS3M0cWNhWHBUdFZQX2JGSGhrcXRiUVNtcVctUFprd2JpSDlndnBfTjdQTVJaamdLYk9RTlVmWDgzTXRR?oc=5",
+  "media": "Limapagi",
+  "published": "2026-12-14T06:26:49+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-19T02:27:16.021718+00:00",
+  "anon": [
+   "informasi yang dihimpun"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "PLN Jadwalkan Pemadaman Listrik di Serang hingga Sore.  PLN Jadwalkan Pemadaman Listrik di Serang hingga Sore &nbsp;&nbsp; Limapagi",
   "corroboration": 0,
   "response": null,
   "score": 16,
@@ -10090,6 +10168,37 @@
   "corroboration": 0,
   "response": null,
   "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "c4073520a918",
+  "title": "Empat Emiten Siapkan Buyback Saham Jelang Delisting BEI",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10WUcwcHVHWWtWdUo1cGZRWWxQVTlITlIxNXpReXROeW1ld2wxWTR5dDRjbmJhNmR4Y2tYTmVIdUhzdzA1ZWRFUlZJdUFtVlM1ZkxON2VvZ0NwZENqRDhOOTRvOXhDZ21GQnc?oc=5",
+  "media": "Limapagi",
+  "published": "2026-12-12T21:18:00+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [
+   "Pembelian/penjualan besar"
+  ],
+  "asal": [
+   "Regulator (OJK/BEI)"
+  ],
+  "first_seen": "2026-12-19T02:27:16.021718+00:00",
+  "anon": [],
+  "corp": [
+   "buyback",
+   "delisting"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Empat Emiten Siapkan Buyback Saham Jelang Delisting BEI.  Empat Emiten Siapkan Buyback Saham Jelang Delisting BEI &nbsp;&nbsp; Limapagi",
+  "corroboration": 0,
+  "response": null,
+  "score": 6,
   "outcome": null,
   "anomali": null
  },
@@ -24024,11 +24133,7 @@
   "response": null,
   "score": 41,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.06,
-   "abn5": -3.07,
-   "last": "2026-12-17"
-  }
+  "anomali": null
  },
  {
   "id": "47712ce47252",
@@ -24655,13 +24760,9 @@
   "snippet": "Island Concepts (ICON) Buka Suara soal Gejolak Saham, Ini Penjelasan ke BEI.  Island Concepts (ICON) Buka Suara soal Gejolak Saham, Ini Penjelasan ke BEI &nbsp;&nbsp; StockWatch.id",
   "corroboration": 0,
   "response": null,
-  "score": 56,
+  "score": 41,
   "outcome": null,
-  "anomali": {
-   "vol_z": -0.55,
-   "abn5": -9.56,
-   "last": "2026-12-17"
-  }
+  "anomali": null
  },
  {
   "id": "172bb2fa52b8",
@@ -48494,11 +48595,7 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.06,
-   "abn5": -3.07,
-   "last": "2026-12-17"
-  }
+  "anomali": null
  },
  {
   "id": "fac5c7e61bd5",
@@ -48529,11 +48626,7 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.06,
-   "abn5": -3.07,
-   "last": "2026-12-17"
-  }
+  "anomali": null
  },
  {
   "id": "69eedeb0bebf",
@@ -48919,11 +49012,7 @@
   "response": null,
   "score": 22,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.06,
-   "abn5": -3.07,
-   "last": "2026-12-17"
-  }
+  "anomali": null
  },
  {
   "id": "b63631dc0d1c",
@@ -49113,11 +49202,7 @@
   "response": null,
   "score": 19,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.06,
-   "abn5": -3.07,
-   "last": "2026-12-17"
-  }
+  "anomali": null
  },
  {
   "id": "740b016f6b82",
@@ -49419,11 +49504,7 @@
   "response": null,
   "score": 22,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.06,
-   "abn5": -3.07,
-   "last": "2026-12-17"
-  }
+  "anomali": null
  },
  {
   "id": "33c838bc5594",
@@ -49593,11 +49674,7 @@
   "response": null,
   "score": 9,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.06,
-   "abn5": -3.07,
-   "last": "2026-12-17"
-  }
+  "anomali": null
  },
  {
   "id": "d7ff1601ac63",
@@ -50353,11 +50430,7 @@
   "response": null,
   "score": 22,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.06,
-   "abn5": -3.07,
-   "last": "2026-12-17"
-  }
+  "anomali": null
  },
  {
   "id": "9ee117954981",
@@ -50701,11 +50774,7 @@
   "response": null,
   "score": 22,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.06,
-   "abn5": -3.07,
-   "last": "2026-12-17"
-  }
+  "anomali": null
  },
  {
   "id": "6efae9b1ff0d",
@@ -50791,11 +50860,7 @@
   "response": null,
   "score": 31,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.06,
-   "abn5": -3.07,
-   "last": "2026-12-17"
-  }
+  "anomali": null
  },
  {
   "id": "736d8d764145",
@@ -82469,11 +82534,7 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.06,
-   "abn5": -3.07,
-   "last": "2026-12-17"
-  }
+  "anomali": null
  },
  {
   "id": "201bfcc18888",
@@ -82803,11 +82864,7 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.06,
-   "abn5": -3.07,
-   "last": "2026-12-17"
-  }
+  "anomali": null
  },
  {
   "id": "90a4a2e0795b",
@@ -85257,11 +85314,7 @@
   "response": null,
   "score": 19,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.06,
-   "abn5": -3.07,
-   "last": "2026-12-17"
-  }
+  "anomali": null
  },
  {
   "id": "118ac57e60f5",
@@ -85351,11 +85404,7 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.06,
-   "abn5": -3.07,
-   "last": "2026-12-17"
-  }
+  "anomali": null
  },
  {
   "id": "91d26367efb2",
@@ -85415,11 +85464,7 @@
   "response": null,
   "score": 19,
   "outcome": null,
-  "anomali": {
-   "vol_z": -1.06,
-   "abn5": -3.07,
-   "last": "2026-12-17"
-  }
+  "anomali": null
  },
  {
   "id": "ba3866cd0942",
