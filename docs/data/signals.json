@@ -4614,7 +4614,7 @@
  {
   "id": "0c4f8797906a",
   "title": "Divestasi Collega Tuntas, Entitas TLKM Raup Rp304,9 Miliar",
-  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYTNPWkItSVN2SkkyUlhxQkFwSlZOczB3UF83QWo4TFExNm9Kb0lNY3IxaVphOWNqVVpwcVdIMmd0N004bVBqSkZ5bHlERXZIaE1nTmJ1dUNyRFk5UHc3RUJfYWl5NF9ZNHdhdXQyNWhKS196RUU5NWVrQlI1S21oT0t3OGh4Q3JqQlh1dw?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOUk0X1FWT3ptQlE1NFRhVkVQM1ZueEU5WmczM1lBQ3pqbk9QSmR2bzdnY3R2YkplMnRCeU9DVmlkckFMWFNlR0ExQW1OQl9UR0pFQ1VpMVRlZldPaXBPbzV4Tm15U3E0Mm54eXYzWHZKbS1HSmVUbFhSWkN0NkhJdnRpS2dpSWtxaXVYWkREZDFEdw?oc=5",
   "media": "Emitennews.com",
   "published": "2026-12-21T23:45:00+00:00",
   "tickers": [
@@ -6412,6 +6412,34 @@
   "corroboration": 0,
   "response": null,
   "score": 9,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "b11991f0b7cc",
+  "title": "Ketimbang beli saham Nvidia, Berkshire pilih buyback US$9,6 miliar",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbWQ5VUVDR1g3WFZvTl9KZjJvQjk0Q1Bja1p1QmwyVHFleE1odVBzNVVrUFVrNkV0dWltRDhNTXlPQnZaZmNMWXNTcUt2TUhkYUlnN1JYdUI2ZENZSFNndXpzTXVWdHh3QXZVWlNucWQwMFVXRW9KakpKR3NKaEhWMmdhS2ZXZGNiS0tTUG5lNUVkOTY3QTJGUnRvYjRRdW85R0JtRGVWd2xRMGph?oc=5",
+  "media": "IDNFinancials",
+  "published": "2026-12-20T14:00:00+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [
+   "Pembelian/penjualan besar"
+  ],
+  "asal": [],
+  "first_seen": "2026-12-25T22:03:14.635933+00:00",
+  "anon": [],
+  "corp": [
+   "buyback"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Ketimbang beli saham Nvidia, Berkshire pilih buyback US$9,6 miliar.  Ketimbang beli saham Nvidia, Berkshire pilih buyback US$9,6 miliar &nbsp;&nbsp; IDNFinancials",
+  "corroboration": 0,
+  "response": null,
+  "score": 6,
   "outcome": null,
   "anomali": null
  },
