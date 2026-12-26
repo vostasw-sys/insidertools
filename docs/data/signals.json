@@ -752,6 +752,32 @@
   "anomali": null
  },
  {
+  "id": "111d6013b1ae",
+  "title": "Berlaku Tahun Depan! Danantara (DSI) Jadi Perantara Tunggal 3 Komoditas Strategis - Sinar Harapan",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWGFmSnh4SFZVSmctdFN1UUdjTzVQUWZGSFRWb3NQcFN5V2gxMFlyX1lZV1RMVTlFekRpM3ZFcGJJaHQydlVmXy1ZMVYzR1I3eE95eXNWd0NRZWgtSXQxaW9wd0tUNThvY0Z0Q1cydkk2azMwR2FZWjRDRk5QdlJROUVFMFNIcmhGQ0lsclNXam93WnE3YUs3QTZfY2lMMEpDeVBYRU9OZFNsWWhwaWtHOV9KZmVSNnlHbDIzb0JnanloaGVR0gHKAUFVX3lxTE5Qd00tSlJvdzU2YVMtUzBMd3pFeHFBZ1pyb2ZVenJuNlJ2VTFYZ2UybmVZWnhDYVNBbklFUUMxV3pCbHhya0RfSUlhLS0tc3Q4NThhVUtyeVV0V3ZjTUpBVTRNQWc2UFdjdlB6QXBaVl9FakUzRTA2LWxwM2pfcV9Ecjh5RXlJSElPUXVBTDcyMi1ZRk1BR0RLbGNSbWJXdm8xbDJ0SEhOQm1zOUZLekk0dGNGSjJMb0lFUmRwMFFFejNnRzEtOWdYN2c?oc=5",
+  "media": "Sinar Harapan",
+  "published": "2026-12-25T06:25:01+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2026-12-26T23:26:10.340254+00:00",
+  "anon": [],
+  "corp": [
+   "private placement"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Berlaku Tahun Depan! Danantara (DSI) Jadi Perantara Tunggal 3 Komoditas Strategis - Sinar Harapan.  Berlaku Tahun Depan! Danantara (DSI) Jadi Perantara Tunggal 3 Komoditas Strategis - Sinar Harapan &nbsp;&nbsp; Sinar Harapan",
+  "corroboration": 0,
+  "response": null,
+  "score": 6,
+  "outcome": null,
+  "anomali": null
+ },
+ {
   "id": "72efff30cec1",
   "title": "Toyota Bahas Pasokan Mesin Hybrid dan Akuisisi Saham Nissan",
   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XSXhNYVBLNGF4V0pPQ1NEdXRJVDN3b2dOdUtPWHFaMjNVV1ZqNlVHbHJpOGdkdDhVaTVmT3FkMWV3SHNfUW1rYVZDYl9nY2pkQTF3V25wbkxUeTN2QnI2ei1UT3Y3NWs?oc=5",
@@ -986,7 +1012,7 @@
   "asal": [],
   "first_seen": "2026-12-24T22:06:59.543455+00:00",
   "anon": [
-   "menurut sumber"
+   "sumber yang mengetahui"
   ],
   "corp": [],
   "stance": null,
@@ -8853,7 +8879,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -0.61,
+   "abn5": 0.03,
+   "last": "2026-12-23"
+  }
  },
  {
   "id": "d03f62e61453",
@@ -18362,7 +18392,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -0.61,
+   "abn5": 0.03,
+   "last": "2026-12-23"
+  }
  },
  {
   "id": "52fcda6f0e9a",
@@ -18836,7 +18870,11 @@
   "response": null,
   "score": 9,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -0.61,
+   "abn5": 0.03,
+   "last": "2026-12-23"
+  }
  },
  {
   "id": "0b7ff228aa0e",
@@ -24390,7 +24428,11 @@
   "response": null,
   "score": 15,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -0.61,
+   "abn5": 0.03,
+   "last": "2026-12-23"
+  }
  },
  {
   "id": "0eecaf74fcdd",
@@ -36676,7 +36718,11 @@
   "response": null,
   "score": 31,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -0.61,
+   "abn5": 0.03,
+   "last": "2026-12-23"
+  }
  },
  {
   "id": "0c21dd3848eb",
@@ -36949,7 +36995,11 @@
   "response": null,
   "score": 22,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -0.61,
+   "abn5": 0.03,
+   "last": "2026-12-23"
+  }
  },
  {
   "id": "85a7818c6a87",
@@ -37010,7 +37060,11 @@
   "response": null,
   "score": 20,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -0.61,
+   "abn5": 0.03,
+   "last": "2026-12-23"
+  }
  },
  {
   "id": "fdb23cb5336c",
@@ -37433,7 +37487,11 @@
   "response": null,
   "score": 22,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -0.61,
+   "abn5": 0.03,
+   "last": "2026-12-23"
+  }
  },
  {
   "id": "b537ede4dfb5",
@@ -37656,7 +37714,11 @@
   "response": null,
   "score": 22,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -0.61,
+   "abn5": 0.03,
+   "last": "2026-12-23"
+  }
  },
  {
   "id": "a6bfaba4603a",
@@ -37768,7 +37830,11 @@
   "response": null,
   "score": 22,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -0.61,
+   "abn5": 0.03,
+   "last": "2026-12-23"
+  }
  },
  {
   "id": "f575644f34b1",
@@ -37799,7 +37865,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -0.61,
+   "abn5": 0.03,
+   "last": "2026-12-23"
+  }
  },
  {
   "id": "7d3b32b7a320",
@@ -39042,7 +39112,11 @@
   "response": null,
   "score": 19,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -0.61,
+   "abn5": 0.03,
+   "last": "2026-12-23"
+  }
  },
  {
   "id": "9c33029dd50e",
@@ -39305,7 +39379,11 @@
   "response": null,
   "score": 22,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -0.61,
+   "abn5": 0.03,
+   "last": "2026-12-23"
+  }
  },
  {
   "id": "c200ea29fe9c",
@@ -39735,7 +39813,11 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -0.61,
+   "abn5": 0.03,
+   "last": "2026-12-23"
+  }
  },
  {
   "id": "afcff895d074",
@@ -40221,7 +40303,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -0.61,
+   "abn5": 0.03,
+   "last": "2026-12-23"
+  }
  },
  {
   "id": "2c0beeea936b",
@@ -57495,7 +57581,11 @@
   "response": null,
   "score": 26,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -0.61,
+   "abn5": 0.03,
+   "last": "2026-12-23"
+  }
  },
  {
   "id": "ccd1472dd4e0",
@@ -65322,7 +65412,11 @@
   "response": null,
   "score": 16,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -0.61,
+   "abn5": 0.03,
+   "last": "2026-12-23"
+  }
  },
  {
   "id": "4cc6e9acf8f1",
@@ -68442,7 +68536,11 @@
   "response": null,
   "score": 26,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -0.61,
+   "abn5": 0.03,
+   "last": "2026-12-23"
+  }
  },
  {
   "id": "c2bcd2ebeacb",
@@ -68470,7 +68568,11 @@
   "response": null,
   "score": 26,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -0.61,
+   "abn5": 0.03,
+   "last": "2026-12-23"
+  }
  },
  {
   "id": "87efdf7405d8",
@@ -68716,7 +68818,11 @@
   "response": null,
   "score": 26,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -0.61,
+   "abn5": 0.03,
+   "last": "2026-12-23"
+  }
  },
  {
   "id": "48c9e9e088f4",
@@ -68744,7 +68850,11 @@
   "response": null,
   "score": 26,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -0.61,
+   "abn5": 0.03,
+   "last": "2026-12-23"
+  }
  },
  {
   "id": "4c78c26abc54",
@@ -68772,7 +68882,11 @@
   "response": null,
   "score": 30,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -0.61,
+   "abn5": 0.03,
+   "last": "2026-12-23"
+  }
  },
  {
   "id": "d9b2d1218c48",
@@ -68800,7 +68914,11 @@
   "response": null,
   "score": 30,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -0.61,
+   "abn5": 0.03,
+   "last": "2026-12-23"
+  }
  },
  {
   "id": "d1c6f9d5142a",
@@ -68828,7 +68946,11 @@
   "response": null,
   "score": 26,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -0.61,
+   "abn5": 0.03,
+   "last": "2026-12-23"
+  }
  },
  {
   "id": "a8396dc6b0be",
@@ -68856,7 +68978,11 @@
   "response": null,
   "score": 26,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -0.61,
+   "abn5": 0.03,
+   "last": "2026-12-23"
+  }
  },
  {
   "id": "399c94714157",
@@ -69049,7 +69175,11 @@
   "response": null,
   "score": 26,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -0.61,
+   "abn5": 0.03,
+   "last": "2026-12-23"
+  }
  },
  {
   "id": "7f372fe9aece",
@@ -69077,7 +69207,11 @@
   "response": null,
   "score": 26,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -0.61,
+   "abn5": 0.03,
+   "last": "2026-12-23"
+  }
  },
  {
   "id": "ce130e438e49",
@@ -69107,7 +69241,11 @@
   "response": null,
   "score": 35,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -0.61,
+   "abn5": 0.03,
+   "last": "2026-12-23"
+  }
  },
  {
   "id": "14679968840f",
@@ -69251,7 +69389,11 @@
   "response": null,
   "score": 29,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -0.61,
+   "abn5": 0.03,
+   "last": "2026-12-23"
+  }
  },
  {
   "id": "c1b25a6fafbc",
@@ -69845,7 +69987,11 @@
   "response": null,
   "score": 6,
   "outcome": null,
-  "anomali": null
+  "anomali": {
+   "vol_z": -0.61,
+   "abn5": 0.03,
+   "last": "2026-12-23"
+  }
  },
  {
   "id": "66575d40437d",
