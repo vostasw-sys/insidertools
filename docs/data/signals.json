@@ -1,5 +1,157 @@
 [
  {
+  "id": "b6980bbe3061",
+  "title": "Emiten Grup Salim serap 3,02 juta saham lewat buyback",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOX1BWejVJZUJLTkhtVjNGQ0FVdUxncVpLcmR4Y3FHbk1LeXpyMjJNMEpVeDl3QnFXbTQ3dFFWckpkVWRaMXpDUUU2NHhicHQwTTNkMDJCWmRxRk9hZU5aMWZ2X3QxZmFScmQzMk5xSDVINWczaDF0TWM5MnpScmN3djJHcEZmZU5IWWFtNjJ0X2dWVGtrcTJnTThRSmFrZw?oc=5",
+  "media": "IDNFinancials",
+  "published": "2027-01-01T03:00:00+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [
+   "Pembelian/penjualan besar"
+  ],
+  "asal": [],
+  "first_seen": "2027-01-01T03:06:21.015363+00:00",
+  "anon": [],
+  "corp": [
+   "buyback"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Emiten Grup Salim serap 3,02 juta saham lewat buyback.  Emiten Grup Salim serap 3,02 juta saham lewat buyback &nbsp;&nbsp; IDNFinancials",
+  "corroboration": 0,
+  "response": null,
+  "score": 6,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "7dcb25bc6a8f",
+  "title": "Emiten Portofolio Hermanto Tanoko Gelar Akuisisi",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcXE5Q1hNNDM5SGZrNVNQZ3BtcTRVNDZlaWdwTklBc1VBODBGT1BKcXR2UEE4ejhCMkdIY09aeVR4bjI3MXpZTGhYWW1HVzl5eXZxYjNtbTU2eG95NVpKWEw1MkRGOE9PaHpadGFseXM0cUNyeXpXR2dnRTVYX29WeHVCdnhkQV9Danc?oc=5",
+  "media": "investor.id",
+  "published": "2027-01-01T00:46:19+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [
+   "M&A"
+  ],
+  "asal": [],
+  "first_seen": "2027-01-01T03:06:21.015363+00:00",
+  "anon": [],
+  "corp": [
+   "akuisisi"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Emiten Portofolio Hermanto Tanoko Gelar Akuisisi.  Emiten Portofolio Hermanto Tanoko Gelar Akuisisi &nbsp;&nbsp; investor.id",
+  "corroboration": 0,
+  "response": null,
+  "score": 6,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "ef7e7916a8e7",
+  "title": "Telkom (TLKM) Resmi Gabungkan Telkom Akses dan Telkominfra - Bisnis.com",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU0NBSUkxa3Z5aW85TGdBU212N2FndHJrX3JnenBIQmRRSV82aEZHTFU2R2xOMVRtSGJNM3A0ZUhxVC0tWFJkVlppd2dLVV80NUZvSW9kZmZrNGo0REZQSkFxc2RrWkliaWVEbFBVaF8zRWY3WjBRSEZPakM4TU83ckxnanoyOFd4ck9LSmEzbjhEaG52ZS1HUTIwMk5mWEF5SV9lNnZlMXNsMW1m?oc=5",
+  "media": "Bisnis.com - Market",
+  "published": "2027-01-01T00:03:29+00:00",
+  "tickers": [
+   "TLKM"
+  ],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2027-01-01T03:06:21.015363+00:00",
+  "anon": [],
+  "corp": [
+   "divestasi"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Telkom (TLKM) Resmi Gabungkan Telkom Akses dan Telkominfra - Bisnis.com.  Telkom (TLKM) Resmi Gabungkan Telkom Akses dan Telkominfra &nbsp;&nbsp; Bisnis.com - Market",
+  "corroboration": 1,
+  "response": null,
+  "score": 15,
+  "outcome": null,
+  "anomali": {
+   "vol_z": -0.83,
+   "abn5": 0.78,
+   "last": "2026-12-30"
+  }
+ },
+ {
+  "id": "b87b364d102a",
+  "title": "Merger Perusahaan Grup Telkom",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5dUh4bU5VR0xaTzNWSE9PYk1KZFlnQ3hTSGxjMUl3S2I1YUd4MDlabEF2Mi1WXzBTQ0ZpSURmdDFFRGc5VlViamN1dUVHbkMzaXNhX0wteXoydWsyRW9hOVFLcjVVeFNFNW5iVVZ5dFA?oc=5",
+  "media": "investor.id",
+  "published": "2026-12-31T23:28:50+00:00",
+  "tickers": [
+   "TLKM"
+  ],
+  "uma": false,
+  "jenis": [
+   "M&A"
+  ],
+  "asal": [],
+  "first_seen": "2027-01-01T03:06:21.015363+00:00",
+  "anon": [],
+  "corp": [
+   "merger"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Merger Perusahaan Grup Telkom.  Merger Perusahaan Grup Telkom &nbsp;&nbsp; investor.id",
+  "corroboration": 1,
+  "response": null,
+  "score": 6,
+  "outcome": null,
+  "anomali": {
+   "vol_z": -0.83,
+   "abn5": 0.78,
+   "last": "2026-12-30"
+  }
+ },
+ {
+  "id": "7d7307cf62bb",
+  "title": "Transcoal (TCPI) Gelar Private Placement 500 Juta Saham, Porsi Pengendali Turun Jadi 50 Persen",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSk9VaGl6TGx4NGFfcWRFdmpmeENLckhHZkZnT2dtTTVFY19KVGpMenB0cm5pSmRHU0VEX3k3M2lSU3pGUjlidUx6M3podFhBXzJuRmJwdzdBekl6cVc2d3NqQXhCd2tObE1SR0k5cVFDem1PR0ZmXzNLd3ozVHZkd0drVkZ6X3FWVlJ5TV82aHpFbklsa0tXOU9kMFZRTk93TVpvZDZ3VjRmVTBCcUh0cUVfNGZxSi1tUmRhdGxSYTdya0VhY0lqeDNR0gHPAUFVX3lxTE9pb3E0am15azRTSlpLSU5iQk5iS0RmUjc4cExodjNNZEZiYjVhU1lNUnlMNkFodUhaWlRSVjVtZFZhTGpHNHozcDFSZ1BvNWEteFdQaXNQWTNXbUw5Y1ZXZUI5WU5ZM21qd0Z6RmFGbTBPTnp4THpCRXUxYXd3WHYxY2FZN181ZENITVNSZF92R1ZkQWFtNDFUckZiZTVtRVR1RW90Nk4zTU5OR1V6UVFiTXR4TjhDc0RFdDV2dWVKT1J5SVhnSzlfSXNiQmpHVQ?oc=5",
+  "media": "IDX Channel",
+  "published": "2026-12-31T23:03:00+00:00",
+  "tickers": [
+   "TCPI"
+  ],
+  "uma": false,
+  "jenis": [
+   "Penerbitan saham"
+  ],
+  "asal": [],
+  "first_seen": "2027-01-01T03:06:21.015363+00:00",
+  "anon": [],
+  "corp": [
+   "private placement"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Transcoal (TCPI) Gelar Private Placement 500 Juta Saham, Porsi Pengendali Turun Jadi 50 Persen.  Transcoal (TCPI) Gelar Private Placement 500 Juta Saham, Porsi Pengendali Turun Jadi 50 Persen &nbsp;&nbsp; IDX Channel",
+  "corroboration": 1,
+  "response": null,
+  "score": 9,
+  "outcome": null,
+  "anomali": null
+ },
+ {
   "id": "3fcfae2589b7",
   "title": "Mail: Everton Berharap Tetapkan Calon Pembeli Utama Akhir Februari, 10 Pihak Berminat",
   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4dF84S2tVVURpQ09ZVENJN1duLTNkcHRfOHVNSFBEdmplZjd6QVhuakc4UE5JM2Z2LXA5U2ZJb3paazB4clVWTERGdXhrNWwzUjRtUmd0TQ?oc=5",
@@ -603,6 +755,30 @@
   "corroboration": 0,
   "response": null,
   "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "c85e4c4b68d0",
+  "title": "IHSG Anjlok 41 Persen di 2026, Pasar Modal RI Lanjutkan Transformasi",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWE1ZLWpqR3hNSG5LMXdHb3Rsek05b0U3b01JQWhLU2FFMlJZRXI1R0ZXVmxqNFNFNXlNdHVyQ0I5WFV5T2VnSUFOWEQwRU5Eb2FESHgyQmlsZkZtUEtHOU9uZ3owRlBfTEdwZzNJU0ZjRzJwTGU5YzQ3R29HbUtDUldhREkyMkVrcVdoaWFXT19LQW05X0xDWlNMZFVLTUlMd09YUU4zbFhWeFVFRk5QZWFaQ0sxTzF0eHlJX2QyWmpKQVpMdUhjaVRR0gG_AUFVX3lxTFBQMTN5czA1MjlONXg3NExKQWJaQU0tdnlJcXdyU25rSzZiVEx6TUFEWXRETVZERjE2VjBvQlFNOUFXTXpKcTBHUkViaVRTQXdIUTJSblNRNG56VnlxVW9wd0M0OU83WVpoSmtfNkhCN3NrZVlsSU1jY1R4ajhUTXZvV3B0ZmhFTjM2SDBMRHhUMTVGVHVfTnlrVkx2SVZfOVNCTFBkU1lGUTdLQmVzUjh5SG0ydk11Uk1YQUIwc0pj?oc=5",
+  "media": "Okezone Economy",
+  "published": "2026-12-31T03:19:32+00:00",
+  "tickers": [],
+  "uma": true,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2027-01-01T03:06:21.015363+00:00",
+  "anon": [],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "IHSG Anjlok 41 Persen di 2026, Pasar Modal RI Lanjutkan Transformasi.  IHSG Anjlok 41 Persen di 2026, Pasar Modal RI Lanjutkan Transformasi &nbsp;&nbsp; Okezone Economy",
+  "corroboration": 0,
+  "response": null,
+  "score": 41,
   "outcome": null,
   "anomali": null
  },
@@ -1636,6 +1812,32 @@
   "anomali": null
  },
  {
+  "id": "f1718a12457d",
+  "title": "Saham Eropa naik 9 hari berturut-turut, abaikan kekhawatiran serangan siber",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMFlLMGFEcE9XSTV0RkZhZTlxRWlydk5XUEtBYWFyRHNta0ZTNFhLU1c0VUUxd25feWVaLXdqbGhza1BVbkZZQVB5QklTa0xXb2Zvcloyc3kwekxIelJJRk0zdTE1aGhDQ0U4SzhhME9qR1Z2MTAwWUVUNUxYM09PdGdQNF9vcFpZYmJDQjVLRXhVeGxqR1dfeEd0UWQ2NmlXbnFiUnJySlo2X2x5QzdaTXEwNUJ5Rkk0Z3B3eUJSN1d4cjJGZGFNSnNzNzNSRDRZ?oc=5",
+  "media": "Investing.com Indonesia",
+  "published": "2026-12-30T10:33:39+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2027-01-01T03:06:21.015363+00:00",
+  "anon": [
+   "sedang menjajaki"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Saham Eropa naik 9 hari berturut-turut, abaikan kekhawatiran serangan siber.  Saham Eropa naik 9 hari berturut-turut, abaikan kekhawatiran serangan siber &nbsp;&nbsp; Investing.com Indonesia",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
   "id": "1c6c9b45de94",
   "title": "Misteri Kejahatan di Pasar Modal Terungkap",
   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WOENVMnpJbmlSeWxSRkExRzJQVjVQLVY0LVI4czZRd0xEV2dkWVlxckwtZ095TG8xa044OXc4ZUhVTFF0M1ZTRVpDWUsyaWhnWlJHWXE2NjV1Ym1qUmdTd2JHb1U0aU5hRldLcl9iWER5Zzk3bWwyczlzRQ?oc=5",
@@ -2346,7 +2548,7 @@
  {
   "id": "a78bfb03e496",
   "title": "PMTHMETD Rp15,24 Miliar Tuntas, HELI Gaspol Akuisisi Putra Elang",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOckRLWGxXUGRFSlVoeTFkeUdjMy1NNVNSNHBvMnAyZTZSalljWU53WVdCamxaYUMxb2NHT00xNDI3dmUxb1lkWUM0WnZ2bUp2V3hRUEhHd3hNQkRURVg3YU9pNmdOZnNOcXEtVF9YTWZGcVprRlBaU1o2VUViWG9td0dxWUR3VGI3TmY2WnNuZkY2bTMzM01uLTBn?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWU5yTnl3eXNxS2p0a2t3MWRVRzNOdGR1ZHRPRnJLbEVYVHZpUTJ4YzBOS0NpRHJlUkE1bGVLSVFUVGkyakFpdkpBU1d6NUlPSzUxOU9WREZuR1FaLTU0blc1M25mMGtNekRteXRwMUdveUlVYzRXSjczM21SUHZKdFRzaExLREFwUFNxY1ZnVlhBUnNo?oc=5",
   "media": "Emitennews.com",
   "published": "2026-12-30T06:51:00+00:00",
   "tickers": [],
@@ -2829,7 +3031,7 @@
  {
   "id": "9b394e9efcfb",
   "title": "Gaet Nasdaq, BEI–KSEI Sosialisasikan AI Cegah Goreng Saham ke 92 Pihak",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNekVQQTZ0eHZWUmQ1UFl1X2p5VWxlRlNBclhiU2FxUS1LempCclZGMDJkMldDUEJOd0JwSkZPOGxMUEJ6STRMRnRoQWNzOVhhM1doQU1veGlCS0lsVXZqc1RqMXVBN29ucEoydXotM1pZb3pFUWJaUzlyUnJIM2YzNGVuUkhWNDVSRDkxalNPTWtlMkViaGxhbkJQZFk?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNVpOeGhJSmV1UDRCUW1mcUlULWJEQXJSeHpqemI2d0Q0eVRjUnlCT21LOEMxeXppN3lKNENFY2YwNjE5a2hjSEk4akk2OHpPNVlDeVpHdVpnQkNLMzZBc256MEdIMVRfbTlGankzTTY3ZlZNZ3k0M0Z1a1Zqa0tRSDBmQThvLUNwRGJVS2lUOXBaV3N6dndCUWQ4OS1zdERtWHc?oc=5",
   "media": "Emitennews.com",
   "published": "2026-12-30T04:12:00+00:00",
   "tickers": [],
@@ -4204,34 +4406,6 @@
   "anomali": null
  },
  {
-  "id": "2371b6708aaa",
-  "title": "VICI Jajaki Akuisisi Secret Garden, Perkuat Portofolio Merek Premium",
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcU9QbXBnWDdoUHdpX21lQ1gtNTY5Zno4UXZVSWNrV1NDTGVyV1VmWmtqZjRKMWh2Z0N0Y21GaGZhMko1R2dJMm9PZjZ3Vms2YTU0elNwMTEyM3FFUFRpUlI2YjNpb29VRTNnbkFMb3UzZUR5VFdGVC1vY2otZEpFamJNZjdBMFR0cG9aN042YWk0ejVPOWxxMUduOA?oc=5",
-  "media": "Emitennews.com",
-  "published": "2026-12-29T11:30:00+00:00",
-  "tickers": [],
-  "uma": false,
-  "jenis": [
-   "M&A"
-  ],
-  "asal": [],
-  "first_seen": "2026-12-29T18:13:58.916757+00:00",
-  "anon": [],
-  "corp": [
-   "akuisisi"
-  ],
-  "stance": null,
-  "value_bn": 0.0,
-  "schedule": false,
-  "party": false,
-  "snippet": "VICI Jajaki Akuisisi Secret Garden, Perkuat Portofolio Merek Premium.  VICI Jajaki Akuisisi Secret Garden, Perkuat Portofolio Merek Premium &nbsp;&nbsp; Emitennews.com",
-  "corroboration": 0,
-  "response": null,
-  "score": 9,
-  "outcome": null,
-  "anomali": null
- },
- {
   "id": "089734e4a805",
   "title": "Bank Sentral India Perketat Pengawasan Keamanan Siber",
   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQakhEdFJRWnd6RHM3aUw0Y09pZU1QQzlSN1lienhreFIzUHRURFhXVXdYV1dzNWdXTU9mT0dOT3l5RGt4dzRRMHJRMHRjS05RYXlicWdOY1E5bENrTkNNUlZwdnpJYXo0REtHUmIyNTRqRHkwVXFlZms1dktuMnY3UGNRQmtvZURNcTdSS0w4QWZBekNkT1FkNm5VdUJrNkZqR055UHBmdkI?oc=5",
@@ -4292,7 +4466,7 @@
  {
   "id": "a183a76a4e0d",
   "title": "Indokripto Koin Semesta (COIN) Batalkan Rencana Akuisisi Saham Perusahaan Data Center",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMDZhc3hJTlNuMnJ2QVNfZENkZGF5cjdNZ1RNa1RES3dtMURENVNDZ1J1Z2s5blVOakFidGNja1U4azlkUzBJMUVSOElydWNGbXZONjBBMTYwVGtneVplNzdVZ3JmSzdueHdKcFRibkx3VTJOalVvcXh6SDdxNlNkNE9xMExNdUdFc19XMVN4VzRpNTdRZDZ5Z3ozNzQtLU5XbkZVeUZsVEM4N0JsUmJEV0FId2hSUnBTZlJn?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMDZhc3hJTlNuMnJ2QVNfZENkZGF5cjdNZ1RNa1RES3dtMURENVNDZ1J1Z2s5blVOakFidGNja1U4azlkUzBJMUVSOElydWNGbXZONjBBMTYwVGtneVplNzdVZ3JmSzdueHdKcFRibkx3VTJOalVvcXh6SDdxNlNkNE9xMExNdUdFc19XMVN4VzRpNTdRZDZ5Z3ozNzQtLU5XbkZVeUZsVEM4N0JsUmJEV0FId2hSUnBTZlJn0gGzAUFVX3lxTE5YdllSdGUxdnI3LUJjX1hpUnhvNFFySEVmTnhkU2Znb2UzSVoyZnJGQk5JNlBDNmppZmlEUlpETEpsUkY1YXN0RlUzWWJxX0VDMlJVYmZVT1gzWEh6cFZHUVlJTUdtemRTNFhlWkJjck9oUEZvazBtamx1RXRXQjJsUTZteFMzb21maGw0SE0tS2JySjN4QkJFdEJkVmhMdFl6X1Z4eEVYSm90X0Q1NjdJVE5R?oc=5",
   "media": "kontan.co.id",
   "published": "2026-12-29T10:30:48+00:00",
   "tickers": [
@@ -4930,6 +5104,32 @@
   "anomali": null
  },
  {
+  "id": "1b9a1b011bfc",
+  "title": "PMK 95/2026 Tekan Laba Emiten Batu Bara pada 2027",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fS0xKeXh2dnYtb0hfWld4bUM5cHRkX0xlQ3RIWWpoS29HWGg3Njh0Qm15WG5aTW53c080amw5T3RoMW5ETnJ2Yk9xNldzdUNROGJ3bGNZdnU2anlmVHNkTThtMDFzTWZyT1E?oc=5",
+  "media": "Demokratis.co.id",
+  "published": "2026-12-29T06:01:32+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2027-01-01T03:06:21.015363+00:00",
+  "anon": [],
+  "corp": [
+   "buyback"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "PMK 95/2026 Tekan Laba Emiten Batu Bara pada 2027.  PMK 95/2026 Tekan Laba Emiten Batu Bara pada 2027 &nbsp;&nbsp; Demokratis.co.id",
+  "corroboration": 0,
+  "response": null,
+  "score": 6,
+  "outcome": null,
+  "anomali": null
+ },
+ {
   "id": "20659ad38bf8",
   "title": "Serangan Siber Bank Asia, 11 Bank RI Batasi Limit Transaksi",
   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY0dZNTJmU1BscG1MQ183VWVOOHB1VGJ4NW5yMlQxLUJnOTRjQXpTMUdxQWFkdDVxV2Q5aG93bEVsQUFGd2JueF9lMjhFOXUtT3ltMUxfZTd1S25LU0sxZ3ZfS3VaM0p6enZVT2puN2tvUHlYeWJ3Y1RFWUNMVW9JVjZ3UXk?oc=5",
@@ -5400,11 +5600,7 @@
   "response": null,
   "score": 15,
   "outcome": null,
-  "anomali": {
-   "vol_z": -0.72,
-   "abn5": -4.67,
-   "last": "2026-12-30"
-  }
+  "anomali": null
  },
  {
   "id": "5e308fa6586b",
@@ -7318,6 +7514,34 @@
   "anomali": null
  },
  {
+  "id": "2371b6708aaa",
+  "title": "VICI Jajaki Akuisisi Secret Garden, Perkuat Portofolio Merek Premium",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNemp6QjlWWEJWU3Q0R000bkVDWTVIMnpfNDUzN19KX2lCMlN5dWhOUUZPeEpSR1NpckxlNUhKcmk3dlRVbklWdjBYNllHR3NValJQUlM0RWgxVVhHdEwyc3Q0c1pWY1VOVDE3OUtTWmZHc3B4WWtrb0UxbktHSFNabkhBakE3QW10TWZPMTVaVWtyS0dRSWJtRElkdTNpWEo5?oc=5",
+  "media": "Emitennews.com",
+  "published": "2026-12-28T02:29:00+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [
+   "M&A"
+  ],
+  "asal": [],
+  "first_seen": "2026-12-29T18:13:58.916757+00:00",
+  "anon": [],
+  "corp": [
+   "akuisisi"
+  ],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "VICI Jajaki Akuisisi Secret Garden, Perkuat Portofolio Merek Premium.  VICI Jajaki Akuisisi Secret Garden, Perkuat Portofolio Merek Premium &nbsp;&nbsp; Emitennews.com",
+  "corroboration": 0,
+  "response": null,
+  "score": 9,
+  "outcome": null,
+  "anomali": null
+ },
+ {
   "id": "49cf23b73533",
   "title": "Cinépolis Gandeng Sony Pictures Hadirkan Gim Interaktif Jumanji",
   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE03cWV6dGcyRWR1WTNLSTlOcVRFWEZWLVdEQTZPU1lkaHBaNmlHZTZYekN6T0tscld6UEJaUWpobnNGeWdSREpVX2hGTWRodWtRRzd2WmVNVlJyaVlEU2Y4WElrTjZONW02dFdVS1Fsd1VkTG40M1FBNGtNM1c?oc=5",
@@ -8410,11 +8634,7 @@
   "response": null,
   "score": 15,
   "outcome": null,
-  "anomali": {
-   "vol_z": -0.72,
-   "abn5": -4.67,
-   "last": "2026-12-30"
-  }
+  "anomali": null
  },
  {
   "id": "c4d583960390",
@@ -9115,7 +9335,7 @@
   "asal": [],
   "first_seen": "2026-12-26T02:30:12.816415+00:00",
   "anon": [
-   "menurut sumber"
+   "sumber yang mengetahui"
   ],
   "corp": [],
   "stance": null,
@@ -9205,6 +9425,32 @@
   "schedule": false,
   "party": false,
   "snippet": "Investor UEA Lepas 49 Persen Saham Kripto Keluarga Trump di World Liberty Financial.  Investor UEA Lepas 49 Persen Saham Kripto Keluarga Trump di World Liberty Financial &nbsp;&nbsp; Nahdlatul Wathan Online",
+  "corroboration": 0,
+  "response": null,
+  "score": 16,
+  "outcome": null,
+  "anomali": null
+ },
+ {
+  "id": "8d77821b527f",
+  "title": "Investor UEA Lepas 49 Persen Saham Kripto Keluarga Trump Di World Liberty Financial",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNejdWWG1HaXlpTmxUY24wMWxDaTRkRVI0VkJvNl9KSlFVaHY5aV9DVy0xR0F6NXhZTFlLaDRCZmc1aWtQUjJmdmFKN0JjYVk0MWR2ZXhudV9RRWJmNG1uOHJMUnFHQVpYb3dZWUt4amZiQXhpc2txVFF1T28tTGxzR0lVdFM5N2tDYVhPLTdxWFd2X204S1NQWUJn?oc=5",
+  "media": "Nahdlatul Wathan Online",
+  "published": "2026-12-25T14:10:43+00:00",
+  "tickers": [],
+  "uma": false,
+  "jenis": [],
+  "asal": [],
+  "first_seen": "2027-01-01T03:06:21.015363+00:00",
+  "anon": [
+   "informasi yang dihimpun"
+  ],
+  "corp": [],
+  "stance": null,
+  "value_bn": 0.0,
+  "schedule": false,
+  "party": false,
+  "snippet": "Investor UEA Lepas 49 Persen Saham Kripto Keluarga Trump Di World Liberty Financial.  Investor UEA Lepas 49 Persen Saham Kripto Keluarga Trump Di World Liberty Financial &nbsp;&nbsp; Nahdlatul Wathan Online",
   "corroboration": 0,
   "response": null,
   "score": 16,
@@ -21192,11 +21438,7 @@
   "response": null,
   "score": 25,
   "outcome": null,
-  "anomali": {
-   "vol_z": -0.72,
-   "abn5": -4.67,
-   "last": "2026-12-30"
-  }
+  "anomali": null
  },
  {
   "id": "2d9c0e9f1487",
@@ -36231,11 +36473,7 @@
   "response": null,
   "score": 26,
   "outcome": null,
-  "anomali": {
-   "vol_z": -0.72,
-   "abn5": -4.67,
-   "last": "2026-12-30"
-  }
+  "anomali": null
  },
  {
   "id": "945577ca22bc",
